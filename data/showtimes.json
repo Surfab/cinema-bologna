@@ -218,6 +218,29 @@
    "trailer_url": "https://www.comingsoon.it/film/succedera-questa-notte/67475/video/"
   },
   {
+   "idf": "22013",
+   "cs_id": 66984,
+   "title": "Spider-Man: Brand New Day",
+   "original_title": "",
+   "genres": [
+    "Azione",
+    "Avventura",
+    "Fantasy"
+   ],
+   "duration": 145,
+   "release_date": "2026-12-03",
+   "cast": [
+    "Tom Holland",
+    "Sadie Sink",
+    "Zendaya",
+    "Mark Ruffalo"
+   ],
+   "rating": 3.8,
+   "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/66984.jpg",
+   "scheda_url": "https://www.comingsoon.it/film/spider-man-brand-new-day/66984/scheda/",
+   "trailer_url": "https://www.comingsoon.it/film/spider-man-brand-new-day/66984/video/"
+  },
+  {
    "idf": "23086",
    "cs_id": 69135,
    "title": "Novembre 1963 - L'Assassinio di J.F. Kennedy",
@@ -652,7 +675,7 @@
     "Vittoria Puccini",
     "Stefano Accorsi"
    ],
-   "rating": 4.1,
+   "rating": 4.2,
    "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/68017.jpg",
    "scheda_url": "https://www.comingsoon.it/film/il-rumore-delle-cose-nuove/68017/scheda/",
    "trailer_url": "https://www.comingsoon.it/film/il-rumore-delle-cose-nuove/68017/video/"
@@ -834,6 +857,49 @@
    "trailer_url": "https://www.comingsoon.it/film/le-occasioni-dell-amore/63477/video/"
   },
   {
+   "idf": "10432",
+   "cs_id": 5735,
+   "title": "Paris, Texas",
+   "original_title": "",
+   "genres": [
+    "Drammatico"
+   ],
+   "duration": 150,
+   "release_date": "2024-11-04",
+   "cast": [
+    "Harry Dean Stanton",
+    "Dean Stockwell",
+    "Socorro Valdez",
+    "Bernhard Wicki"
+   ],
+   "rating": 4.2,
+   "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/5735.jpg",
+   "scheda_url": "https://www.comingsoon.it/film/paris-texas/5735/scheda/",
+   "trailer_url": "https://www.comingsoon.it/film/paris-texas/5735/video/"
+  },
+  {
+   "idf": "4219",
+   "cs_id": 1056,
+   "title": "Shrek",
+   "original_title": "",
+   "genres": [
+    "Animazione",
+    "Avventura",
+    "Commedia"
+   ],
+   "duration": 90,
+   "release_date": "2001-06-15",
+   "cast": [
+    "Mike Myers",
+    "Cameron Diaz",
+    "Eddie Murphy"
+   ],
+   "rating": 4.1,
+   "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/1056.jpg",
+   "scheda_url": "https://www.comingsoon.it/film/shrek/1056/scheda/",
+   "trailer_url": "https://www.comingsoon.it/film/shrek/1056/video/"
+  },
+  {
    "idf": "22797",
    "cs_id": 68930,
    "title": "Il Labirinto",
@@ -859,11 +925,11 @@
    "cinema": 170,
    "date": "2026-12-03",
    "time": "10:00",
-   "sala": "Medica",
+   "sala": "Sala 1",
    "vo": false,
    "tags": [],
    "price": null,
-   "url": "http://medica.popupcinema.18tickets.it/film/rider_2026-08b3f1bd-20c9-4451-bfcf-3e263a8a80f1/873201#sala"
+   "url": null
   },
   {
    "film": "18571",
@@ -875,6 +941,17 @@
    "tags": [],
    "price": null,
    "url": "http://medica.popupcinema.18tickets.it/film/le-occasioni-dell-amore-hors-saison-_2023-575d4193-e60d-488d-b669-3cfda1d83710/873227#sala"
+  },
+  {
+   "film": "22013",
+   "cinema": 171,
+   "date": "2026-12-03",
+   "time": "14:05",
+   "sala": "Sala 1",
+   "vo": false,
+   "tags": [],
+   "price": 10.9,
+   "url": null
   },
   {
    "film": "22983",
@@ -1226,6 +1303,28 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003604/61151?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "22013",
+   "cinema": 171,
+   "date": "2026-12-03",
+   "time": "17:30",
+   "sala": "Sala 1",
+   "vo": false,
+   "tags": [],
+   "price": 10.9,
+   "url": null
+  },
+  {
+   "film": "4219",
+   "cinema": 152,
+   "date": "2026-12-03",
+   "time": "17:40",
+   "sala": "ARLECCHINO",
+   "vo": false,
+   "tags": [],
+   "price": 8.0,
+   "url": "http://arlecchino.popupcinema.18tickets.it/film/shrek-25th-anniversary_2001-ae462a70-57b9-4a45-bec6-bb4eaf0e5390/873357#sala"
+  },
+  {
    "film": "22392",
    "cinema": 174,
    "date": "2026-12-03",
@@ -1428,6 +1527,17 @@
    "url": "http://cervi.cinetecabologna.18tickets.it/film/storie-parallele-histoires-paralleles-v-o-_2026-00b6a2ed-5612-4701-a7c8-adccf7683d93/784081#sala"
   },
   {
+   "film": "22013",
+   "cinema": 171,
+   "date": "2026-12-03",
+   "time": "18:50",
+   "sala": "Sala 7",
+   "vo": false,
+   "tags": [],
+   "price": 10.9,
+   "url": null
+  },
+  {
    "film": "22797",
    "cinema": 163,
    "date": "2026-12-03",
@@ -1437,6 +1547,17 @@
    "tags": [],
    "price": 5.5,
    "url": null
+  },
+  {
+   "film": "4219",
+   "cinema": 171,
+   "date": "2026-12-03",
+   "time": "19:00",
+   "sala": "Sala 5",
+   "vo": false,
+   "tags": [],
+   "price": 10.9,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003941/61048?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "22883",
@@ -1481,6 +1602,19 @@
    "tags": [],
    "price": 10.9,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003914/61139?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22013",
+   "cinema": 152,
+   "date": "2026-12-03",
+   "time": "19:30",
+   "sala": "ARLECCHINO",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": 8.0,
+   "url": "http://arlecchino.popupcinema.18tickets.it/film/original-version-spider-man-brand-new-day_2026/873132#sala"
   },
   {
    "film": "9348",
@@ -1645,6 +1779,17 @@
    "url": null
   },
   {
+   "film": "22013",
+   "cinema": 171,
+   "date": "2026-12-03",
+   "time": "21:00",
+   "sala": "Sala 1",
+   "vo": false,
+   "tags": [],
+   "price": 10.9,
+   "url": null
+  },
+  {
    "film": "22389",
    "cinema": 174,
    "date": "2026-12-03",
@@ -1772,6 +1917,17 @@
    "url": "http://cervi.cinetecabologna.18tickets.it/film/storie-parallele-histoires-paralleles-v-o-_2026-00b6a2ed-5612-4701-a7c8-adccf7683d93/784082#sala"
   },
   {
+   "film": "4219",
+   "cinema": 171,
+   "date": "2026-12-03",
+   "time": "21:30",
+   "sala": "Sala 5",
+   "vo": false,
+   "tags": [],
+   "price": 10.9,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003941/61145?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "22392",
    "cinema": 174,
    "date": "2026-12-03",
@@ -1818,6 +1974,19 @@
    "tags": [],
    "price": 10.9,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003596/61156?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "10432",
+   "cinema": 5817,
+   "date": "2026-12-03",
+   "time": "21:45",
+   "sala": "Modernissimo",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": 6.0,
+   "url": "http://modernissimo.cinetecabologna.18tickets.it/film/paris-texas-ried-_2024/777180#sala"
   },
   {
    "film": "22533",
@@ -1897,6 +2066,19 @@
    "tags": [],
    "price": null,
    "url": "http://medica.popupcinema.18tickets.it/film/le-occasioni-dell-amore-hors-saison-v-o-_2023-64bdac00-e6e0-450e-9747-ce8f44e5852c/873230#sala"
+  },
+  {
+   "film": "22013",
+   "cinema": 152,
+   "date": "2026-12-04",
+   "time": "12:40",
+   "sala": "ARLECCHINO",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://arlecchino.popupcinema.18tickets.it/film/spider-man-brand-new-day_2026/873133#sala"
   },
   {
    "film": "22304",
@@ -2283,6 +2465,17 @@
    "url": "http://lumiere.cinetecabologna.18tickets.it/film/wild-horse-nine_2026-348b1da7-0d90-4a92-b1a3-3368c4315c7f/784006#sala"
   },
   {
+   "film": "4219",
+   "cinema": 152,
+   "date": "2026-12-04",
+   "time": "17:55",
+   "sala": "ARLECCHINO",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://arlecchino.popupcinema.18tickets.it/film/shrek-25th-anniversary_2001-ae462a70-57b9-4a45-bec6-bb4eaf0e5390/873236#sala"
+  },
+  {
    "film": "22542",
    "cinema": 174,
    "date": "2026-12-04",
@@ -2391,6 +2584,17 @@
    "tags": [],
    "price": null,
    "url": "http://rialto.ccb.18tickets.it/film/wild-horse-nine_2026/871957#sala"
+  },
+  {
+   "film": "4219",
+   "cinema": 171,
+   "date": "2026-12-04",
+   "time": "19:00",
+   "sala": "Sala 5",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003941/61047?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "22883",
@@ -2674,6 +2878,17 @@
    "url": "http://fossolo.ccroma.18tickets.it/film/succedera-questa-notte_2026-5f516c47-c1f1-4d76-8aa9-ec37a4a64c2c/1027455#sala"
   },
   {
+   "film": "4219",
+   "cinema": 171,
+   "date": "2026-12-04",
+   "time": "21:30",
+   "sala": "Sala 5",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003941/61170?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "22392",
    "cinema": 174,
    "date": "2026-12-04",
@@ -2858,6 +3073,19 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00004015/61197?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "22013",
+   "cinema": 152,
+   "date": "2026-12-05",
+   "time": "10:30",
+   "sala": "ARLECCHINO",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://arlecchino.popupcinema.18tickets.it/film/original-version-spider-man-brand-new-day_2026/873134#sala"
+  },
+  {
    "film": "22304",
    "cinema": 170,
    "date": "2026-12-05",
@@ -2911,6 +3139,17 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003604/61202?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "4219",
+   "cinema": 152,
+   "date": "2026-12-05",
+   "time": "15:00",
+   "sala": "ARLECCHINO",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://arlecchino.popupcinema.18tickets.it/film/shrek-25th-anniversary_2001-ae462a70-57b9-4a45-bec6-bb4eaf0e5390/873237#sala"
   },
   {
    "film": "22983",
@@ -3387,6 +3626,17 @@
    ],
    "price": null,
    "url": "http://lumiere.cinetecabologna.18tickets.it/film/kiki-consegne-a-domicilio_2023-b2f5417e-bfe7-4edd-947b-e840b9c1e6f0/784038#sala"
+  },
+  {
+   "film": "4219",
+   "cinema": 171,
+   "date": "2026-12-05",
+   "time": "19:00",
+   "sala": "Sala 5",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003941/61046?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "22883",
@@ -3876,6 +4126,19 @@
    "url": "http://odeon.ccb.18tickets.it/film/storie-parallele-histoires-paralleles-_2026/872207#sala"
   },
   {
+   "film": "22013",
+   "cinema": 152,
+   "date": "2026-12-06",
+   "time": "10:30",
+   "sala": "ARLECCHINO",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://arlecchino.popupcinema.18tickets.it/film/original-version-spider-man-brand-new-day_2026/873256#sala"
+  },
+  {
    "film": "22389",
    "cinema": 5075,
    "date": "2026-12-06",
@@ -3900,6 +4163,17 @@
    ],
    "price": null,
    "url": "http://lumiere.cinetecabologna.18tickets.it/film/kiki-consegne-a-domicilio_2023-b2f5417e-bfe7-4edd-947b-e840b9c1e6f0/784035#sala"
+  },
+  {
+   "film": "4219",
+   "cinema": 171,
+   "date": "2026-12-06",
+   "time": "11:10",
+   "sala": "Sala 7",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003941/61220?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "9348",
@@ -3999,6 +4273,17 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003604/61218?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "4219",
+   "cinema": 152,
+   "date": "2026-12-06",
+   "time": "15:00",
+   "sala": "ARLECCHINO",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://arlecchino.popupcinema.18tickets.it/film/shrek-25th-anniversary_2001-ae462a70-57b9-4a45-bec6-bb4eaf0e5390/873238#sala"
   },
   {
    "film": "22983",
@@ -4510,6 +4795,17 @@
    "url": "http://jolly.popupcinema.18tickets.it/film/la-notte-delle-fragole_2026-5783c5bd-19dc-4de6-874b-0fed6a47b6db/872977#sala"
   },
   {
+   "film": "4219",
+   "cinema": 171,
+   "date": "2026-12-06",
+   "time": "19:00",
+   "sala": "Sala 5",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003941/61045?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "22883",
    "cinema": 181,
    "date": "2026-12-06",
@@ -4931,6 +5227,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003596/61240?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "4219",
+   "cinema": 152,
+   "date": "2026-12-07",
+   "time": "10:30",
+   "sala": "ARLECCHINO",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://arlecchino.popupcinema.18tickets.it/film/shrek-25th-anniversary_2001-ae462a70-57b9-4a45-bec6-bb4eaf0e5390/873288#sala"
+  },
+  {
    "film": "22304",
    "cinema": 170,
    "date": "2026-12-07",
@@ -4984,6 +5291,19 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003833/61241?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22013",
+   "cinema": 152,
+   "date": "2026-12-07",
+   "time": "14:25",
+   "sala": "ARLECCHINO",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://arlecchino.popupcinema.18tickets.it/film/spider-man-brand-new-day_2026/873289#sala"
   },
   {
    "film": "22189",
@@ -5151,6 +5471,17 @@
    "tags": [],
    "price": null,
    "url": "http://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/872011#sala"
+  },
+  {
+   "film": "4219",
+   "cinema": 171,
+   "date": "2026-12-07",
+   "time": "16:15",
+   "sala": "Sala 7",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003941/61247?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "22287",
@@ -5454,6 +5785,17 @@
    "tags": [],
    "price": null,
    "url": "http://medica.popupcinema.18tickets.it/film/club-kid_2026-29bf1bac-7921-4550-808a-017c190d301e/869504#sala"
+  },
+  {
+   "film": "4219",
+   "cinema": 171,
+   "date": "2026-12-07",
+   "time": "19:15",
+   "sala": "Sala 5",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003941/61043?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "22389",
@@ -5855,6 +6197,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003465/61267?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "4219",
+   "cinema": 171,
+   "date": "2026-12-08",
+   "time": "11:10",
+   "sala": "Sala 7",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003941/61270?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "22983",
    "cinema": 171,
    "date": "2026-12-08",
@@ -5952,6 +6305,28 @@
    "tags": [],
    "price": null,
    "url": "http://jolly.popupcinema.18tickets.it/film/hexe-il-regno-delle-streghe_2026-ed22b454-f69c-465c-869b-eddd47430f49/873007#sala"
+  },
+  {
+   "film": "4219",
+   "cinema": 171,
+   "date": "2026-12-08",
+   "time": "15:00",
+   "sala": "Sala 9",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003941/61277?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "4219",
+   "cinema": 152,
+   "date": "2026-12-08",
+   "time": "15:15",
+   "sala": "ARLECCHINO",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://arlecchino.popupcinema.18tickets.it/film/shrek-25th-anniversary_2001-ae462a70-57b9-4a45-bec6-bb4eaf0e5390/873240#sala"
   },
   {
    "film": "22877",
@@ -6143,6 +6518,17 @@
    ],
    "price": null,
    "url": "http://lumiere.cinetecabologna.18tickets.it/film/fiord_2026/784028#sala"
+  },
+  {
+   "film": "4219",
+   "cinema": 171,
+   "date": "2026-12-08",
+   "time": "16:50",
+   "sala": "Sala 5",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003941/61265?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "22883",
@@ -6378,6 +6764,17 @@
    "tags": [],
    "price": null,
    "url": "https://secure.webtic.it/angwt/webtic.aspx?lid=5373&kid=51&tpl=blue#/shoppingmode/it/25/5373/1854/37868"
+  },
+  {
+   "film": "4219",
+   "cinema": 171,
+   "date": "2026-12-08",
+   "time": "19:10",
+   "sala": "Sala 5",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003941/61042?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "22877",
@@ -6779,6 +7176,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003604/61288?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "4219",
+   "cinema": 171,
+   "date": "2026-12-09",
+   "time": "14:05",
+   "sala": "Sala 3",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003941/61284?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "21299",
    "cinema": 170,
    "date": "2026-12-09",
@@ -7139,6 +7547,17 @@
    "tags": [],
    "price": null,
    "url": "http://medica.popupcinema.18tickets.it/film/club-kid_2026-29bf1bac-7921-4550-808a-017c190d301e/869506#sala"
+  },
+  {
+   "film": "4219",
+   "cinema": 171,
+   "date": "2026-12-09",
+   "time": "19:15",
+   "sala": "Sala 5",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003941/61041?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "9348",
