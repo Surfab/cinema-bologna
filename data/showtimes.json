@@ -89,7 +89,7 @@
    "short": "Modernissimo",
    "address": "Piazza Re Enzo, 1",
    "url": "https://www.comingsoon.it/cinema/bologna/modernissimo/5817/",
-   "active": false
+   "active": true
   },
   {
    "id": 5085,
@@ -173,6 +173,27 @@
   }
  ],
  "films": [
+  {
+   "idf": "21694",
+   "cs_id": 68738,
+   "title": "Leviticus",
+   "original_title": "",
+   "genres": [
+    "Horror"
+   ],
+   "duration": 88,
+   "release_date": "2050-01-01",
+   "cast": [
+    "Joe Bird",
+    "Nicholas Hope",
+    "Shannon Berry",
+    "Jeremy Blewitt"
+   ],
+   "rating": 0.0,
+   "poster": "https://mr.comingsoon.it/imgdb/locandine/ico/def.jpg",
+   "scheda_url": "https://www.comingsoon.it/film/leviticus/68738/scheda/",
+   "trailer_url": "https://www.comingsoon.it/film/leviticus/68738/video/"
+  },
   {
    "idf": "23195",
    "cs_id": 69488,
@@ -312,7 +333,7 @@
     "Maxine Peake",
     "Shirley Henderson"
    ],
-   "rating": 3.3,
+   "rating": 3.2,
    "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/67779.jpg",
    "scheda_url": "https://www.comingsoon.it/film/i-swear/67779/scheda/",
    "trailer_url": "https://www.comingsoon.it/film/i-swear/67779/video/"
@@ -419,7 +440,7 @@
     "Valerio Mastandrea",
     "Indri Shiroka"
    ],
-   "rating": 3.8,
+   "rating": 3.9,
    "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/68256.jpg",
    "scheda_url": "https://www.comingsoon.it/film/e-andata-cosi/68256/scheda/",
    "trailer_url": "https://www.comingsoon.it/film/e-andata-cosi/68256/video/"
@@ -589,7 +610,7 @@
     "Giulia Nahmany",
     "Alin Panc"
    ],
-   "rating": 3.9,
+   "rating": 4.0,
    "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/67491.jpg",
    "scheda_url": "https://www.comingsoon.it/film/fjord/67491/scheda/",
    "trailer_url": "https://www.comingsoon.it/film/fjord/67491/video/"
@@ -805,6 +826,28 @@
    "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/62257.jpg",
    "scheda_url": "https://www.comingsoon.it/film/ernest-e-celestine-l-avventura-delle-7-note/62257/scheda/",
    "trailer_url": "https://www.comingsoon.it/film/ernest-e-celestine-l-avventura-delle-7-note/62257/video/"
+  },
+  {
+   "idf": "23173",
+   "cs_id": 41790,
+   "title": "La vendetta è mia",
+   "original_title": "Vengeance Is Mine",
+   "genres": [
+    "Poliziesco",
+    "Drammatico"
+   ],
+   "duration": 140,
+   "release_date": null,
+   "cast": [
+    "Ken Ogata",
+    "Rentarô Mikuni",
+    "Chocho Miyako",
+    "Mitsuko Baisho"
+   ],
+   "rating": 3.7,
+   "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/41790.jpg",
+   "scheda_url": "https://www.comingsoon.it/film/la-vendetta-e-mia/41790/scheda/",
+   "trailer_url": null
   }
  ],
  "shows": [
@@ -824,11 +867,11 @@
    "cinema": 170,
    "date": "2026-12-14",
    "time": "13:30",
-   "sala": "Medica",
+   "sala": "Sala 1",
    "vo": false,
    "tags": [],
    "price": null,
-   "url": "http://medica.popupcinema.18tickets.it/film/ernest-celestine-ernest-et-celestine-_2012-6f173164-317e-4aeb-a875-e359009711b7/879624#sala"
+   "url": null
   },
   {
    "film": "23010",
@@ -839,7 +882,7 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00004031/61459?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22883",
@@ -850,18 +893,18 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003833/61462?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22883",
    "cinema": 167,
    "date": "2026-12-14",
    "time": "14:20",
-   "sala": "Jolly",
+   "sala": "Sala 1",
    "vo": false,
    "tags": [],
    "price": 8.5,
-   "url": "http://jolly.popupcinema.18tickets.it/film/la-notte-delle-fragole_2026-5783c5bd-19dc-4de6-874b-0fed6a47b6db/878312#sala"
+   "url": null
   },
   {
    "film": "23028",
@@ -872,7 +915,7 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003596/61457?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22189",
@@ -883,31 +926,31 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003580/61461?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "23013",
    "cinema": 152,
    "date": "2026-12-14",
    "time": "15:00",
-   "sala": "ARLECCHINO",
+   "sala": "Sala 1",
    "vo": true,
    "tags": [
     "V.O."
    ],
    "price": 8.0,
-   "url": "http://arlecchino.popupcinema.18tickets.it/film/you-can-see-everything-original-version_2026/873583#sala"
+   "url": null
   },
   {
    "film": "22877",
    "cinema": 170,
    "date": "2026-12-14",
    "time": "15:00",
-   "sala": "Medica",
+   "sala": "Sala 1",
    "vo": false,
    "tags": [],
    "price": null,
-   "url": "http://medica.popupcinema.18tickets.it/film/club-kid_2026-56b0f21c-6249-4685-90af-2c0369ac0f3f/878270#sala"
+   "url": null
   },
   {
    "film": "22780",
@@ -918,18 +961,18 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003866/61451?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22389",
    "cinema": 174,
    "date": "2026-12-14",
    "time": "15:00",
-   "sala": "Odeon A",
+   "sala": "Sala A",
    "vo": false,
    "tags": [],
    "price": 10.0,
-   "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/877609#sala"
+   "url": null
   },
   {
    "film": "22941",
@@ -940,108 +983,95 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003465/61466?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "23010",
    "cinema": 174,
    "date": "2026-12-14",
    "time": "15:15",
-   "sala": "Odeon C",
+   "sala": "Sala C",
    "vo": false,
    "tags": [],
    "price": 8.0,
-   "url": "http://odeon.ccb.18tickets.it/film/il-corsetto-le-corset-_2026-fb50961f-1e70-46cd-9f6b-f0a96a206280/877640#sala"
+   "url": null
   },
   {
    "film": "22389",
    "cinema": 161,
    "date": "2026-12-14",
    "time": "15:30",
-   "sala": "Sala1",
+   "sala": "Sala 1",
    "vo": false,
    "tags": [],
    "price": null,
-   "url": "http://fossolo.ccroma.18tickets.it/film/succedera-questa-notte_2026-5f516c47-c1f1-4d76-8aa9-ec37a4a64c2c/1032587#sala"
+   "url": null
   },
   {
    "film": "22542",
    "cinema": 174,
    "date": "2026-12-14",
    "time": "15:45",
-   "sala": "Odeon D",
+   "sala": "Sala D",
    "vo": false,
    "tags": [],
    "price": 8.0,
-   "url": "http://odeon.ccb.18tickets.it/film/storie-parallele-histoires-paralleles-_2026/877694#sala"
+   "url": null
   },
   {
    "film": "23000",
    "cinema": 174,
    "date": "2026-12-14",
    "time": "15:45",
-   "sala": "Odeon B",
+   "sala": "Sala B",
    "vo": false,
    "tags": [],
    "price": 8.0,
-   "url": "http://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/877628#sala"
+   "url": null
   },
   {
    "film": "22287",
    "cinema": 178,
    "date": "2026-12-14",
    "time": "15:45",
-   "sala": "Rialto 2",
+   "sala": "Sala 2",
    "vo": false,
    "tags": [],
    "price": 8.0,
-   "url": "http://rialto.ccb.18tickets.it/film/wild-horse-nine_2026/877705#sala"
-  },
-  {
-   "film": "23013",
-   "cinema": 171,
-   "date": "2026-12-14",
-   "time": "16:00",
-   "sala": "Sala 7",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
-   "price": null,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00004011/61553?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22778",
    "cinema": 178,
    "date": "2026-12-14",
    "time": "16:00",
-   "sala": "Rialto 1",
+   "sala": "Sala 1",
    "vo": false,
    "tags": [],
    "price": 8.0,
-   "url": "http://rialto.ccb.18tickets.it/film/fjord-v-o-_2026-1e91106d-9a98-450b-bee6-b07015dd6b75/877651#sala"
+   "url": null
   },
   {
    "film": "21162",
    "cinema": 4587,
    "date": "2026-12-14",
    "time": "16:00",
-   "sala": "Europa Cinema",
+   "sala": "Sala 1",
    "vo": false,
    "tags": [],
    "price": 10.0,
-   "url": "http://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/877520#sala"
+   "url": null
   },
   {
    "film": "22389",
    "cinema": 5075,
    "date": "2026-12-14",
    "time": "16:00",
-   "sala": "Mastroianni",
+   "sala": "Sala Off. / Mastroianni",
    "vo": false,
    "tags": [],
    "price": 7.5,
-   "url": "http://lumiere.cinetecabologna.18tickets.it/film/succedera-questa-notte_2026-51ae0e8e-a07f-46a0-98e9-0bd4787c90bf/787241#sala"
+   "url": null
   },
   {
    "film": "22778",
@@ -1054,18 +1084,18 @@
     "V.O."
    ],
    "price": 7.5,
-   "url": "http://lumiere.cinetecabologna.18tickets.it/film/fiord_2026/787295#sala"
+   "url": null
   },
   {
    "film": "22983",
    "cinema": 167,
    "date": "2026-12-14",
    "time": "16:05",
-   "sala": "Jolly",
+   "sala": "Sala 1",
    "vo": false,
    "tags": [],
    "price": 8.5,
-   "url": "http://jolly.popupcinema.18tickets.it/film/hexe-il-regno-delle-streghe_2026-ed22b454-f69c-465c-869b-eddd47430f49/878318#sala"
+   "url": null
   },
   {
    "film": "22983",
@@ -1076,18 +1106,18 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003604/61454?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22850",
    "cinema": 161,
    "date": "2026-12-14",
    "time": "16:15",
-   "sala": "Sala 3",
+   "sala": "Sala 2",
    "vo": false,
    "tags": [],
    "price": null,
-   "url": "http://fossolo.ccroma.18tickets.it/film/il-rumore-delle-cose-nuove_2026-fed7f1bb-47ac-402a-b8ae-0e1fafec93e8/1032609#sala"
+   "url": null
   },
   {
    "film": "22389",
@@ -1098,29 +1128,29 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003495/61460?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22189",
    "cinema": 176,
    "date": "2026-12-14",
    "time": "16:30",
-   "sala": "CINEMA ORIONE",
+   "sala": "Sala 1",
    "vo": false,
    "tags": [],
    "price": 5.0,
-   "url": "https://secure.webtic.it/angwt/webtic.aspx?lid=5669&kid=51&tpl=blue#/shoppingmode/it/25/5669/1557/25131"
+   "url": null
   },
   {
    "film": "23100",
    "cinema": 179,
    "date": "2026-12-14",
    "time": "16:30",
-   "sala": "Roma D'Essai",
+   "sala": "Sala 1",
    "vo": false,
    "tags": [],
    "price": null,
-   "url": "http://roma.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/877544#sala"
+   "url": null
   },
   {
    "film": "22189",
@@ -1131,40 +1161,40 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003580/61463?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22389",
    "cinema": 174,
    "date": "2026-12-14",
    "time": "16:55",
-   "sala": "Odeon A",
+   "sala": "Sala A",
    "vo": false,
    "tags": [],
    "price": 10.0,
-   "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/877610#sala"
+   "url": null
   },
   {
    "film": "22941",
    "cinema": 171,
    "date": "2026-12-14",
    "time": "17:00",
-   "sala": "EPIC",
+   "sala": "Sala 1",
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003465/61334?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22189",
    "cinema": 174,
    "date": "2026-12-14",
    "time": "17:05",
-   "sala": "Odeon C",
+   "sala": "Sala C",
    "vo": false,
    "tags": [],
    "price": 10.0,
-   "url": "http://odeon.ccb.18tickets.it/film/se-domani-non-torno_2026-b194ecd7-5f05-43ec-b158-8ab8f3431333/877687#sala"
+   "url": null
   },
   {
    "film": "23010",
@@ -1175,29 +1205,29 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00004031/61458?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22389",
    "cinema": 161,
    "date": "2026-12-14",
    "time": "17:30",
-   "sala": "Sala1",
+   "sala": "Sala 1",
    "vo": false,
    "tags": [],
    "price": null,
-   "url": "http://fossolo.ccroma.18tickets.it/film/succedera-questa-notte_2026-5f516c47-c1f1-4d76-8aa9-ec37a4a64c2c/1032588#sala"
+   "url": null
   },
   {
    "film": "22877",
    "cinema": 170,
    "date": "2026-12-14",
    "time": "17:30",
-   "sala": "Medica",
+   "sala": "Sala 1",
    "vo": false,
    "tags": [],
    "price": null,
-   "url": "http://medica.popupcinema.18tickets.it/film/club-kid_2026-56b0f21c-6249-4685-90af-2c0369ac0f3f/878271#sala"
+   "url": null
   },
   {
    "film": "23015",
@@ -1208,18 +1238,18 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00004003/60809?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22796",
    "cinema": 5480,
    "date": "2026-12-14",
    "time": "17:30",
-   "sala": "Cervi",
+   "sala": "Sala 1",
    "vo": false,
    "tags": [],
    "price": 7.5,
-   "url": "http://cervi.cinetecabologna.18tickets.it/film/mustang_2026/787342#sala"
+   "url": null
   },
   {
    "film": "22941",
@@ -1230,97 +1260,97 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003465/61452?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22389",
    "cinema": 5075,
    "date": "2026-12-14",
    "time": "18:00",
-   "sala": "Mastroianni",
+   "sala": "Sala Off. / Mastroianni",
    "vo": false,
    "tags": [],
    "price": 7.5,
-   "url": "http://lumiere.cinetecabologna.18tickets.it/film/succedera-questa-notte_2026-51ae0e8e-a07f-46a0-98e9-0bd4787c90bf/787242#sala"
+   "url": null
   },
   {
    "film": "16839",
    "cinema": 167,
    "date": "2026-12-14",
    "time": "18:10",
-   "sala": "Jolly",
+   "sala": "Sala 1",
    "vo": false,
    "tags": [],
    "price": 8.5,
-   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-2_2024-4d82025c-b112-4587-9dc9-d0c8d9bd2671/877845#sala"
+   "url": null
   },
   {
    "film": "22778",
    "cinema": 178,
    "date": "2026-12-14",
    "time": "18:10",
-   "sala": "Rialto 2",
+   "sala": "Sala 2",
    "vo": false,
    "tags": [],
    "price": 10.0,
-   "url": "http://rialto.ccb.18tickets.it/film/fjord-v-o-_2026-1e91106d-9a98-450b-bee6-b07015dd6b75/877652#sala"
+   "url": null
   },
   {
    "film": "23013",
    "cinema": 152,
    "date": "2026-12-14",
    "time": "18:15",
-   "sala": "ARLECCHINO",
+   "sala": "Sala 1",
    "vo": true,
    "tags": [
     "V.O."
    ],
    "price": 8.0,
-   "url": "http://arlecchino.popupcinema.18tickets.it/film/you-can-see-everything-original-version_2026/873584#sala"
+   "url": null
   },
   {
    "film": "23000",
    "cinema": 174,
    "date": "2026-12-14",
    "time": "18:15",
-   "sala": "Odeon B",
+   "sala": "Sala B",
    "vo": false,
    "tags": [],
    "price": 10.0,
-   "url": "http://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/877629#sala"
+   "url": null
   },
   {
    "film": "22281",
    "cinema": 161,
    "date": "2026-12-14",
    "time": "18:30",
-   "sala": "Sala 3",
+   "sala": "Sala 2",
    "vo": false,
    "tags": [],
    "price": null,
-   "url": "http://fossolo.ccroma.18tickets.it/film/dio-ride_2026-a6c58b38-5e01-49cf-a869-53bbe5d4b63d/1032619#sala"
+   "url": null
   },
   {
    "film": "22189",
    "cinema": 174,
    "date": "2026-12-14",
    "time": "18:30",
-   "sala": "Odeon D",
+   "sala": "Sala D",
    "vo": false,
    "tags": [],
    "price": 10.0,
-   "url": "http://odeon.ccb.18tickets.it/film/se-domani-non-torno_2026-b194ecd7-5f05-43ec-b158-8ab8f3431333/877688#sala"
+   "url": null
   },
   {
    "film": "21162",
    "cinema": 4587,
    "date": "2026-12-14",
    "time": "18:30",
-   "sala": "Europa Cinema",
+   "sala": "Sala 1",
    "vo": false,
    "tags": [],
    "price": 10.0,
-   "url": "http://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/877521#sala"
+   "url": null
   },
   {
    "film": "22389",
@@ -1331,31 +1361,31 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003495/61467?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "23195",
    "cinema": 176,
    "date": "2026-12-14",
    "time": "18:45",
-   "sala": "CINEMA ORIONE",
+   "sala": "Sala 1",
    "vo": false,
    "tags": [],
    "price": 7.0,
-   "url": "https://secure.webtic.it/angwt/webtic.aspx?lid=5669&kid=51&tpl=blue#/shoppingmode/it/25/5669/1555/25121"
+   "url": null
   },
   {
    "film": "23100",
    "cinema": 179,
    "date": "2026-12-14",
    "time": "18:45",
-   "sala": "Roma D'Essai",
+   "sala": "Sala 1",
    "vo": true,
    "tags": [
     "V.O."
    ],
    "price": 10.0,
-   "url": "http://roma.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/877545#sala"
+   "url": null
   },
   {
    "film": "22778",
@@ -1368,7 +1398,7 @@
     "V.O."
    ],
    "price": 7.5,
-   "url": "http://lumiere.cinetecabologna.18tickets.it/film/fiord_2026/787296#sala"
+   "url": null
   },
   {
    "film": "22780",
@@ -1379,29 +1409,29 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003866/61455?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22389",
    "cinema": 174,
    "date": "2026-12-14",
    "time": "18:50",
-   "sala": "Odeon A",
+   "sala": "Sala A",
    "vo": false,
    "tags": [],
    "price": 10.0,
-   "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/877611#sala"
+   "url": null
   },
   {
    "film": "22287",
    "cinema": 178,
    "date": "2026-12-14",
    "time": "18:50",
-   "sala": "Rialto 1",
+   "sala": "Sala 1",
    "vo": false,
    "tags": [],
    "price": 10.0,
-   "url": "http://rialto.ccb.18tickets.it/film/wild-horse-nine_2026/877706#sala"
+   "url": null
   },
   {
    "film": "22091",
@@ -1423,7 +1453,7 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00004003/60803?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22219",
@@ -1434,18 +1464,18 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003519/61464?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22389",
    "cinema": 161,
    "date": "2026-12-14",
    "time": "19:30",
-   "sala": "Sala1",
+   "sala": "Sala 1",
    "vo": false,
    "tags": [],
    "price": null,
-   "url": "http://fossolo.ccroma.18tickets.it/film/succedera-questa-notte_2026-5f516c47-c1f1-4d76-8aa9-ec37a4a64c2c/1032589#sala"
+   "url": null
   },
   {
    "film": "23000",
@@ -1456,55 +1486,44 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003971/61080?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22542",
    "cinema": 5480,
    "date": "2026-12-14",
    "time": "19:30",
-   "sala": "Cervi",
+   "sala": "Sala 1",
    "vo": true,
    "tags": [
     "V.O."
    ],
    "price": 7.5,
-   "url": "http://cervi.cinetecabologna.18tickets.it/film/storie-parallele-histoires-paralleles-v-o-_2026-00b6a2ed-5612-4701-a7c8-adccf7683d93/787368#sala"
-  },
-  {
-   "film": "22883",
-   "cinema": 171,
-   "date": "2026-12-14",
-   "time": "19:50",
-   "sala": "Sala 7",
-   "vo": false,
-   "tags": [],
-   "price": null,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003833/61554?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "23013",
    "cinema": 170,
    "date": "2026-12-14",
    "time": "20:00",
-   "sala": "Medica",
+   "sala": "Sala 1",
    "vo": true,
    "tags": [
     "V.O."
    ],
    "price": null,
-   "url": "http://medica.popupcinema.18tickets.it/film/you-can-see-everything-original-version_2026/873590#sala"
+   "url": null
   },
   {
    "film": "22389",
    "cinema": 5075,
    "date": "2026-12-14",
    "time": "20:00",
-   "sala": "Mastroianni",
+   "sala": "Sala Off. / Mastroianni",
    "vo": false,
    "tags": [],
    "price": 7.5,
-   "url": "http://lumiere.cinetecabologna.18tickets.it/film/succedera-questa-notte_2026-51ae0e8e-a07f-46a0-98e9-0bd4787c90bf/787243#sala"
+   "url": null
   },
   {
    "film": "23013",
@@ -1517,101 +1536,101 @@
     "V.O."
    ],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00004011/61126?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22267",
    "cinema": 176,
    "date": "2026-12-14",
    "time": "20:30",
-   "sala": "CINEMA ORIONE",
+   "sala": "Sala 1",
    "vo": false,
    "tags": [],
    "price": 7.0,
-   "url": "https://secure.webtic.it/angwt/webtic.aspx?lid=5669&kid=51&tpl=blue#/shoppingmode/it/25/5669/1552/25110"
+   "url": null
   },
   {
    "film": "22850",
    "cinema": 161,
    "date": "2026-12-14",
    "time": "20:45",
-   "sala": "Sala 3",
+   "sala": "Sala 2",
    "vo": false,
    "tags": [],
    "price": null,
-   "url": "http://fossolo.ccroma.18tickets.it/film/il-rumore-delle-cose-nuove_2026-fed7f1bb-47ac-402a-b8ae-0e1fafec93e8/1032610#sala"
+   "url": null
   },
   {
    "film": "23000",
    "cinema": 174,
    "date": "2026-12-14",
    "time": "20:45",
-   "sala": "Odeon D",
+   "sala": "Sala D",
    "vo": true,
    "tags": [
     "V.O."
    ],
    "price": 10.0,
-   "url": "http://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-259cd92f-2a0f-4de0-b529-65a865cae510/877615#sala"
+   "url": null
   },
   {
    "film": "16839",
    "cinema": 171,
    "date": "2026-12-14",
    "time": "20:50",
-   "sala": "EPIC",
+   "sala": "Sala 1",
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003974/60795?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22389",
    "cinema": 174,
    "date": "2026-12-14",
    "time": "21:00",
-   "sala": "Odeon B",
+   "sala": "Sala A",
    "vo": false,
    "tags": [],
    "price": 10.0,
-   "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/877612#sala"
+   "url": null
   },
   {
    "film": "22392",
    "cinema": 174,
    "date": "2026-12-14",
    "time": "21:00",
-   "sala": "Odeon C",
+   "sala": "Sala C",
    "vo": false,
    "tags": [],
    "price": 10.0,
-   "url": "http://odeon.ccb.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026/877667#sala"
+   "url": null
   },
   {
    "film": "22778",
    "cinema": 178,
    "date": "2026-12-14",
    "time": "21:00",
-   "sala": "Rialto 2",
+   "sala": "Sala 2",
    "vo": true,
    "tags": [
     "V.O."
    ],
    "price": 10.0,
-   "url": "http://rialto.ccb.18tickets.it/film/fjord-v-o-_2026-896db6fe-7cf3-452b-8430-8ffbfed886fc/877671#sala"
+   "url": null
   },
   {
    "film": "23100",
    "cinema": 179,
    "date": "2026-12-14",
    "time": "21:00",
-   "sala": "Roma D'Essai",
+   "sala": "Sala 1",
    "vo": true,
    "tags": [
     "V.O."
    ],
    "price": 10.0,
-   "url": "http://roma.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6a9286e0-9e89-4dae-9288-bc2596274f5a/877553#sala"
+   "url": null
   },
   {
    "film": "22941",
@@ -1622,33 +1641,59 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003465/61468?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22877",
    "cinema": 152,
    "date": "2026-12-14",
    "time": "21:15",
-   "sala": "ARLECCHINO",
+   "sala": "Sala 1",
    "vo": true,
    "tags": [
     "V.O."
    ],
    "price": 8.0,
-   "url": "http://arlecchino.popupcinema.18tickets.it/film/club-kid_2026-29bf1bac-7921-4550-808a-017c190d301e/878217#sala"
+   "url": null
   },
   {
    "film": "22287",
    "cinema": 178,
    "date": "2026-12-14",
    "time": "21:15",
-   "sala": "Rialto 1",
+   "sala": "Sala 1",
    "vo": true,
    "tags": [
     "V.O."
    ],
    "price": 10.0,
-   "url": "http://rialto.ccb.18tickets.it/film/wild-horse-nine_2026-e31f5ef5-fb22-4912-8834-4f256667200a/877718#sala"
+   "url": null
+  },
+  {
+   "film": "21694",
+   "cinema": 4587,
+   "date": "2026-12-14",
+   "time": "21:15",
+   "sala": "Sala 1",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": 7.0,
+   "url": null
+  },
+  {
+   "film": "23173",
+   "cinema": 5817,
+   "date": "2026-12-14",
+   "time": "21:15",
+   "sala": "Sala 1",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": 6.0,
+   "url": null
   },
   {
    "film": "23028",
@@ -1659,18 +1704,18 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003596/61453?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22389",
    "cinema": 161,
    "date": "2026-12-14",
    "time": "21:30",
-   "sala": "Sala1",
+   "sala": "Sala 1",
    "vo": false,
    "tags": [],
    "price": null,
-   "url": "http://fossolo.ccroma.18tickets.it/film/succedera-questa-notte_2026-5f516c47-c1f1-4d76-8aa9-ec37a4a64c2c/1032590#sala"
+   "url": null
   },
   {
    "film": "23072",
@@ -1690,11 +1735,11 @@
    "cinema": 167,
    "date": "2026-12-14",
    "time": "21:30",
-   "sala": "Jolly",
+   "sala": "Sala 1",
    "vo": false,
    "tags": [],
    "price": 8.5,
-   "url": "http://jolly.popupcinema.18tickets.it/film/la-notte-delle-fragole_2026-5783c5bd-19dc-4de6-874b-0fed6a47b6db/878313#sala"
+   "url": null
   },
   {
    "film": "22780",
@@ -1705,7 +1750,7 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003866/61465?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "16839",
@@ -1718,7 +1763,7 @@
     "V.O."
    ],
    "price": 7.5,
-   "url": "http://lumiere.cinetecabologna.18tickets.it/film/dune-parte-2_2024-a0974216-d0c4-4a2e-87b2-1b4140c2814e/778278#sala"
+   "url": null
   },
   {
    "film": "22389",
@@ -1729,7 +1774,7 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003495/61456?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "8135",
@@ -1740,42 +1785,31 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00004021/61090?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22287",
    "cinema": 5075,
    "date": "2026-12-14",
    "time": "22:00",
-   "sala": "Mastroianni",
+   "sala": "Sala Off. / Mastroianni",
    "vo": true,
    "tags": [
     "V.O."
    ],
    "price": 7.5,
-   "url": "http://lumiere.cinetecabologna.18tickets.it/film/wild-horse-nine_2026-348b1da7-0d90-4a92-b1a3-3368c4315c7f/787263#sala"
+   "url": null
   },
   {
    "film": "22796",
    "cinema": 5480,
    "date": "2026-12-14",
    "time": "22:00",
-   "sala": "Cervi",
+   "sala": "Sala 1",
    "vo": false,
    "tags": [],
    "price": 7.5,
-   "url": "http://cervi.cinetecabologna.18tickets.it/film/mustang_2026/787343#sala"
-  },
-  {
-   "film": "22189",
-   "cinema": 171,
-   "date": "2026-12-14",
-   "time": "22:10",
-   "sala": "Sala 7",
-   "vo": false,
-   "tags": [],
-   "price": null,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003580/61555?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22219",
@@ -1786,7 +1820,7 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003519/61081?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "23010",
@@ -2699,6 +2733,28 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003833/61524?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "23000",
+   "cinema": 174,
+   "date": "2026-12-16",
+   "time": "15:45",
+   "sala": "Odeon D",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/877632#sala"
+  },
+  {
+   "film": "23010",
+   "cinema": 174,
+   "date": "2026-12-16",
+   "time": "15:45",
+   "sala": "Odeon C",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/il-corsetto-le-corset-_2026-fb50961f-1e70-46cd-9f6b-f0a96a206280/877639#sala"
+  },
+  {
    "film": "22287",
    "cinema": 178,
    "date": "2026-12-16",
@@ -2811,6 +2867,17 @@
    "url": "http://cervi.cinetecabologna.18tickets.it/film/mustang_2026/787344#sala"
   },
   {
+   "film": "22392",
+   "cinema": 174,
+   "date": "2026-12-16",
+   "time": "17:35",
+   "sala": "Odeon C",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026/877665#sala"
+  },
+  {
    "film": "22778",
    "cinema": 178,
    "date": "2026-12-16",
@@ -2820,6 +2887,17 @@
    "tags": [],
    "price": null,
    "url": "http://rialto.ccb.18tickets.it/film/fjord-v-o-_2026-1e91106d-9a98-450b-bee6-b07015dd6b75/877656#sala"
+  },
+  {
+   "film": "23000",
+   "cinema": 174,
+   "date": "2026-12-16",
+   "time": "18:15",
+   "sala": "Odeon D",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/880665#sala"
   },
   {
    "film": "22281",
@@ -2903,6 +2981,17 @@
    "url": "http://fossolo.ccroma.18tickets.it/film/succedera-questa-notte_2026-5f516c47-c1f1-4d76-8aa9-ec37a4a64c2c/1032597#sala"
   },
   {
+   "film": "22189",
+   "cinema": 174,
+   "date": "2026-12-16",
+   "time": "19:30",
+   "sala": "Odeon C",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/se-domani-non-torno_2026-b194ecd7-5f05-43ec-b158-8ab8f3431333/877684#sala"
+  },
+  {
    "film": "22389",
    "cinema": 174,
    "date": "2026-12-16",
@@ -2960,6 +3049,19 @@
    "tags": [],
    "price": null,
    "url": "http://fossolo.ccroma.18tickets.it/film/il-rumore-delle-cose-nuove_2026-fed7f1bb-47ac-402a-b8ae-0e1fafec93e8/1032614#sala"
+  },
+  {
+   "film": "23000",
+   "cinema": 174,
+   "date": "2026-12-16",
+   "time": "20:45",
+   "sala": "Odeon D",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-259cd92f-2a0f-4de0-b529-65a865cae510/877617#sala"
   },
   {
    "film": "22778",
@@ -3047,6 +3149,17 @@
    "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/877608#sala"
   },
   {
+   "film": "22392",
+   "cinema": 174,
+   "date": "2026-12-16",
+   "time": "21:30",
+   "sala": "Odeon C",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026/877666#sala"
+  },
+  {
    "film": "22796",
    "cinema": 5480,
    "date": "2026-12-16",
@@ -3071,6 +3184,851 @@
    "url": "http://lumiere.cinetecabologna.18tickets.it/film/wild-horse-nine_2026-348b1da7-0d90-4a92-b1a3-3368c4315c7f/787285#sala"
   },
   {
+   "film": "22389",
+   "cinema": 174,
+   "date": "2026-12-17",
+   "time": "15:15",
+   "sala": "Odeon A",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880779#sala"
+  },
+  {
+   "film": "23000",
+   "cinema": 174,
+   "date": "2026-12-17",
+   "time": "16:00",
+   "sala": "Odeon D",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/880861#sala"
+  },
+  {
+   "film": "22287",
+   "cinema": 178,
+   "date": "2026-12-17",
+   "time": "16:00",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/wild-horse-nine_2026/880701#sala"
+  },
+  {
+   "film": "21162",
+   "cinema": 4587,
+   "date": "2026-12-17",
+   "time": "16:00",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880726#sala"
+  },
+  {
+   "film": "23100",
+   "cinema": 179,
+   "date": "2026-12-17",
+   "time": "16:30",
+   "sala": "Roma D'Essai",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://roma.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/880749#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 174,
+   "date": "2026-12-17",
+   "time": "17:20",
+   "sala": "Odeon A",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880780#sala"
+  },
+  {
+   "film": "23000",
+   "cinema": 174,
+   "date": "2026-12-17",
+   "time": "18:30",
+   "sala": "Odeon D",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/880862#sala"
+  },
+  {
+   "film": "22287",
+   "cinema": 178,
+   "date": "2026-12-17",
+   "time": "18:30",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/wild-horse-nine_2026/880702#sala"
+  },
+  {
+   "film": "21162",
+   "cinema": 4587,
+   "date": "2026-12-17",
+   "time": "18:30",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880727#sala"
+  },
+  {
+   "film": "23100",
+   "cinema": 179,
+   "date": "2026-12-17",
+   "time": "18:45",
+   "sala": "Roma D'Essai",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://roma.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/880750#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 174,
+   "date": "2026-12-17",
+   "time": "19:25",
+   "sala": "Odeon A",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880781#sala"
+  },
+  {
+   "film": "23000",
+   "cinema": 174,
+   "date": "2026-12-17",
+   "time": "21:00",
+   "sala": "Odeon D",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-259cd92f-2a0f-4de0-b529-65a865cae510/880879#sala"
+  },
+  {
+   "film": "22287",
+   "cinema": 178,
+   "date": "2026-12-17",
+   "time": "21:00",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/wild-horse-nine_2026-e31f5ef5-fb22-4912-8834-4f256667200a/880718#sala"
+  },
+  {
+   "film": "23100",
+   "cinema": 179,
+   "date": "2026-12-17",
+   "time": "21:00",
+   "sala": "Roma D'Essai",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://roma.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6a9286e0-9e89-4dae-9288-bc2596274f5a/880723#sala"
+  },
+  {
+   "film": "21162",
+   "cinema": 4587,
+   "date": "2026-12-17",
+   "time": "21:00",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880728#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 174,
+   "date": "2026-12-17",
+   "time": "21:30",
+   "sala": "Odeon A",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880782#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 174,
+   "date": "2026-12-18",
+   "time": "15:15",
+   "sala": "Odeon A",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880783#sala"
+  },
+  {
+   "film": "23000",
+   "cinema": 174,
+   "date": "2026-12-18",
+   "time": "16:00",
+   "sala": "Odeon D",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/880864#sala"
+  },
+  {
+   "film": "22287",
+   "cinema": 178,
+   "date": "2026-12-18",
+   "time": "16:00",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/wild-horse-nine_2026/880703#sala"
+  },
+  {
+   "film": "21162",
+   "cinema": 4587,
+   "date": "2026-12-18",
+   "time": "16:00",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880729#sala"
+  },
+  {
+   "film": "23100",
+   "cinema": 179,
+   "date": "2026-12-18",
+   "time": "16:30",
+   "sala": "Roma D'Essai",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://roma.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/880751#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 174,
+   "date": "2026-12-18",
+   "time": "17:20",
+   "sala": "Odeon A",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880784#sala"
+  },
+  {
+   "film": "23000",
+   "cinema": 174,
+   "date": "2026-12-18",
+   "time": "18:30",
+   "sala": "Odeon D",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/880863#sala"
+  },
+  {
+   "film": "22287",
+   "cinema": 178,
+   "date": "2026-12-18",
+   "time": "18:30",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/wild-horse-nine_2026/880704#sala"
+  },
+  {
+   "film": "21162",
+   "cinema": 4587,
+   "date": "2026-12-18",
+   "time": "18:30",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880730#sala"
+  },
+  {
+   "film": "23100",
+   "cinema": 179,
+   "date": "2026-12-18",
+   "time": "18:45",
+   "sala": "Roma D'Essai",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://roma.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/880752#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 174,
+   "date": "2026-12-18",
+   "time": "19:25",
+   "sala": "Odeon A",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880785#sala"
+  },
+  {
+   "film": "23000",
+   "cinema": 174,
+   "date": "2026-12-18",
+   "time": "21:00",
+   "sala": "Odeon D",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/880865#sala"
+  },
+  {
+   "film": "22189",
+   "cinema": 176,
+   "date": "2026-12-18",
+   "time": "21:00",
+   "sala": "CINEMA ORIONE",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://secure.webtic.it/angwt/webtic.aspx?lid=5669&kid=51&tpl=blue#/shoppingmode/it/25/5669/1557/25134"
+  },
+  {
+   "film": "22287",
+   "cinema": 178,
+   "date": "2026-12-18",
+   "time": "21:00",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/wild-horse-nine_2026/880715#sala"
+  },
+  {
+   "film": "23100",
+   "cinema": 179,
+   "date": "2026-12-18",
+   "time": "21:00",
+   "sala": "Roma D'Essai",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://roma.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/880753#sala"
+  },
+  {
+   "film": "21162",
+   "cinema": 4587,
+   "date": "2026-12-18",
+   "time": "21:00",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880732#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 174,
+   "date": "2026-12-18",
+   "time": "21:30",
+   "sala": "Odeon A",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880786#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 174,
+   "date": "2026-12-19",
+   "time": "15:15",
+   "sala": "Odeon A",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880787#sala"
+  },
+  {
+   "film": "23000",
+   "cinema": 174,
+   "date": "2026-12-19",
+   "time": "16:00",
+   "sala": "Odeon D",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/880867#sala"
+  },
+  {
+   "film": "22287",
+   "cinema": 178,
+   "date": "2026-12-19",
+   "time": "16:00",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/wild-horse-nine_2026/880705#sala"
+  },
+  {
+   "film": "21162",
+   "cinema": 4587,
+   "date": "2026-12-19",
+   "time": "16:00",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880733#sala"
+  },
+  {
+   "film": "23100",
+   "cinema": 179,
+   "date": "2026-12-19",
+   "time": "16:30",
+   "sala": "Roma D'Essai",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://roma.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/880754#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 174,
+   "date": "2026-12-19",
+   "time": "17:20",
+   "sala": "Odeon A",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880788#sala"
+  },
+  {
+   "film": "23000",
+   "cinema": 174,
+   "date": "2026-12-19",
+   "time": "18:30",
+   "sala": "Odeon D",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/880868#sala"
+  },
+  {
+   "film": "22189",
+   "cinema": 176,
+   "date": "2026-12-19",
+   "time": "18:30",
+   "sala": "CINEMA ORIONE",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://secure.webtic.it/angwt/webtic.aspx?lid=5669&kid=51&tpl=blue#/shoppingmode/it/25/5669/1557/25136"
+  },
+  {
+   "film": "22287",
+   "cinema": 178,
+   "date": "2026-12-19",
+   "time": "18:30",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/wild-horse-nine_2026/880706#sala"
+  },
+  {
+   "film": "21162",
+   "cinema": 4587,
+   "date": "2026-12-19",
+   "time": "18:30",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880734#sala"
+  },
+  {
+   "film": "23100",
+   "cinema": 179,
+   "date": "2026-12-19",
+   "time": "18:45",
+   "sala": "Roma D'Essai",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://roma.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/880755#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 174,
+   "date": "2026-12-19",
+   "time": "19:25",
+   "sala": "Odeon A",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880789#sala"
+  },
+  {
+   "film": "23000",
+   "cinema": 174,
+   "date": "2026-12-19",
+   "time": "21:00",
+   "sala": "Odeon D",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/880866#sala"
+  },
+  {
+   "film": "22287",
+   "cinema": 178,
+   "date": "2026-12-19",
+   "time": "21:00",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/wild-horse-nine_2026/880716#sala"
+  },
+  {
+   "film": "23100",
+   "cinema": 179,
+   "date": "2026-12-19",
+   "time": "21:00",
+   "sala": "Roma D'Essai",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://roma.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/880756#sala"
+  },
+  {
+   "film": "21162",
+   "cinema": 4587,
+   "date": "2026-12-19",
+   "time": "21:00",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880735#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 174,
+   "date": "2026-12-19",
+   "time": "21:30",
+   "sala": "Odeon A",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880790#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 174,
+   "date": "2026-12-20",
+   "time": "15:15",
+   "sala": "Odeon A",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880791#sala"
+  },
+  {
+   "film": "22189",
+   "cinema": 176,
+   "date": "2026-12-20",
+   "time": "15:30",
+   "sala": "CINEMA ORIONE",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://secure.webtic.it/angwt/webtic.aspx?lid=5669&kid=51&tpl=blue#/shoppingmode/it/25/5669/1557/25138"
+  },
+  {
+   "film": "23000",
+   "cinema": 174,
+   "date": "2026-12-20",
+   "time": "16:00",
+   "sala": "Odeon D",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/880869#sala"
+  },
+  {
+   "film": "22287",
+   "cinema": 178,
+   "date": "2026-12-20",
+   "time": "16:00",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/wild-horse-nine_2026/880707#sala"
+  },
+  {
+   "film": "21162",
+   "cinema": 4587,
+   "date": "2026-12-20",
+   "time": "16:00",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880736#sala"
+  },
+  {
+   "film": "23100",
+   "cinema": 179,
+   "date": "2026-12-20",
+   "time": "16:30",
+   "sala": "Roma D'Essai",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://roma.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/880757#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 174,
+   "date": "2026-12-20",
+   "time": "17:20",
+   "sala": "Odeon A",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880792#sala"
+  },
+  {
+   "film": "23000",
+   "cinema": 174,
+   "date": "2026-12-20",
+   "time": "18:30",
+   "sala": "Odeon D",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/880870#sala"
+  },
+  {
+   "film": "22287",
+   "cinema": 178,
+   "date": "2026-12-20",
+   "time": "18:30",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/wild-horse-nine_2026/880708#sala"
+  },
+  {
+   "film": "21162",
+   "cinema": 4587,
+   "date": "2026-12-20",
+   "time": "18:30",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880737#sala"
+  },
+  {
+   "film": "23100",
+   "cinema": 179,
+   "date": "2026-12-20",
+   "time": "18:45",
+   "sala": "Roma D'Essai",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://roma.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/880758#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 174,
+   "date": "2026-12-20",
+   "time": "19:25",
+   "sala": "Odeon A",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880793#sala"
+  },
+  {
+   "film": "23000",
+   "cinema": 174,
+   "date": "2026-12-20",
+   "time": "21:00",
+   "sala": "Odeon D",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-259cd92f-2a0f-4de0-b529-65a865cae510/880880#sala"
+  },
+  {
+   "film": "22287",
+   "cinema": 178,
+   "date": "2026-12-20",
+   "time": "21:00",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/wild-horse-nine_2026-e31f5ef5-fb22-4912-8834-4f256667200a/880719#sala"
+  },
+  {
+   "film": "23100",
+   "cinema": 179,
+   "date": "2026-12-20",
+   "time": "21:00",
+   "sala": "Roma D'Essai",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://roma.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6a9286e0-9e89-4dae-9288-bc2596274f5a/880724#sala"
+  },
+  {
+   "film": "21162",
+   "cinema": 4587,
+   "date": "2026-12-20",
+   "time": "21:00",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880738#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 174,
+   "date": "2026-12-20",
+   "time": "21:30",
+   "sala": "Odeon A",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880794#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 174,
+   "date": "2026-12-21",
+   "time": "15:15",
+   "sala": "Odeon A",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880795#sala"
+  },
+  {
+   "film": "23000",
+   "cinema": 174,
+   "date": "2026-12-21",
+   "time": "16:00",
+   "sala": "Odeon D",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/880871#sala"
+  },
+  {
+   "film": "22287",
+   "cinema": 178,
+   "date": "2026-12-21",
+   "time": "16:00",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/wild-horse-nine_2026/880709#sala"
+  },
+  {
+   "film": "21162",
+   "cinema": 4587,
+   "date": "2026-12-21",
+   "time": "16:00",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880739#sala"
+  },
+  {
+   "film": "23100",
+   "cinema": 179,
+   "date": "2026-12-21",
+   "time": "16:30",
+   "sala": "Roma D'Essai",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://roma.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/880759#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 174,
+   "date": "2026-12-21",
+   "time": "17:20",
+   "sala": "Odeon A",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880796#sala"
+  },
+  {
    "film": "22983",
    "cinema": 171,
    "date": "2026-12-21",
@@ -3080,6 +4038,507 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003604/61499?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23000",
+   "cinema": 174,
+   "date": "2026-12-21",
+   "time": "18:30",
+   "sala": "Odeon D",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/880872#sala"
+  },
+  {
+   "film": "22287",
+   "cinema": 178,
+   "date": "2026-12-21",
+   "time": "18:30",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/wild-horse-nine_2026/880710#sala"
+  },
+  {
+   "film": "21162",
+   "cinema": 4587,
+   "date": "2026-12-21",
+   "time": "18:30",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880740#sala"
+  },
+  {
+   "film": "23100",
+   "cinema": 179,
+   "date": "2026-12-21",
+   "time": "18:45",
+   "sala": "Roma D'Essai",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://roma.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/880760#sala"
+  },
+  {
+   "film": "23195",
+   "cinema": 176,
+   "date": "2026-12-21",
+   "time": "19:00",
+   "sala": "CINEMA ORIONE",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://secure.webtic.it/angwt/webtic.aspx?lid=5669&kid=51&tpl=blue#/shoppingmode/it/25/5669/1555/25142"
+  },
+  {
+   "film": "22389",
+   "cinema": 174,
+   "date": "2026-12-21",
+   "time": "19:25",
+   "sala": "Odeon A",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880797#sala"
+  },
+  {
+   "film": "23000",
+   "cinema": 174,
+   "date": "2026-12-21",
+   "time": "21:00",
+   "sala": "Odeon D",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-259cd92f-2a0f-4de0-b529-65a865cae510/880881#sala"
+  },
+  {
+   "film": "22287",
+   "cinema": 178,
+   "date": "2026-12-21",
+   "time": "21:00",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/wild-horse-nine_2026-e31f5ef5-fb22-4912-8834-4f256667200a/880720#sala"
+  },
+  {
+   "film": "23100",
+   "cinema": 179,
+   "date": "2026-12-21",
+   "time": "21:00",
+   "sala": "Roma D'Essai",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://roma.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6a9286e0-9e89-4dae-9288-bc2596274f5a/880725#sala"
+  },
+  {
+   "film": "21162",
+   "cinema": 4587,
+   "date": "2026-12-21",
+   "time": "21:00",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880741#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 174,
+   "date": "2026-12-21",
+   "time": "21:30",
+   "sala": "Odeon A",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880798#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 174,
+   "date": "2026-12-22",
+   "time": "15:15",
+   "sala": "Odeon A",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880799#sala"
+  },
+  {
+   "film": "23000",
+   "cinema": 174,
+   "date": "2026-12-22",
+   "time": "16:00",
+   "sala": "Odeon D",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/880873#sala"
+  },
+  {
+   "film": "22287",
+   "cinema": 178,
+   "date": "2026-12-22",
+   "time": "16:00",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/wild-horse-nine_2026/880711#sala"
+  },
+  {
+   "film": "21162",
+   "cinema": 4587,
+   "date": "2026-12-22",
+   "time": "16:00",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880742#sala"
+  },
+  {
+   "film": "23100",
+   "cinema": 179,
+   "date": "2026-12-22",
+   "time": "16:30",
+   "sala": "Roma D'Essai",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://roma.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/880761#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 174,
+   "date": "2026-12-22",
+   "time": "17:20",
+   "sala": "Odeon A",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880800#sala"
+  },
+  {
+   "film": "23000",
+   "cinema": 174,
+   "date": "2026-12-22",
+   "time": "18:30",
+   "sala": "Odeon D",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/880874#sala"
+  },
+  {
+   "film": "22287",
+   "cinema": 178,
+   "date": "2026-12-22",
+   "time": "18:30",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/wild-horse-nine_2026/880712#sala"
+  },
+  {
+   "film": "21162",
+   "cinema": 4587,
+   "date": "2026-12-22",
+   "time": "18:30",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880743#sala"
+  },
+  {
+   "film": "23100",
+   "cinema": 179,
+   "date": "2026-12-22",
+   "time": "18:45",
+   "sala": "Roma D'Essai",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://roma.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/880762#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 174,
+   "date": "2026-12-22",
+   "time": "19:25",
+   "sala": "Odeon A",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880801#sala"
+  },
+  {
+   "film": "23000",
+   "cinema": 174,
+   "date": "2026-12-22",
+   "time": "21:00",
+   "sala": "Odeon D",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-259cd92f-2a0f-4de0-b529-65a865cae510/880882#sala"
+  },
+  {
+   "film": "22287",
+   "cinema": 178,
+   "date": "2026-12-22",
+   "time": "21:00",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/wild-horse-nine_2026-e31f5ef5-fb22-4912-8834-4f256667200a/880721#sala"
+  },
+  {
+   "film": "23100",
+   "cinema": 179,
+   "date": "2026-12-22",
+   "time": "21:00",
+   "sala": "Roma D'Essai",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://roma.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6a9286e0-9e89-4dae-9288-bc2596274f5a/880731#sala"
+  },
+  {
+   "film": "21162",
+   "cinema": 4587,
+   "date": "2026-12-22",
+   "time": "21:00",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880744#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 174,
+   "date": "2026-12-22",
+   "time": "21:30",
+   "sala": "Odeon A",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880802#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 174,
+   "date": "2026-12-23",
+   "time": "15:15",
+   "sala": "Odeon A",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880803#sala"
+  },
+  {
+   "film": "23000",
+   "cinema": 174,
+   "date": "2026-12-23",
+   "time": "16:00",
+   "sala": "Odeon D",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/880875#sala"
+  },
+  {
+   "film": "22287",
+   "cinema": 178,
+   "date": "2026-12-23",
+   "time": "16:00",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/wild-horse-nine_2026/880713#sala"
+  },
+  {
+   "film": "21162",
+   "cinema": 4587,
+   "date": "2026-12-23",
+   "time": "16:00",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880745#sala"
+  },
+  {
+   "film": "23100",
+   "cinema": 179,
+   "date": "2026-12-23",
+   "time": "16:30",
+   "sala": "Roma D'Essai",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://roma.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/880763#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 174,
+   "date": "2026-12-23",
+   "time": "17:20",
+   "sala": "Odeon A",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880804#sala"
+  },
+  {
+   "film": "23000",
+   "cinema": 174,
+   "date": "2026-12-23",
+   "time": "18:30",
+   "sala": "Odeon D",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/880876#sala"
+  },
+  {
+   "film": "22287",
+   "cinema": 178,
+   "date": "2026-12-23",
+   "time": "18:30",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/wild-horse-nine_2026/880714#sala"
+  },
+  {
+   "film": "21162",
+   "cinema": 4587,
+   "date": "2026-12-23",
+   "time": "18:30",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880746#sala"
+  },
+  {
+   "film": "23100",
+   "cinema": 179,
+   "date": "2026-12-23",
+   "time": "18:45",
+   "sala": "Roma D'Essai",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://roma.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/880764#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 174,
+   "date": "2026-12-23",
+   "time": "19:25",
+   "sala": "Odeon A",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880805#sala"
+  },
+  {
+   "film": "23000",
+   "cinema": 174,
+   "date": "2026-12-23",
+   "time": "21:00",
+   "sala": "Odeon D",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-259cd92f-2a0f-4de0-b529-65a865cae510/880883#sala"
+  },
+  {
+   "film": "22287",
+   "cinema": 178,
+   "date": "2026-12-23",
+   "time": "21:00",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/wild-horse-nine_2026-e31f5ef5-fb22-4912-8834-4f256667200a/880722#sala"
+  },
+  {
+   "film": "23100",
+   "cinema": 179,
+   "date": "2026-12-23",
+   "time": "21:00",
+   "sala": "Roma D'Essai",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://roma.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6a9286e0-9e89-4dae-9288-bc2596274f5a/880748#sala"
+  },
+  {
+   "film": "21162",
+   "cinema": 4587,
+   "date": "2026-12-23",
+   "time": "21:00",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880747#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 174,
+   "date": "2026-12-23",
+   "time": "21:30",
+   "sala": "Odeon A",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880806#sala"
   },
   {
    "film": "8135",
