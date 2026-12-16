@@ -298,7 +298,7 @@
     "Maxine Peake",
     "Shirley Henderson"
    ],
-   "rating": 3.2,
+   "rating": 3.5,
    "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/67779.jpg",
    "scheda_url": "https://www.comingsoon.it/film/i-swear/67779/scheda/",
    "trailer_url": "https://www.comingsoon.it/film/i-swear/67779/video/"
@@ -689,26 +689,15 @@
  ],
  "shows": [
   {
-   "film": "22389",
-   "cinema": 5075,
-   "date": "2026-12-16",
-   "time": "10:00",
-   "sala": "Scorsese",
-   "vo": false,
-   "tags": [],
-   "price": null,
-   "url": "http://lumiere.cinetecabologna.18tickets.it/film/succedera-questa-notte_2026-51ae0e8e-a07f-46a0-98e9-0bd4787c90bf/788556#sala"
-  },
-  {
    "film": "22699",
    "cinema": 171,
    "date": "2026-12-16",
    "time": "10:40",
-   "sala": "EPIC",
+   "sala": "Sala 1",
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61441?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22389",
@@ -719,18 +708,18 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003495/61517?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22699",
    "cinema": 170,
    "date": "2026-12-16",
    "time": "11:00",
-   "sala": "Medica",
+   "sala": "Sala 1",
    "vo": false,
    "tags": [],
    "price": null,
-   "url": "http://medica.popupcinema.18tickets.it/film/avengers-doomsday_2026-54bbefe5-34d7-4917-8e22-5b7a54532a4a/839052#sala"
+   "url": null
   },
   {
    "film": "22699",
@@ -741,7 +730,7 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/59133?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "23015",
@@ -752,7 +741,7 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00004003/61546?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22699",
@@ -763,7 +752,7 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/59444?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22699",
@@ -774,7 +763,7 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61523?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22440",
@@ -785,7 +774,7 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003598/61538?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22699",
@@ -796,7 +785,7 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/59128?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22699",
@@ -807,7 +796,7 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/59443?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22699",
@@ -818,7 +807,7 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/59124?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22440",
@@ -829,18 +818,18 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003598/59749?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22699",
    "cinema": 171,
    "date": "2026-12-16",
    "time": "14:10",
-   "sala": "EPIC",
+   "sala": "Sala 1",
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/60607?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22699",
@@ -851,53 +840,42 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/59134?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22038",
    "cinema": 152,
    "date": "2026-12-16",
    "time": "14:45",
-   "sala": "ARLECCHINO",
+   "sala": "Sala 1",
    "vo": true,
    "tags": [
     "V.O."
    ],
    "price": 5.0,
-   "url": "http://arlecchino.popupcinema.18tickets.it/film/l-hangar-rosso_2026-cd1aff9f-5382-4c07-9b9d-81b9d544b363/879561#sala"
-  },
-  {
-   "film": "22699",
-   "cinema": 170,
-   "date": "2026-12-16",
-   "time": "14:45",
-   "sala": "Medica",
-   "vo": false,
-   "tags": [],
-   "price": null,
-   "url": "http://medica.popupcinema.18tickets.it/film/avengers-doomsday_2026-fb8c6550-42dc-4592-8c4d-f8639a486d7e/839035#sala"
+   "url": null
   },
   {
    "film": "22440",
    "cinema": 167,
    "date": "2026-12-16",
    "time": "15:00",
-   "sala": "Jolly",
+   "sala": "Sala 1",
    "vo": false,
    "tags": [],
    "price": 8.5,
-   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-40542f79-6e2c-43ea-866e-a1b1d1b11af7/878321#sala"
+   "url": null
   },
   {
    "film": "22440",
    "cinema": 174,
    "date": "2026-12-16",
    "time": "15:15",
-   "sala": "Odeon B",
+   "sala": "Sala B",
    "vo": false,
    "tags": [],
    "price": 8.0,
-   "url": "http://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/880671#sala"
+   "url": null
   },
   {
    "film": "22699",
@@ -908,29 +886,29 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/59224?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22389",
    "cinema": 161,
    "date": "2026-12-16",
    "time": "15:30",
-   "sala": "Sala1",
+   "sala": "Sala 1",
    "vo": false,
    "tags": [],
    "price": 6.0,
-   "url": "http://fossolo.ccroma.18tickets.it/film/succedera-questa-notte_2026-5f516c47-c1f1-4d76-8aa9-ec37a4a64c2c/1032595#sala"
+   "url": null
   },
   {
    "film": "22389",
    "cinema": 174,
    "date": "2026-12-16",
    "time": "15:30",
-   "sala": "Odeon A",
+   "sala": "Sala A",
    "vo": false,
    "tags": [],
    "price": 10.0,
-   "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/877605#sala"
+   "url": null
   },
   {
    "film": "22883",
@@ -941,51 +919,51 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003833/61524?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "23000",
    "cinema": 174,
    "date": "2026-12-16",
    "time": "15:45",
-   "sala": "Odeon D",
+   "sala": "Sala D",
    "vo": false,
    "tags": [],
    "price": 8.0,
-   "url": "http://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/877632#sala"
+   "url": null
   },
   {
    "film": "23010",
    "cinema": 174,
    "date": "2026-12-16",
    "time": "15:45",
-   "sala": "Odeon C",
+   "sala": "Sala C",
    "vo": false,
    "tags": [],
    "price": 8.0,
-   "url": "http://odeon.ccb.18tickets.it/film/il-corsetto-le-corset-_2026-fb50961f-1e70-46cd-9f6b-f0a96a206280/877639#sala"
+   "url": null
   },
   {
    "film": "22287",
    "cinema": 178,
    "date": "2026-12-16",
    "time": "15:45",
-   "sala": "Rialto 2",
+   "sala": "Sala 2",
    "vo": false,
    "tags": [],
    "price": 8.0,
-   "url": "http://rialto.ccb.18tickets.it/film/wild-horse-nine_2026/877709#sala"
+   "url": null
   },
   {
    "film": "15738",
    "cinema": 5817,
    "date": "2026-12-16",
    "time": "15:45",
-   "sala": "Modernissimo",
+   "sala": "Sala 1",
    "vo": false,
    "tags": [],
    "price": 4.5,
-   "url": "http://modernissimo.cinetecabologna.18tickets.it/film/bellissima_1951/778371#sala"
+   "url": null
   },
   {
    "film": "22699",
@@ -996,53 +974,53 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61539?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22778",
    "cinema": 178,
    "date": "2026-12-16",
    "time": "16:00",
-   "sala": "Rialto 1",
+   "sala": "Sala 1",
    "vo": false,
    "tags": [],
    "price": 8.0,
-   "url": "http://rialto.ccb.18tickets.it/film/fjord-v-o-_2026-1e91106d-9a98-450b-bee6-b07015dd6b75/877655#sala"
+   "url": null
   },
   {
    "film": "21162",
    "cinema": 4587,
    "date": "2026-12-16",
    "time": "16:00",
-   "sala": "Europa Cinema",
+   "sala": "Sala 1",
    "vo": false,
    "tags": [],
    "price": 10.0,
-   "url": "http://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/877524#sala"
+   "url": null
   },
   {
    "film": "22440",
    "cinema": 5075,
    "date": "2026-12-16",
    "time": "16:00",
-   "sala": "Mastroianni",
+   "sala": "Sala Off. / Mastroianni",
    "vo": true,
    "tags": [
     "V.O."
    ],
    "price": 7.5,
-   "url": "http://lumiere.cinetecabologna.18tickets.it/film/dune-parte-tre-v-o-_2026-6fe3a8be-1168-43f8-8b69-6b7ad629970c/787321#sala"
+   "url": null
   },
   {
    "film": "22850",
    "cinema": 161,
    "date": "2026-12-16",
    "time": "16:15",
-   "sala": "Sala 3",
+   "sala": "Sala 2",
    "vo": false,
    "tags": [],
    "price": null,
-   "url": "http://fossolo.ccroma.18tickets.it/film/il-rumore-delle-cose-nuove_2026-fed7f1bb-47ac-402a-b8ae-0e1fafec93e8/1032613#sala"
+   "url": null
   },
   {
    "film": "22699",
@@ -1053,7 +1031,7 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/59129?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22281",
@@ -1071,11 +1049,11 @@
    "cinema": 179,
    "date": "2026-12-16",
    "time": "16:30",
-   "sala": "Roma D'Essai",
+   "sala": "Sala 1",
    "vo": false,
    "tags": [],
    "price": 8.0,
-   "url": "http://roma.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/877548#sala"
+   "url": null
   },
   {
    "film": "22189",
@@ -1097,18 +1075,18 @@
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/59442?SC_CMP=TSC_comingsoon"
+   "url": null
   },
   {
    "film": "22883",
    "cinema": 5074,
    "date": "2026-12-16",
    "time": "17:00",
-   "sala": "Bristol",
+   "sala": "Sala 1",
    "vo": false,
    "tags": [],
    "price": 5.0,
-   "url": "http://bristol.popupcinema.18tickets.it/film/la-notte-delle-fragole_2026-5783c5bd-19dc-4de6-874b-0fed6a47b6db/878244#sala"
+   "url": null
   },
   {
    "film": "22287",
@@ -1121,7 +1099,7 @@
     "V.O."
    ],
    "price": 7.5,
-   "url": "http://lumiere.cinetecabologna.18tickets.it/film/wild-horse-nine_2026-348b1da7-0d90-4a92-b1a3-3368c4315c7f/787274#sala"
+   "url": null
   },
   {
    "film": "22389",
@@ -1985,6 +1963,17 @@
    "url": "http://medica.popupcinema.18tickets.it/film/avengers-doomsday_2026-fb8c6550-42dc-4592-8c4d-f8639a486d7e/839037#sala"
   },
   {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-17",
+   "time": "15:00",
+   "sala": "Jolly",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-3df174cc-43e0-4b18-a040-f75001f48b2a/883189#sala"
+  },
+  {
    "film": "22389",
    "cinema": 174,
    "date": "2026-12-17",
@@ -2097,6 +2086,19 @@
    "url": "http://roma.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/880749#sala"
   },
   {
+   "film": "22877",
+   "cinema": 152,
+   "date": "2026-12-17",
+   "time": "16:35",
+   "sala": "ARLECCHINO",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://arlecchino.popupcinema.18tickets.it/film/club-kid_2026-29bf1bac-7921-4550-808a-017c190d301e/883158#sala"
+  },
+  {
    "film": "22699",
    "cinema": 171,
    "date": "2026-12-17",
@@ -2150,6 +2152,19 @@
    "tags": [],
    "price": null,
    "url": "http://fossolo.ccroma.18tickets.it/film/succedera-questa-notte_2026-5f516c47-c1f1-4d76-8aa9-ec37a4a64c2c/1038046#sala"
+  },
+  {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-17",
+   "time": "18:00",
+   "sala": "Jolly",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-40542f79-6e2c-43ea-866e-a1b1d1b11af7/883256#sala"
   },
   {
    "film": "22699",
@@ -2249,6 +2264,17 @@
    "tags": [],
    "price": null,
    "url": "http://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880727#sala"
+  },
+  {
+   "film": "22879",
+   "cinema": 5074,
+   "date": "2026-12-17",
+   "time": "18:30",
+   "sala": "Bristol",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://bristol.popupcinema.18tickets.it/film/la-ballata-del-re-delle-api_2025-7d62e575-9c75-47c0-8e9c-eb5d3882531c/883331#sala"
   },
   {
    "film": "23100",
@@ -2352,6 +2378,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003598/59792?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-17",
+   "time": "21:00",
+   "sala": "Jolly",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-40542f79-6e2c-43ea-866e-a1b1d1b11af7/883257#sala"
+  },
+  {
    "film": "22699",
    "cinema": 171,
    "date": "2026-12-17",
@@ -2409,6 +2446,17 @@
    "url": "http://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880728#sala"
   },
   {
+   "film": "22883",
+   "cinema": 5074,
+   "date": "2026-12-17",
+   "time": "21:00",
+   "sala": "Bristol",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://bristol.popupcinema.18tickets.it/film/la-notte-delle-fragole_2026-5783c5bd-19dc-4de6-874b-0fed6a47b6db/883327#sala"
+  },
+  {
    "film": "22699",
    "cinema": 170,
    "date": "2026-12-17",
@@ -2433,6 +2481,19 @@
    ],
    "price": null,
    "url": "http://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-c1868e3e-44b6-4cef-9dd5-6e387c85302e/880828#sala"
+  },
+  {
+   "film": "22877",
+   "cinema": 152,
+   "date": "2026-12-17",
+   "time": "21:30",
+   "sala": "ARLECCHINO",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://arlecchino.popupcinema.18tickets.it/film/club-kid_2026-29bf1bac-7921-4550-808a-017c190d301e/883160#sala"
   },
   {
    "film": "22389",
@@ -2712,6 +2773,17 @@
    "url": "http://medica.popupcinema.18tickets.it/film/avengers-doomsday_2026-54bbefe5-34d7-4917-8e22-5b7a54532a4a/839055#sala"
   },
   {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-18",
+   "time": "15:00",
+   "sala": "Jolly",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-40542f79-6e2c-43ea-866e-a1b1d1b11af7/883258#sala"
+  },
+  {
    "film": "22389",
    "cinema": 174,
    "date": "2026-12-18",
@@ -2846,6 +2918,19 @@
    "url": "http://lumiere.cinetecabologna.18tickets.it/film/dune-parte-tre-v-o-_2026-6fe3a8be-1168-43f8-8b69-6b7ad629970c/792036#sala"
   },
   {
+   "film": "22877",
+   "cinema": 152,
+   "date": "2026-12-18",
+   "time": "17:05",
+   "sala": "ARLECCHINO",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://arlecchino.popupcinema.18tickets.it/film/club-kid_2026-29bf1bac-7921-4550-808a-017c190d301e/883164#sala"
+  },
+  {
    "film": "22440",
    "cinema": 171,
    "date": "2026-12-18",
@@ -2888,6 +2973,19 @@
    "tags": [],
    "price": null,
    "url": "http://fossolo.ccroma.18tickets.it/film/succedera-questa-notte_2026-5f516c47-c1f1-4d76-8aa9-ec37a4a64c2c/1038050#sala"
+  },
+  {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-18",
+   "time": "18:00",
+   "sala": "Jolly",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-40542f79-6e2c-43ea-866e-a1b1d1b11af7/883259#sala"
   },
   {
    "film": "22699",
@@ -2989,6 +3087,17 @@
    "url": "http://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880730#sala"
   },
   {
+   "film": "22883",
+   "cinema": 5074,
+   "date": "2026-12-18",
+   "time": "18:30",
+   "sala": "Bristol",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://bristol.popupcinema.18tickets.it/film/la-notte-delle-fragole_2026-5783c5bd-19dc-4de6-874b-0fed6a47b6db/883328#sala"
+  },
+  {
    "film": "23100",
    "cinema": 179,
    "date": "2026-12-18",
@@ -3077,6 +3186,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003598/59787?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-18",
+   "time": "21:00",
+   "sala": "Jolly",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-3df174cc-43e0-4b18-a040-f75001f48b2a/883221#sala"
+  },
+  {
    "film": "22699",
    "cinema": 171,
    "date": "2026-12-18",
@@ -3134,6 +3254,17 @@
    "url": "http://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880732#sala"
   },
   {
+   "film": "22879",
+   "cinema": 5074,
+   "date": "2026-12-18",
+   "time": "21:00",
+   "sala": "Bristol",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://bristol.popupcinema.18tickets.it/film/la-ballata-del-re-delle-api_2025-7d62e575-9c75-47c0-8e9c-eb5d3882531c/883332#sala"
+  },
+  {
    "film": "22699",
    "cinema": 170,
    "date": "2026-12-18",
@@ -3158,6 +3289,19 @@
    ],
    "price": null,
    "url": "http://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/880816#sala"
+  },
+  {
+   "film": "22877",
+   "cinema": 152,
+   "date": "2026-12-18",
+   "time": "21:30",
+   "sala": "ARLECCHINO",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://arlecchino.popupcinema.18tickets.it/film/club-kid_2026-29bf1bac-7921-4550-808a-017c190d301e/883165#sala"
   },
   {
    "film": "22389",
@@ -3437,6 +3581,17 @@
    "url": "http://medica.popupcinema.18tickets.it/film/avengers-doomsday_2026-fb8c6550-42dc-4592-8c4d-f8639a486d7e/839042#sala"
   },
   {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-19",
+   "time": "15:00",
+   "sala": "Jolly",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-40542f79-6e2c-43ea-866e-a1b1d1b11af7/883260#sala"
+  },
+  {
    "film": "22389",
    "cinema": 174,
    "date": "2026-12-19",
@@ -3560,6 +3715,19 @@
    "url": "http://roma.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/880754#sala"
   },
   {
+   "film": "22877",
+   "cinema": 152,
+   "date": "2026-12-19",
+   "time": "16:35",
+   "sala": "ARLECCHINO",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://arlecchino.popupcinema.18tickets.it/film/club-kid_2026-29bf1bac-7921-4550-808a-017c190d301e/883167#sala"
+  },
+  {
    "film": "22389",
    "cinema": 171,
    "date": "2026-12-19",
@@ -3613,6 +3781,19 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003598/59781?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-19",
+   "time": "18:00",
+   "sala": "Jolly",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-3df174cc-43e0-4b18-a040-f75001f48b2a/883222#sala"
   },
   {
    "film": "22699",
@@ -3760,6 +3941,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/59232?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "22883",
+   "cinema": 5074,
+   "date": "2026-12-19",
+   "time": "19:00",
+   "sala": "Bristol",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://bristol.popupcinema.18tickets.it/film/la-notte-delle-fragole_2026-5783c5bd-19dc-4de6-874b-0fed6a47b6db/883329#sala"
+  },
+  {
    "film": "22389",
    "cinema": 174,
    "date": "2026-12-19",
@@ -3835,6 +4027,17 @@
    "tags": [],
    "price": null,
    "url": "https://ticket.cinebot.it/bellinzona/evento/2277"
+  },
+  {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-19",
+   "time": "21:00",
+   "sala": "Jolly",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-40542f79-6e2c-43ea-866e-a1b1d1b11af7/883261#sala"
   },
   {
    "film": "22699",
@@ -3920,6 +4123,17 @@
    "url": "http://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/880817#sala"
   },
   {
+   "film": "22879",
+   "cinema": 5074,
+   "date": "2026-12-19",
+   "time": "21:15",
+   "sala": "Bristol",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://bristol.popupcinema.18tickets.it/film/la-ballata-del-re-delle-api_2025-7d62e575-9c75-47c0-8e9c-eb5d3882531c/883333#sala"
+  },
+  {
    "film": "22389",
    "cinema": 161,
    "date": "2026-12-19",
@@ -3975,6 +4189,19 @@
    ],
    "price": null,
    "url": "http://lumiere.cinetecabologna.18tickets.it/film/dune-parte-tre-v-o-_2026-6fe3a8be-1168-43f8-8b69-6b7ad629970c/792040#sala"
+  },
+  {
+   "film": "22877",
+   "cinema": 152,
+   "date": "2026-12-19",
+   "time": "22:00",
+   "sala": "ARLECCHINO",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://arlecchino.popupcinema.18tickets.it/film/club-kid_2026-29bf1bac-7921-4550-808a-017c190d301e/883168#sala"
   },
   {
    "film": "22699",
@@ -4199,6 +4426,17 @@
    "url": "http://medica.popupcinema.18tickets.it/film/avengers-doomsday_2026-54bbefe5-34d7-4917-8e22-5b7a54532a4a/839058#sala"
   },
   {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-20",
+   "time": "15:00",
+   "sala": "Jolly",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-40542f79-6e2c-43ea-866e-a1b1d1b11af7/883262#sala"
+  },
+  {
    "film": "22389",
    "cinema": 174,
    "date": "2026-12-20",
@@ -4333,6 +4571,19 @@
    "url": "http://roma.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/880757#sala"
   },
   {
+   "film": "22877",
+   "cinema": 152,
+   "date": "2026-12-20",
+   "time": "16:45",
+   "sala": "ARLECCHINO",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://arlecchino.popupcinema.18tickets.it/film/club-kid_2026-29bf1bac-7921-4550-808a-017c190d301e/883169#sala"
+  },
+  {
    "film": "22699",
    "cinema": 171,
    "date": "2026-12-20",
@@ -4386,6 +4637,30 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003598/59777?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22879",
+   "cinema": 5074,
+   "date": "2026-12-20",
+   "time": "17:30",
+   "sala": "Bristol",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://bristol.popupcinema.18tickets.it/film/la-ballata-del-re-delle-api_2025-7d62e575-9c75-47c0-8e9c-eb5d3882531c/883334#sala"
+  },
+  {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-20",
+   "time": "18:00",
+   "sala": "Jolly",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-40542f79-6e2c-43ea-866e-a1b1d1b11af7/883263#sala"
   },
   {
    "film": "22699",
@@ -4566,6 +4841,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/59165?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "22883",
+   "cinema": 5074,
+   "date": "2026-12-20",
+   "time": "20:00",
+   "sala": "Bristol",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://bristol.popupcinema.18tickets.it/film/la-notte-delle-fragole_2026-5783c5bd-19dc-4de6-874b-0fed6a47b6db/883330#sala"
+  },
+  {
    "film": "22389",
    "cinema": 5075,
    "date": "2026-12-20",
@@ -4608,6 +4894,17 @@
    "tags": [],
    "price": null,
    "url": "https://ticket.cinebot.it/bellinzona/evento/2280"
+  },
+  {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-20",
+   "time": "21:00",
+   "sala": "Jolly",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-3df174cc-43e0-4b18-a040-f75001f48b2a/883223#sala"
   },
   {
    "film": "22699",
@@ -4691,6 +4988,19 @@
    ],
    "price": null,
    "url": "http://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-c1868e3e-44b6-4cef-9dd5-6e387c85302e/880829#sala"
+  },
+  {
+   "film": "22877",
+   "cinema": 152,
+   "date": "2026-12-20",
+   "time": "21:30",
+   "sala": "ARLECCHINO",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://arlecchino.popupcinema.18tickets.it/film/club-kid_2026-29bf1bac-7921-4550-808a-017c190d301e/883170#sala"
   },
   {
    "film": "22389",
@@ -4783,17 +5093,6 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61615?SC_CMP=TSC_comingsoon"
   },
   {
-   "film": "22699",
-   "cinema": 171,
-   "date": "2026-12-21",
-   "time": "10:00",
-   "sala": "Sala 2",
-   "vo": false,
-   "tags": [],
-   "price": null,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/60606?SC_CMP=TSC_comingsoon"
-  },
-  {
    "film": "22440",
    "cinema": 171,
    "date": "2026-12-21",
@@ -4805,6 +5104,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003598/59772?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "22883",
+   "cinema": 171,
+   "date": "2026-12-21",
+   "time": "14:00",
+   "sala": "Sala 3",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003833/61611?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "22699",
    "cinema": 171,
    "date": "2026-12-21",
@@ -4814,6 +5124,17 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/60597?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22699",
+   "cinema": 171,
+   "date": "2026-12-21",
+   "time": "14:15",
+   "sala": "Sala 7",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61628?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "22699",
@@ -4838,6 +5159,17 @@
    "url": "http://medica.popupcinema.18tickets.it/film/avengers-doomsday_2026-fb8c6550-42dc-4592-8c4d-f8639a486d7e/839046#sala"
   },
   {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-21",
+   "time": "15:00",
+   "sala": "Jolly",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-40542f79-6e2c-43ea-866e-a1b1d1b11af7/883287#sala"
+  },
+  {
    "film": "22389",
    "cinema": 174,
    "date": "2026-12-21",
@@ -4860,6 +5192,17 @@
    "url": "http://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/880822#sala"
   },
   {
+   "film": "22699",
+   "cinema": 171,
+   "date": "2026-12-21",
+   "time": "15:25",
+   "sala": "Sala 4",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61592?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "22389",
    "cinema": 161,
    "date": "2026-12-21",
@@ -4869,6 +5212,17 @@
    "tags": [],
    "price": null,
    "url": "http://fossolo.ccroma.18tickets.it/film/succedera-questa-notte_2026-5f516c47-c1f1-4d76-8aa9-ec37a4a64c2c/1038061#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 171,
+   "date": "2026-12-21",
+   "time": "15:30",
+   "sala": "Sala 5",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003495/61593?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "22440",
@@ -4983,6 +5337,19 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003598/59773?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-21",
+   "time": "18:00",
+   "sala": "Jolly",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-3df174cc-43e0-4b18-a040-f75001f48b2a/883224#sala"
+  },
+  {
    "film": "22699",
    "cinema": 170,
    "date": "2026-12-21",
@@ -5014,6 +5381,17 @@
    "tags": [],
    "price": null,
    "url": "http://lumiere.cinetecabologna.18tickets.it/film/succedera-questa-notte_2026-51ae0e8e-a07f-46a0-98e9-0bd4787c90bf/792202#sala"
+  },
+  {
+   "film": "22699",
+   "cinema": 171,
+   "date": "2026-12-21",
+   "time": "18:10",
+   "sala": "Sala 5",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61612?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "22440",
@@ -5095,6 +5473,28 @@
    "url": "http://lumiere.cinetecabologna.18tickets.it/film/dune-parte-tre-v-o-_2026-6fe3a8be-1168-43f8-8b69-6b7ad629970c/792046#sala"
   },
   {
+   "film": "22699",
+   "cinema": 171,
+   "date": "2026-12-21",
+   "time": "18:50",
+   "sala": "Sala 4",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61689?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22699",
+   "cinema": 171,
+   "date": "2026-12-21",
+   "time": "19:05",
+   "sala": "Sala 8",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61647?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "22389",
    "cinema": 174,
    "date": "2026-12-21",
@@ -5148,6 +5548,30 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003598/59774?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22877",
+   "cinema": 152,
+   "date": "2026-12-21",
+   "time": "21:00",
+   "sala": "ARLECCHINO",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://arlecchino.popupcinema.18tickets.it/film/club-kid_2026-29bf1bac-7921-4550-808a-017c190d301e/883171#sala"
+  },
+  {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-21",
+   "time": "21:00",
+   "sala": "Jolly",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-40542f79-6e2c-43ea-866e-a1b1d1b11af7/883288#sala"
   },
   {
    "film": "22699",
@@ -5266,6 +5690,17 @@
    "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880798#sala"
   },
   {
+   "film": "22699",
+   "cinema": 171,
+   "date": "2026-12-21",
+   "time": "21:35",
+   "sala": "Sala 5",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61613?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "22440",
    "cinema": 5075,
    "date": "2026-12-21",
@@ -5277,17 +5712,6 @@
    ],
    "price": null,
    "url": "http://lumiere.cinetecabologna.18tickets.it/film/dune-parte-tre-v-o-_2026-6fe3a8be-1168-43f8-8b69-6b7ad629970c/792047#sala"
-  },
-  {
-   "film": "22440",
-   "cinema": 171,
-   "date": "2026-12-21",
-   "time": "21:50",
-   "sala": "Sala 4",
-   "vo": false,
-   "tags": [],
-   "price": null,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003598/59759?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "22699",
@@ -5310,6 +5734,28 @@
    "tags": [],
    "price": null,
    "url": "http://lumiere.cinetecabologna.18tickets.it/film/succedera-questa-notte_2026-51ae0e8e-a07f-46a0-98e9-0bd4787c90bf/792204#sala"
+  },
+  {
+   "film": "22440",
+   "cinema": 171,
+   "date": "2026-12-21",
+   "time": "22:10",
+   "sala": "Sala 4",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003598/59759?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22699",
+   "cinema": 171,
+   "date": "2026-12-21",
+   "time": "22:30",
+   "sala": "Sala 8",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61648?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "22440",
@@ -5356,6 +5802,28 @@
    "url": "http://medica.popupcinema.18tickets.it/film/avengers-doomsday_2026-fb8c6550-42dc-4592-8c4d-f8639a486d7e/839048#sala"
   },
   {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-22",
+   "time": "15:00",
+   "sala": "Jolly",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-3df174cc-43e0-4b18-a040-f75001f48b2a/883225#sala"
+  },
+  {
+   "film": "22699",
+   "cinema": 171,
+   "date": "2026-12-22",
+   "time": "15:00",
+   "sala": "Sala 7",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61625?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "22389",
    "cinema": 174,
    "date": "2026-12-22",
@@ -5400,6 +5868,28 @@
    ],
    "price": null,
    "url": "http://lumiere.cinetecabologna.18tickets.it/film/dune-parte-tre-v-o-_2026-6fe3a8be-1168-43f8-8b69-6b7ad629970c/792048#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 171,
+   "date": "2026-12-22",
+   "time": "15:50",
+   "sala": "Sala 4",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003495/61590?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22699",
+   "cinema": 171,
+   "date": "2026-12-22",
+   "time": "15:50",
+   "sala": "Sala 8",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61643?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "23000",
@@ -5460,6 +5950,17 @@
    "film": "22699",
    "cinema": 171,
    "date": "2026-12-22",
+   "time": "16:40",
+   "sala": "Sala 5",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61609?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22699",
+   "cinema": 171,
+   "date": "2026-12-22",
    "time": "17:20",
    "sala": "Sala 2",
    "vo": false,
@@ -5499,6 +6000,19 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003598/59770?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-22",
+   "time": "18:00",
+   "sala": "Jolly",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-40542f79-6e2c-43ea-866e-a1b1d1b11af7/883289#sala"
   },
   {
    "film": "22699",
@@ -5556,6 +6070,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/59180?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "22699",
+   "cinema": 171,
+   "date": "2026-12-22",
+   "time": "18:25",
+   "sala": "Sala 4",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61591?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "23000",
    "cinema": 174,
    "date": "2026-12-22",
@@ -5611,6 +6136,30 @@
    ],
    "price": null,
    "url": "http://lumiere.cinetecabologna.18tickets.it/film/dune-parte-tre-v-o-_2026-6fe3a8be-1168-43f8-8b69-6b7ad629970c/792049#sala"
+  },
+  {
+   "film": "22877",
+   "cinema": 152,
+   "date": "2026-12-22",
+   "time": "19:10",
+   "sala": "ARLECCHINO",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://arlecchino.popupcinema.18tickets.it/film/club-kid_2026-29bf1bac-7921-4550-808a-017c190d301e/883172#sala"
+  },
+  {
+   "film": "22699",
+   "cinema": 171,
+   "date": "2026-12-22",
+   "time": "19:15",
+   "sala": "Sala 8",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61644?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "22389",
@@ -5679,6 +6228,17 @@
    "url": "https://ticket.cinebot.it/bellinzona/evento/2279"
   },
   {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-22",
+   "time": "21:00",
+   "sala": "Jolly",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-40542f79-6e2c-43ea-866e-a1b1d1b11af7/883290#sala"
+  },
+  {
    "film": "23000",
    "cinema": 174,
    "date": "2026-12-22",
@@ -5723,6 +6283,17 @@
    "tags": [],
    "price": null,
    "url": "http://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880744#sala"
+  },
+  {
+   "film": "22699",
+   "cinema": 171,
+   "date": "2026-12-22",
+   "time": "21:05",
+   "sala": "Sala 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61579?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "22699",
@@ -5784,6 +6355,17 @@
    "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880802#sala"
   },
   {
+   "film": "22699",
+   "cinema": 171,
+   "date": "2026-12-22",
+   "time": "21:35",
+   "sala": "Sala 7",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61627?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "22440",
    "cinema": 5075,
    "date": "2026-12-22",
@@ -5832,6 +6414,28 @@
   {
    "film": "22699",
    "cinema": 171,
+   "date": "2026-12-22",
+   "time": "22:40",
+   "sala": "Sala 8",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61645?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22389",
+   "cinema": 171,
+   "date": "2026-12-22",
+   "time": "23:25",
+   "sala": "Sala 3",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003495/61583?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22699",
+   "cinema": 171,
    "date": "2026-12-23",
    "time": "10:40",
    "sala": "EPIC",
@@ -5850,6 +6454,39 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/59175?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22389",
+   "cinema": 171,
+   "date": "2026-12-23",
+   "time": "11:25",
+   "sala": "Sala 5",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003495/61605?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22440",
+   "cinema": 171,
+   "date": "2026-12-23",
+   "time": "11:35",
+   "sala": "Sala 7",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003598/61621?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22699",
+   "cinema": 171,
+   "date": "2026-12-23",
+   "time": "11:50",
+   "sala": "Sala 4",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61587?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "22699",
@@ -5896,6 +6533,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/60591?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "22883",
+   "cinema": 171,
+   "date": "2026-12-23",
+   "time": "14:10",
+   "sala": "Sala 8",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003833/61639?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "22699",
    "cinema": 171,
    "date": "2026-12-23",
@@ -5916,6 +6564,28 @@
    "tags": [],
    "price": null,
    "url": "http://medica.popupcinema.18tickets.it/film/avengers-doomsday_2026-fb8c6550-42dc-4592-8c4d-f8639a486d7e/839050#sala"
+  },
+  {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-23",
+   "time": "15:00",
+   "sala": "Jolly",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-40542f79-6e2c-43ea-866e-a1b1d1b11af7/883291#sala"
+  },
+  {
+   "film": "22699",
+   "cinema": 171,
+   "date": "2026-12-23",
+   "time": "15:15",
+   "sala": "Sala 4",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61588?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "22389",
@@ -6019,6 +6689,41 @@
    "url": "http://roma.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/880763#sala"
   },
   {
+   "film": "22389",
+   "cinema": 171,
+   "date": "2026-12-23",
+   "time": "16:35",
+   "sala": "Sala 8",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003495/61640?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22877",
+   "cinema": 152,
+   "date": "2026-12-23",
+   "time": "16:45",
+   "sala": "ARLECCHINO",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://arlecchino.popupcinema.18tickets.it/film/club-kid_2026-29bf1bac-7921-4550-808a-017c190d301e/883173#sala"
+  },
+  {
+   "film": "22699",
+   "cinema": 171,
+   "date": "2026-12-23",
+   "time": "16:45",
+   "sala": "Sala 5",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61607?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "22699",
    "cinema": 171,
    "date": "2026-12-23",
@@ -6063,6 +6768,19 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003598/59766?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-23",
+   "time": "18:00",
+   "sala": "Jolly",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-40542f79-6e2c-43ea-866e-a1b1d1b11af7/883292#sala"
+  },
+  {
    "film": "22699",
    "cinema": 170,
    "date": "2026-12-23",
@@ -6094,6 +6812,17 @@
    "tags": [],
    "price": null,
    "url": "http://lumiere.cinetecabologna.18tickets.it/film/succedera-questa-notte_2026-51ae0e8e-a07f-46a0-98e9-0bd4787c90bf/792208#sala"
+  },
+  {
+   "film": "22699",
+   "cinema": 171,
+   "date": "2026-12-23",
+   "time": "18:10",
+   "sala": "Sala 7",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61623?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "22440",
@@ -6151,6 +6880,17 @@
    "url": "http://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880746#sala"
   },
   {
+   "film": "22879",
+   "cinema": 5074,
+   "date": "2026-12-23",
+   "time": "18:30",
+   "sala": "Bristol",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://bristol.popupcinema.18tickets.it/film/la-ballata-del-re-delle-api_2025-7d62e575-9c75-47c0-8e9c-eb5d3882531c/883386#sala"
+  },
+  {
    "film": "23100",
    "cinema": 179,
    "date": "2026-12-23",
@@ -6173,6 +6913,17 @@
    ],
    "price": null,
    "url": "http://lumiere.cinetecabologna.18tickets.it/film/dune-parte-tre-v-o-_2026-6fe3a8be-1168-43f8-8b69-6b7ad629970c/792076#sala"
+  },
+  {
+   "film": "22699",
+   "cinema": 171,
+   "date": "2026-12-23",
+   "time": "19:10",
+   "sala": "Sala 8",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61641?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "22389",
@@ -6230,6 +6981,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003598/59767?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-23",
+   "time": "21:00",
+   "sala": "Jolly",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-3df174cc-43e0-4b18-a040-f75001f48b2a/883226#sala"
+  },
+  {
    "film": "22699",
    "cinema": 171,
    "date": "2026-12-23",
@@ -6285,6 +7047,17 @@
    "tags": [],
    "price": null,
    "url": "http://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880747#sala"
+  },
+  {
+   "film": "22883",
+   "cinema": 5074,
+   "date": "2026-12-23",
+   "time": "21:00",
+   "sala": "Bristol",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://bristol.popupcinema.18tickets.it/film/la-notte-delle-fragole_2026-5783c5bd-19dc-4de6-874b-0fed6a47b6db/883387#sala"
   },
   {
    "film": "22699",
@@ -6346,6 +7119,17 @@
    "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880806#sala"
   },
   {
+   "film": "22699",
+   "cinema": 171,
+   "date": "2026-12-23",
+   "time": "21:45",
+   "sala": "Sala 7",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61624?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "22440",
    "cinema": 5075,
    "date": "2026-12-23",
@@ -6392,6 +7176,50 @@
    "url": "http://lumiere.cinetecabologna.18tickets.it/film/succedera-questa-notte_2026-51ae0e8e-a07f-46a0-98e9-0bd4787c90bf/792210#sala"
   },
   {
+   "film": "22699",
+   "cinema": 171,
+   "date": "2026-12-23",
+   "time": "22:35",
+   "sala": "Sala 8",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61642?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22699",
+   "cinema": 171,
+   "date": "2026-12-23",
+   "time": "23:25",
+   "sala": "Sala 3",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61582?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22440",
+   "cinema": 171,
+   "date": "2026-12-23",
+   "time": "23:40",
+   "sala": "Sala 5",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003598/61608?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-24",
+   "time": "15:00",
+   "sala": "Jolly",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-3df174cc-43e0-4b18-a040-f75001f48b2a/883533#sala"
+  },
+  {
    "film": "15738",
    "cinema": 5817,
    "date": "2026-12-24",
@@ -6412,6 +7240,30 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/59215?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-24",
+   "time": "18:00",
+   "sala": "Jolly",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-40542f79-6e2c-43ea-866e-a1b1d1b11af7/883518#sala"
+  },
+  {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-24",
+   "time": "21:00",
+   "sala": "Jolly",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-40542f79-6e2c-43ea-866e-a1b1d1b11af7/883519#sala"
   },
   {
    "film": "22699",
@@ -6436,6 +7288,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003598/61298?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-25",
+   "time": "15:00",
+   "sala": "Jolly",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-40542f79-6e2c-43ea-866e-a1b1d1b11af7/883520#sala"
+  },
+  {
    "film": "22699",
    "cinema": 171,
    "date": "2026-12-25",
@@ -6445,6 +7308,30 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/59213?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-25",
+   "time": "18:00",
+   "sala": "Jolly",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-40542f79-6e2c-43ea-866e-a1b1d1b11af7/883521#sala"
+  },
+  {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-25",
+   "time": "21:00",
+   "sala": "Jolly",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-3df174cc-43e0-4b18-a040-f75001f48b2a/883534#sala"
   },
   {
    "film": "22699",
@@ -6469,6 +7356,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003598/61306?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-26",
+   "time": "15:00",
+   "sala": "Jolly",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-40542f79-6e2c-43ea-866e-a1b1d1b11af7/883522#sala"
+  },
+  {
    "film": "22699",
    "cinema": 171,
    "date": "2026-12-26",
@@ -6478,6 +7376,30 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/59211?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-26",
+   "time": "18:00",
+   "sala": "Jolly",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-3df174cc-43e0-4b18-a040-f75001f48b2a/883535#sala"
+  },
+  {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-26",
+   "time": "21:00",
+   "sala": "Jolly",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-40542f79-6e2c-43ea-866e-a1b1d1b11af7/883523#sala"
   },
   {
    "film": "22699",
@@ -6502,6 +7424,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003598/61305?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-27",
+   "time": "15:00",
+   "sala": "Jolly",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-40542f79-6e2c-43ea-866e-a1b1d1b11af7/883524#sala"
+  },
+  {
    "film": "22699",
    "cinema": 171,
    "date": "2026-12-27",
@@ -6511,6 +7444,30 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/59209?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-27",
+   "time": "18:00",
+   "sala": "Jolly",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-40542f79-6e2c-43ea-866e-a1b1d1b11af7/883528#sala"
+  },
+  {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-27",
+   "time": "21:00",
+   "sala": "Jolly",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-3df174cc-43e0-4b18-a040-f75001f48b2a/883536#sala"
   },
   {
    "film": "22699",
@@ -6535,6 +7492,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003598/61322?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-28",
+   "time": "15:00",
+   "sala": "Jolly",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-40542f79-6e2c-43ea-866e-a1b1d1b11af7/883526#sala"
+  },
+  {
    "film": "15738",
    "cinema": 5817,
    "date": "2026-12-28",
@@ -6555,6 +7523,30 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/59207?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-28",
+   "time": "18:00",
+   "sala": "Jolly",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-3df174cc-43e0-4b18-a040-f75001f48b2a/883537#sala"
+  },
+  {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-28",
+   "time": "21:00",
+   "sala": "Jolly",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-40542f79-6e2c-43ea-866e-a1b1d1b11af7/883527#sala"
   },
   {
    "film": "22699",
@@ -6579,6 +7571,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003598/61321?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-29",
+   "time": "15:00",
+   "sala": "Jolly",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-3df174cc-43e0-4b18-a040-f75001f48b2a/883538#sala"
+  },
+  {
    "film": "15738",
    "cinema": 5817,
    "date": "2026-12-29",
@@ -6588,6 +7591,30 @@
    "tags": [],
    "price": null,
    "url": "http://modernissimo.cinetecabologna.18tickets.it/film/bellissima_1951/779775#sala"
+  },
+  {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-29",
+   "time": "18:00",
+   "sala": "Jolly",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-40542f79-6e2c-43ea-866e-a1b1d1b11af7/883529#sala"
+  },
+  {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-29",
+   "time": "21:00",
+   "sala": "Jolly",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-40542f79-6e2c-43ea-866e-a1b1d1b11af7/883530#sala"
   },
   {
    "film": "22699",
@@ -6612,6 +7639,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003598/61320?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-30",
+   "time": "15:00",
+   "sala": "Jolly",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-40542f79-6e2c-43ea-866e-a1b1d1b11af7/883531#sala"
+  },
+  {
    "film": "22699",
    "cinema": 171,
    "date": "2026-12-30",
@@ -6621,6 +7659,30 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/59203?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-30",
+   "time": "18:00",
+   "sala": "Jolly",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-40542f79-6e2c-43ea-866e-a1b1d1b11af7/883532#sala"
+  },
+  {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-30",
+   "time": "21:00",
+   "sala": "Jolly",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-3df174cc-43e0-4b18-a040-f75001f48b2a/883539#sala"
   },
   {
    "film": "22699",
@@ -6643,6 +7705,72 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003598/61319?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22699",
+   "cinema": 171,
+   "date": "2026-12-31",
+   "time": "21:45",
+   "sala": "EPIC",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61666?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22699",
+   "cinema": 171,
+   "date": "2027-01-01",
+   "time": "21:45",
+   "sala": "EPIC",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61671?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22699",
+   "cinema": 171,
+   "date": "2027-01-02",
+   "time": "21:45",
+   "sala": "EPIC",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61670?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22699",
+   "cinema": 171,
+   "date": "2027-01-03",
+   "time": "21:45",
+   "sala": "EPIC",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61669?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22699",
+   "cinema": 171,
+   "date": "2027-01-04",
+   "time": "21:45",
+   "sala": "EPIC",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61668?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22699",
+   "cinema": 171,
+   "date": "2027-01-05",
+   "time": "21:45",
+   "sala": "EPIC",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61667?SC_CMP=TSC_comingsoon"
   }
  ]
 }
