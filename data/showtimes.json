@@ -1,6 +1,6 @@
 {
  "version": 1,
- "today": "2026-12-24",
+ "today": "2026-12-25",
  "source": "https://www.comingsoon.it/cinema/bologna/",
  "cinemas": [
   {
@@ -17,7 +17,7 @@
    "short": "Bellinzona",
    "address": "Via Bellinzona, 6",
    "url": "https://www.comingsoon.it/cinema/bologna/bellinzona-d-essai/153/",
-   "active": false
+   "active": true
   },
   {
    "id": 181,
@@ -41,7 +41,7 @@
    "short": "Tivoli",
    "address": "Via Massarenti, 418",
    "url": "https://www.comingsoon.it/cinema/bologna/cinema-teatro-tivoli/182/",
-   "active": false
+   "active": true
   },
   {
    "id": 5480,
@@ -73,7 +73,7 @@
    "short": "Galliera",
    "address": "Via Matteotti, 27",
    "url": "https://www.comingsoon.it/cinema/bologna/galliera/163/",
-   "active": false
+   "active": true
   },
   {
    "id": 5075,
@@ -113,7 +113,7 @@
    "short": "Orione",
    "address": "Via Cimabue, 14",
    "url": "https://www.comingsoon.it/cinema/bologna/orione/176/",
-   "active": false
+   "active": true
   },
   {
    "id": 152,
@@ -173,6 +173,71 @@
   }
  ],
  "films": [
+  {
+   "idf": "22876",
+   "cs_id": 68652,
+   "title": "La Venere Elettrica",
+   "original_title": "La Vénus électrique",
+   "genres": [
+    "Commedia"
+   ],
+   "duration": 122,
+   "release_date": "2026-12-29",
+   "cast": [
+    "Anaïs Demoustier",
+    "Gilles Lellouche",
+    "Pio Marmaï",
+    "Vimala Pons"
+   ],
+   "rating": 4.0,
+   "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/68652.jpg",
+   "scheda_url": "https://www.comingsoon.it/film/la-venere-elettrica/68652/scheda/",
+   "trailer_url": "https://www.comingsoon.it/film/la-venere-elettrica/68652/video/"
+  },
+  {
+   "idf": "23139",
+   "cs_id": 69187,
+   "title": "Salute!",
+   "original_title": "",
+   "genres": [
+    "Commedia"
+   ],
+   "duration": 97,
+   "release_date": "2026-12-25",
+   "cast": [
+    "Antonio Albanese",
+    "Virginia Raffaele",
+    "Francesco Paolantoni",
+    "Biagio Izzo"
+   ],
+   "rating": 3.7,
+   "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/69187.jpg",
+   "scheda_url": "https://www.comingsoon.it/film/salute/69187/scheda/",
+   "trailer_url": "https://www.comingsoon.it/film/salute/69187/video/"
+  },
+  {
+   "idf": "23140",
+   "cs_id": 67040,
+   "title": "Jumanji: Open World",
+   "original_title": "",
+   "genres": [
+    "Avventura",
+    "Fantasy",
+    "Azione"
+   ],
+   "duration": 121,
+   "release_date": "2026-12-25",
+   "cast": [
+    "Jack Black",
+    "Dwayne Johnson",
+    "Kevin Hart",
+    "Karen Gillan"
+   ],
+   "rating": 3.6,
+   "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/67040.jpg",
+   "scheda_url": "https://www.comingsoon.it/film/jumanji-open-world/67040/scheda/",
+   "trailer_url": "https://www.comingsoon.it/film/jumanji-open-world/67040/video/"
+  },
   {
    "idf": "23075",
    "cs_id": 65917,
@@ -417,28 +482,6 @@
    "trailer_url": "https://www.comingsoon.it/film/club-kid/68715/video/"
   },
   {
-   "idf": "21162",
-   "cs_id": 68256,
-   "title": "È Andata Così",
-   "original_title": "",
-   "genres": [
-    "Drammatico",
-    "Commedia"
-   ],
-   "duration": null,
-   "release_date": "2026-11-26",
-   "cast": [
-    "Michele Riondino",
-    "Valentina Lodovini",
-    "Valerio Mastandrea",
-    "Indri Shiroka"
-   ],
-   "rating": 3.9,
-   "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/68256.jpg",
-   "scheda_url": "https://www.comingsoon.it/film/e-andata-cosi/68256/scheda/",
-   "trailer_url": "https://www.comingsoon.it/film/e-andata-cosi/68256/video/"
-  },
-  {
    "idf": "22883",
    "cs_id": 68935,
    "title": "La Notte delle Fragole",
@@ -482,28 +525,6 @@
    "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/67718.jpg",
    "scheda_url": "https://www.comingsoon.it/film/hexe-il-regno-delle-streghe/67718/scheda/",
    "trailer_url": "https://www.comingsoon.it/film/hexe-il-regno-delle-streghe/67718/video/"
-  },
-  {
-   "idf": "22879",
-   "cs_id": 68825,
-   "title": "La Ballata Del Re Delle Api",
-   "original_title": "The Rivals of Amziah King",
-   "genres": [
-    "Drammatico",
-    "Thriller"
-   ],
-   "duration": 130,
-   "release_date": "2026-11-19",
-   "cast": [
-    "Matthew McConaughey",
-    "Angelina LookingGlass",
-    "Jake Horowitz",
-    "Scott Shepherd"
-   ],
-   "rating": 4.1,
-   "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/68825.jpg",
-   "scheda_url": "https://www.comingsoon.it/film/la-ballata-del-re-delle-api/68825/scheda/",
-   "trailer_url": "https://www.comingsoon.it/film/la-ballata-del-re-delle-api/68825/video/"
   },
   {
    "idf": "22778",
@@ -570,1299 +591,215 @@
    "trailer_url": "https://www.comingsoon.it/film/wild-horse-nine/68581/video/"
   },
   {
-   "idf": "22259",
-   "cs_id": 68142,
-   "title": "L'Estranea",
+   "idf": "22438",
+   "cs_id": 67427,
+   "title": "Il Gatto col Cappello",
+   "original_title": "The Cat in the Hat",
+   "genres": [
+    "Animazione",
+    "Commedia",
+    "Family"
+   ],
+   "duration": 114,
+   "release_date": "2026-11-05",
+   "cast": [
+    "Matt Berry",
+    "Bill Hader",
+    "Quinta Brunson",
+    "Bowen Yang"
+   ],
+   "rating": 3.6,
+   "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/67427.jpg",
+   "scheda_url": "https://www.comingsoon.it/film/il-gatto-col-cappello/67427/scheda/",
+   "trailer_url": "https://www.comingsoon.it/film/il-gatto-col-cappello/67427/video/"
+  },
+  {
+   "idf": "22281",
+   "cs_id": 69130,
+   "title": "Dio Ride",
    "original_title": "",
    "genres": [
     "Drammatico",
-    "Thriller"
+    "Storico",
+    "Commedia"
    ],
-   "duration": 115,
-   "release_date": "2026-10-08",
+   "duration": 114,
+   "release_date": "2026-10-29",
    "cast": [
-    "Valeria Bruni Tedeschi",
-    "Jasmine Trinca",
-    "Adriano Giannini",
-    "Romana Maggiora Vergano"
+    "Pierfrancesco Favino",
+    "Silvio Orlando",
+    "Alma Noce",
+    "Maurizio Lombardi"
    ],
-   "rating": 3.9,
-   "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/68142.jpg",
-   "scheda_url": "https://www.comingsoon.it/film/l-estranea/68142/scheda/",
-   "trailer_url": "https://www.comingsoon.it/film/l-estranea/68142/video/"
+   "rating": 3.7,
+   "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/69130.jpg",
+   "scheda_url": "https://www.comingsoon.it/film/dio-ride/69130/scheda/",
+   "trailer_url": "https://www.comingsoon.it/film/dio-ride/69130/video/"
   },
   {
-   "idf": "22145",
-   "cs_id": 68663,
-   "title": "The Invite - Il Piacere è tutto nostro",
-   "original_title": "The Invite",
-   "genres": [
-    "Commedia",
-    "Drammatico"
-   ],
-   "duration": 107,
-   "release_date": "2026-09-16",
-   "cast": [
-    "Edward Norton",
-    "Seth Rogen",
-    "Olivia Wilde",
-    "Penélope Cruz"
-   ],
-   "rating": 3.3,
-   "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/68663.jpg",
-   "scheda_url": "https://www.comingsoon.it/film/the-invite-il-piacere-e-tutto-nostro/68663/scheda/",
-   "trailer_url": "https://www.comingsoon.it/film/the-invite-il-piacere-e-tutto-nostro/68663/video/"
-  },
-  {
-   "idf": "17032",
-   "cs_id": 63195,
-   "title": "Il Mio Amico Robot",
-   "original_title": "Robot Dreams",
-   "genres": [
-    "Animazione",
-    "Drammatico",
-    "Musicale"
-   ],
-   "duration": 101,
-   "release_date": "2024-04-04",
-   "cast": [
-    "Ivan Labanda",
-    "Albert Trifol Segarra",
-    "Rafa Calvo",
-    "José García Tos"
-   ],
-   "rating": 4.1,
-   "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/63195.jpg",
-   "scheda_url": "https://www.comingsoon.it/film/il-mio-amico-robot/63195/scheda/",
-   "trailer_url": "https://www.comingsoon.it/film/il-mio-amico-robot/63195/video/"
-  },
-  {
-   "idf": "12840",
-   "cs_id": 54904,
-   "title": "Quasi Nemici - L'importante è avere ragione",
-   "original_title": "Le brio",
+   "idf": "20920",
+   "cs_id": 66513,
+   "title": "Marty Supreme",
+   "original_title": "",
    "genres": [
     "Commedia"
    ],
-   "duration": 95,
-   "release_date": "2018-10-11",
+   "duration": 149,
+   "release_date": "2026-01-22",
    "cast": [
-    "Daniel Auteuil",
-    "Camélia Jordana",
-    "Yasin Houicha",
-    "Nozha Khouadra"
+    "Timothée Chalamet",
+    "Gwyneth Paltrow",
+    "Fran Drescher",
+    "Odessa A'zion"
    ],
-   "rating": 4.0,
-   "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/54904.jpg",
-   "scheda_url": "https://www.comingsoon.it/film/quasi-nemici-l-importante-e-avere-ragione/54904/scheda/",
-   "trailer_url": "https://www.comingsoon.it/film/quasi-nemici-l-importante-e-avere-ragione/54904/video/"
+   "rating": 3.7,
+   "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/66513.jpg",
+   "scheda_url": "https://www.comingsoon.it/film/marty-supreme/66513/scheda/",
+   "trailer_url": "https://www.comingsoon.it/film/marty-supreme/66513/video/"
   },
   {
-   "idf": "8892",
-   "cs_id": 15488,
-   "title": "The Blues Brothers",
-   "original_title": "",
+   "idf": "14702",
+   "cs_id": 61218,
+   "title": "È Andato Tutto Bene",
+   "original_title": "Tout s'est bien passé",
    "genres": [
-    "Azione",
-    "Commedia",
-    "Musicale"
+    "Drammatico"
    ],
-   "duration": 133,
-   "release_date": "2012-06-20",
+   "duration": 113,
+   "release_date": "2022-01-13",
    "cast": [
-    "John Belushi",
-    "Dan Aykroyd",
-    "James Brown",
-    "Cab Calloway"
+    "Sophie Marceau",
+    "André Dussollier",
+    "Hanna Schygulla",
+    "Charlotte Rampling"
+   ],
+   "rating": 3.4,
+   "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/61218.jpg",
+   "scheda_url": "https://www.comingsoon.it/film/e-andato-tutto-bene/61218/scheda/",
+   "trailer_url": "https://www.comingsoon.it/film/e-andato-tutto-bene/61218/video/"
+  },
+  {
+   "idf": "9768",
+   "cs_id": 49383,
+   "title": "Frozen - Il regno di ghiaccio",
+   "original_title": "Frozen",
+   "genres": [
+    "Animazione",
+    "Avventura",
+    "Commedia"
+   ],
+   "duration": 108,
+   "release_date": "2013-12-19",
+   "cast": [
+    "Serena Rossi",
+    "Serena Autieri",
+    "Enrico Brignano",
+    "Kristen Bell"
    ],
    "rating": 4.4,
-   "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/15488.jpg",
-   "scheda_url": "https://www.comingsoon.it/film/the-blues-brothers/15488/scheda/",
+   "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/49383.jpg",
+   "scheda_url": "https://www.comingsoon.it/film/frozen-il-regno-di-ghiaccio/49383/scheda/",
+   "trailer_url": "https://www.comingsoon.it/film/frozen-il-regno-di-ghiaccio/49383/video/"
+  },
+  {
+   "idf": "8354",
+   "cs_id": 47789,
+   "title": "Habemus Papam",
+   "original_title": "",
+   "genres": [
+    "Commedia",
+    "Drammatico"
+   ],
+   "duration": 104,
+   "release_date": "2011-04-15",
+   "cast": [
+    "Nanni Moretti",
+    "Michel Piccoli",
+    "Jerzy Stuhr",
+    "Renato Scarpa"
+   ],
+   "rating": 3.6,
+   "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/47789.jpg",
+   "scheda_url": "https://www.comingsoon.it/film/habemus-papam/47789/scheda/",
    "trailer_url": null
   },
   {
-   "idf": "23180",
-   "cs_id": 7992,
-   "title": "Le stagioni del nostro amore",
-   "original_title": "",
+   "idf": "16543",
+   "cs_id": 1509,
+   "title": "Il grande Lebowski",
+   "original_title": "The Big Lebowski",
    "genres": [
-    "Drammatico"
+    "Commedia"
    ],
-   "duration": 93,
-   "release_date": null,
+   "duration": 117,
+   "release_date": "1998-05-01",
    "cast": [
-    "Enrico Maria Salerno",
-    "Valeria Valeri",
-    "Jacqueline Sassard",
-    "Anouk Aimée"
+    "Jeff Bridges",
+    "John Goodman",
+    "Julianne Moore",
+    "Steve Buscemi"
    ],
-   "rating": 4.7,
-   "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/7992.jpg",
-   "scheda_url": "https://www.comingsoon.it/film/le-stagioni-del-nostro-amore/7992/scheda/",
-   "trailer_url": null
+   "rating": 4.4,
+   "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/1509.jpg",
+   "scheda_url": "https://www.comingsoon.it/film/il-grande-lebowski/1509/scheda/",
+   "trailer_url": "https://www.comingsoon.it/film/il-grande-lebowski/1509/video/"
   },
   {
-   "idf": "15738",
-   "cs_id": 22573,
-   "title": "Bellissima",
-   "original_title": "",
+   "idf": "15826",
+   "cs_id": 22399,
+   "title": "Viale del Tramonto",
+   "original_title": "Sunset Blvd.",
    "genres": [
-    "Drammatico"
+    "Drammatico",
+    "Noir"
    ],
-   "duration": 130,
+   "duration": 110,
    "release_date": null,
    "cast": [
-    "Anna Magnani",
-    "Walter Chiari",
-    "Tina Apicella",
-    "Gastone Renzelli"
+    "William Holden",
+    "Gloria Swanson",
+    "Erich von Stroheim",
+    "Nancy Olson"
    ],
-   "rating": 4.5,
-   "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/22573.jpg",
-   "scheda_url": "https://www.comingsoon.it/film/bellissima/22573/scheda/",
-   "trailer_url": null
+   "rating": 4.8,
+   "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/22399.jpg",
+   "scheda_url": "https://www.comingsoon.it/film/viale-del-tramonto/22399/scheda/",
+   "trailer_url": "https://www.comingsoon.it/film/viale-del-tramonto/22399/video/"
   }
  ],
  "shows": [
   {
-   "film": "23075",
+   "film": "23139",
    "cinema": 171,
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "time": "00:05",
-   "sala": "Sala 4",
+   "sala": "Sala 3",
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003799/61698?SC_CMP=TSC_comingsoon"
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003800/61789?SC_CMP=TSC_comingsoon"
   },
   {
-   "film": "12840",
-   "cinema": 170,
-   "date": "2026-12-24",
-   "time": "10:00",
-   "sala": "Sala 1",
-   "vo": false,
-   "tags": [],
-   "price": null,
-   "url": null
-  },
-  {
-   "film": "22699",
+   "film": "23140",
    "cinema": 171,
-   "date": "2026-12-24",
-   "time": "10:40",
-   "sala": "Sala 1",
+   "date": "2026-12-25",
+   "time": "00:15",
+   "sala": "Sala 2",
    "vo": false,
    "tags": [],
    "price": 10.9,
-   "url": null
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61796?SC_CMP=TSC_comingsoon"
   },
   {
-   "film": "22534",
+   "film": "23139",
    "cinema": 171,
-   "date": "2026-12-24",
-   "time": "10:50",
-   "sala": "Sala 8",
-   "vo": false,
-   "tags": [],
-   "price": 10.9,
-   "url": null
-  },
-  {
-   "film": "22699",
-   "cinema": 171,
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "time": "11:00",
-   "sala": "Sala 6",
-   "vo": false,
-   "tags": [],
-   "price": 10.9,
-   "url": null
-  },
-  {
-   "film": "23010",
-   "cinema": 171,
-   "date": "2026-12-24",
-   "time": "11:15",
-   "sala": "Sala 2",
-   "vo": false,
-   "tags": [],
-   "price": 10.9,
-   "url": null
-  },
-  {
-   "film": "22389",
-   "cinema": 171,
-   "date": "2026-12-24",
-   "time": "11:20",
-   "sala": "Sala 4",
-   "vo": false,
-   "tags": [],
-   "price": 10.9,
-   "url": null
-  },
-  {
-   "film": "22875",
-   "cinema": 171,
-   "date": "2026-12-24",
-   "time": "11:25",
-   "sala": "Sala 9",
-   "vo": false,
-   "tags": [],
-   "price": 10.9,
-   "url": null
-  },
-  {
-   "film": "22440",
-   "cinema": 171,
-   "date": "2026-12-24",
-   "time": "11:40",
-   "sala": "Sala 7",
-   "vo": false,
-   "tags": [],
-   "price": 10.9,
-   "url": null
-  },
-  {
-   "film": "22699",
-   "cinema": 171,
-   "date": "2026-12-24",
-   "time": "11:50",
-   "sala": "Sala 5",
-   "vo": false,
-   "tags": [],
-   "price": 10.9,
-   "url": null
-  },
-  {
-   "film": "17032",
-   "cinema": 170,
-   "date": "2026-12-24",
-   "time": "11:55",
-   "sala": "Sala 1",
-   "vo": false,
-   "tags": [],
-   "price": null,
-   "url": null
-  },
-  {
-   "film": "22699",
-   "cinema": 171,
-   "date": "2026-12-24",
-   "time": "12:40",
-   "sala": "Sala 3",
-   "vo": false,
-   "tags": [],
-   "price": 10.9,
-   "url": null
-  },
-  {
-   "film": "22699",
-   "cinema": 171,
-   "date": "2026-12-24",
-   "time": "13:40",
-   "sala": "Sala 2",
-   "vo": false,
-   "tags": [],
-   "price": 10.9,
-   "url": null
-  },
-  {
-   "film": "22440",
-   "cinema": 171,
-   "date": "2026-12-24",
-   "time": "14:00",
-   "sala": "Sala 9",
-   "vo": false,
-   "tags": [],
-   "price": 10.9,
-   "url": null
-  },
-  {
-   "film": "22983",
-   "cinema": 171,
-   "date": "2026-12-24",
-   "time": "14:05",
-   "sala": "Sala 4",
-   "vo": false,
-   "tags": [],
-   "price": 10.9,
-   "url": null
-  },
-  {
-   "film": "22883",
-   "cinema": 171,
-   "date": "2026-12-24",
-   "time": "14:10",
    "sala": "Sala 8",
    "vo": false,
    "tags": [],
    "price": 10.9,
    "url": null
-  },
-  {
-   "film": "22699",
-   "cinema": 171,
-   "date": "2026-12-24",
-   "time": "14:20",
-   "sala": "Sala 1",
-   "vo": false,
-   "tags": [],
-   "price": 10.9,
-   "url": null
-  },
-  {
-   "film": "22877",
-   "cinema": 152,
-   "date": "2026-12-24",
-   "time": "14:30",
-   "sala": "Sala 1",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
-   "price": 8.0,
-   "url": null
-  },
-  {
-   "film": "22699",
-   "cinema": 171,
-   "date": "2026-12-24",
-   "time": "14:40",
-   "sala": "Sala 6",
-   "vo": false,
-   "tags": [],
-   "price": 10.9,
-   "url": null
-  },
-  {
-   "film": "22699",
-   "cinema": 170,
-   "date": "2026-12-24",
-   "time": "14:45",
-   "sala": "Sala 1",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
-   "price": null,
-   "url": null
-  },
-  {
-   "film": "22440",
-   "cinema": 167,
-   "date": "2026-12-24",
-   "time": "15:00",
-   "sala": "Sala 1",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
-   "price": 8.5,
-   "url": null
-  },
-  {
-   "film": "22534",
-   "cinema": 171,
-   "date": "2026-12-24",
-   "time": "15:00",
-   "sala": "Sala 7",
-   "vo": false,
-   "tags": [],
-   "price": 10.9,
-   "url": null
-  },
-  {
-   "film": "22585",
-   "cinema": 174,
-   "date": "2026-12-24",
-   "time": "15:10",
-   "sala": "Sala C",
-   "vo": false,
-   "tags": [],
-   "price": 8.0,
-   "url": null
-  },
-  {
-   "film": "22699",
-   "cinema": 171,
-   "date": "2026-12-24",
-   "time": "15:15",
-   "sala": "Sala 5",
-   "vo": false,
-   "tags": [],
-   "price": 10.9,
-   "url": null
-  },
-  {
-   "film": "22389",
-   "cinema": 174,
-   "date": "2026-12-24",
-   "time": "15:15",
-   "sala": "Sala A",
-   "vo": false,
-   "tags": [],
-   "price": 8.0,
-   "url": null
-  },
-  {
-   "film": "22440",
-   "cinema": 174,
-   "date": "2026-12-24",
-   "time": "15:15",
-   "sala": "Sala B",
-   "vo": false,
-   "tags": [],
-   "price": 8.0,
-   "url": null
-  },
-  {
-   "film": "23180",
-   "cinema": 5817,
-   "date": "2026-12-24",
-   "time": "15:30",
-   "sala": "Sala 1",
-   "vo": false,
-   "tags": [],
-   "price": 4.5,
-   "url": null
-  },
-  {
-   "film": "22389",
-   "cinema": 161,
-   "date": "2026-12-24",
-   "time": "15:45",
-   "sala": "Sala 1",
-   "vo": false,
-   "tags": [],
-   "price": 9.0,
-   "url": null
-  },
-  {
-   "film": "22534",
-   "cinema": 178,
-   "date": "2026-12-24",
-   "time": "15:45",
-   "sala": "Sala 1",
-   "vo": false,
-   "tags": [],
-   "price": 8.0,
-   "url": null
-  },
-  {
-   "film": "22440",
-   "cinema": 5075,
-   "date": "2026-12-24",
-   "time": "15:45",
-   "sala": "Sala Off. / Mastroianni",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
-   "price": 10.0,
-   "url": null
-  },
-  {
-   "film": "23000",
-   "cinema": 174,
-   "date": "2026-12-24",
-   "time": "16:00",
-   "sala": "Sala D",
-   "vo": false,
-   "tags": [],
-   "price": 8.0,
-   "url": null
-  },
-  {
-   "film": "22287",
-   "cinema": 178,
-   "date": "2026-12-24",
-   "time": "16:00",
-   "sala": "Sala 2",
-   "vo": false,
-   "tags": [],
-   "price": 8.0,
-   "url": null
-  },
-  {
-   "film": "22534",
-   "cinema": 181,
-   "date": "2026-12-24",
-   "time": "16:00",
-   "sala": "Sala 1",
-   "vo": false,
-   "tags": [],
-   "price": 9.0,
-   "url": null
-  },
-  {
-   "film": "21162",
-   "cinema": 4587,
-   "date": "2026-12-24",
-   "time": "16:00",
-   "sala": "Sala 1",
-   "vo": false,
-   "tags": [],
-   "price": 10.0,
-   "url": null
-  },
-  {
-   "film": "22778",
-   "cinema": 5480,
-   "date": "2026-12-24",
-   "time": "16:00",
-   "sala": "Sala 1",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
-   "price": 7.5,
-   "url": null
-  },
-  {
-   "film": "22699",
-   "cinema": 171,
-   "date": "2026-12-24",
-   "time": "16:20",
-   "sala": "Sala 3",
-   "vo": false,
-   "tags": [],
-   "price": 10.9,
-   "url": null
-  },
-  {
-   "film": "22534",
-   "cinema": 161,
-   "date": "2026-12-24",
-   "time": "16:30",
-   "sala": "Sala 2",
-   "vo": false,
-   "tags": [],
-   "price": null,
-   "url": null
-  },
-  {
-   "film": "23100",
-   "cinema": 179,
-   "date": "2026-12-24",
-   "time": "16:30",
-   "sala": "Sala 1",
-   "vo": false,
-   "tags": [],
-   "price": 8.5,
-   "url": null
-  },
-  {
-   "film": "22780",
-   "cinema": 5074,
-   "date": "2026-12-24",
-   "time": "16:30",
-   "sala": "Sala 1",
-   "vo": false,
-   "tags": [],
-   "price": 8.0,
-   "url": null
-  },
-  {
-   "film": "22389",
-   "cinema": 171,
-   "date": "2026-12-24",
-   "time": "16:35",
-   "sala": "Sala 8",
-   "vo": false,
-   "tags": [],
-   "price": 10.9,
-   "url": null
-  },
-  {
-   "film": "22699",
-   "cinema": 171,
-   "date": "2026-12-24",
-   "time": "16:45",
-   "sala": "Sala 4",
-   "vo": false,
-   "tags": [],
-   "price": 10.9,
-   "url": null
-  },
-  {
-   "film": "22879",
-   "cinema": 152,
-   "date": "2026-12-24",
-   "time": "16:55",
-   "sala": "Sala 1",
-   "vo": false,
-   "tags": [],
-   "price": 8.0,
-   "url": null
-  },
-  {
-   "film": "22534",
-   "cinema": 5085,
-   "date": "2026-12-24",
-   "time": "17:00",
-   "sala": "Sala Berti",
-   "vo": false,
-   "tags": [],
-   "price": 8.0,
-   "url": null
-  },
-  {
-   "film": "22585",
-   "cinema": 174,
-   "date": "2026-12-24",
-   "time": "17:15",
-   "sala": "Sala C",
-   "vo": false,
-   "tags": [],
-   "price": 8.0,
-   "url": null
-  },
-  {
-   "film": "15738",
-   "cinema": 5817,
-   "date": "2026-12-24",
-   "time": "17:15",
-   "sala": "Sala 1",
-   "vo": false,
-   "tags": [],
-   "price": 4.5,
-   "url": null
-  },
-  {
-   "film": "22699",
-   "cinema": 171,
-   "date": "2026-12-24",
-   "time": "17:20",
-   "sala": "Sala 2",
-   "vo": false,
-   "tags": [],
-   "price": 10.9,
-   "url": null
-  },
-  {
-   "film": "22389",
-   "cinema": 174,
-   "date": "2026-12-24",
-   "time": "17:20",
-   "sala": "Sala A",
-   "vo": false,
-   "tags": [],
-   "price": 10.0,
-   "url": null
-  },
-  {
-   "film": "22440",
-   "cinema": 171,
-   "date": "2026-12-24",
-   "time": "17:30",
-   "sala": "Sala 9",
-   "vo": false,
-   "tags": [],
-   "price": 10.9,
-   "url": null
-  },
-  {
-   "film": "22389",
-   "cinema": 161,
-   "date": "2026-12-24",
-   "time": "17:45",
-   "sala": "Sala 1",
-   "vo": false,
-   "tags": [],
-   "price": 9.0,
-   "url": null
-  },
-  {
-   "film": "22440",
-   "cinema": 167,
-   "date": "2026-12-24",
-   "time": "18:00",
-   "sala": "Sala 1",
-   "vo": false,
-   "tags": [],
-   "price": 8.5,
-   "url": null
-  },
-  {
-   "film": "22699",
-   "cinema": 170,
-   "date": "2026-12-24",
-   "time": "18:00",
-   "sala": "Sala 1",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
-   "price": null,
-   "url": null
-  },
-  {
-   "film": "22440",
-   "cinema": 171,
-   "date": "2026-12-24",
-   "time": "18:00",
-   "sala": "Sala 1",
-   "vo": false,
-   "tags": [],
-   "price": 10.9,
-   "url": null
-  },
-  {
-   "film": "22585",
-   "cinema": 5075,
-   "date": "2026-12-24",
-   "time": "18:00",
-   "sala": "Scorsese",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
-   "price": 7.5,
-   "url": null
-  },
-  {
-   "film": "22699",
-   "cinema": 171,
-   "date": "2026-12-24",
-   "time": "18:10",
-   "sala": "Sala 7",
-   "vo": false,
-   "tags": [],
-   "price": 10.9,
-   "url": null
-  },
-  {
-   "film": "22440",
-   "cinema": 174,
-   "date": "2026-12-24",
-   "time": "18:15",
-   "sala": "Sala B",
-   "vo": false,
-   "tags": [],
-   "price": 10.0,
-   "url": null
-  },
-  {
-   "film": "22699",
-   "cinema": 171,
-   "date": "2026-12-24",
-   "time": "18:30",
-   "sala": "Sala 6",
-   "vo": false,
-   "tags": [],
-   "price": 10.9,
-   "url": null
-  },
-  {
-   "film": "23000",
-   "cinema": 174,
-   "date": "2026-12-24",
-   "time": "18:30",
-   "sala": "Sala D",
-   "vo": false,
-   "tags": [],
-   "price": 10.0,
-   "url": null
-  },
-  {
-   "film": "22287",
-   "cinema": 178,
-   "date": "2026-12-24",
-   "time": "18:30",
-   "sala": "Sala 2",
-   "vo": false,
-   "tags": [],
-   "price": 10.0,
-   "url": null
-  },
-  {
-   "film": "22534",
-   "cinema": 178,
-   "date": "2026-12-24",
-   "time": "18:30",
-   "sala": "Sala 1",
-   "vo": false,
-   "tags": [],
-   "price": 10.0,
-   "url": null
-  },
-  {
-   "film": "21162",
-   "cinema": 4587,
-   "date": "2026-12-24",
-   "time": "18:30",
-   "sala": "Sala 1",
-   "vo": false,
-   "tags": [],
-   "price": 10.0,
-   "url": null
-  },
-  {
-   "film": "23100",
-   "cinema": 179,
-   "date": "2026-12-24",
-   "time": "18:45",
-   "sala": "Sala 1",
-   "vo": false,
-   "tags": [],
-   "price": 10.0,
-   "url": null
-  },
-  {
-   "film": "22534",
-   "cinema": 181,
-   "date": "2026-12-24",
-   "time": "18:45",
-   "sala": "Sala 1",
-   "vo": false,
-   "tags": [],
-   "price": 9.0,
-   "url": null
-  },
-  {
-   "film": "22440",
-   "cinema": 5075,
-   "date": "2026-12-24",
-   "time": "18:45",
-   "sala": "Sala Off. / Mastroianni",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
-   "price": 10.0,
-   "url": null
-  },
-  {
-   "film": "22778",
-   "cinema": 5480,
-   "date": "2026-12-24",
-   "time": "18:45",
-   "sala": "Sala 1",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
-   "price": 7.5,
-   "url": null
-  },
-  {
-   "film": "22534",
-   "cinema": 171,
-   "date": "2026-12-24",
-   "time": "18:50",
-   "sala": "Sala 5",
-   "vo": false,
-   "tags": [],
-   "price": 10.9,
-   "url": null
-  },
-  {
-   "film": "22883",
-   "cinema": 5074,
-   "date": "2026-12-24",
-   "time": "19:00",
-   "sala": "Sala 1",
-   "vo": false,
-   "tags": [],
-   "price": 8.0,
-   "url": null
-  },
-  {
-   "film": "22699",
-   "cinema": 171,
-   "date": "2026-12-24",
-   "time": "19:10",
-   "sala": "Sala 8",
-   "vo": false,
-   "tags": [],
-   "price": 10.9,
-   "url": null
-  },
-  {
-   "film": "22585",
-   "cinema": 174,
-   "date": "2026-12-24",
-   "time": "19:20",
-   "sala": "Sala C",
-   "vo": false,
-   "tags": [],
-   "price": 8.0,
-   "url": null
-  },
-  {
-   "film": "22389",
-   "cinema": 174,
-   "date": "2026-12-24",
-   "time": "19:25",
-   "sala": "Sala A",
-   "vo": false,
-   "tags": [],
-   "price": 10.0,
-   "url": null
-  },
-  {
-   "film": "22145",
-   "cinema": 152,
-   "date": "2026-12-24",
-   "time": "19:30",
-   "sala": "Sala 1",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
-   "price": 8.0,
-   "url": null
-  },
-  {
-   "film": "22534",
-   "cinema": 5085,
-   "date": "2026-12-24",
-   "time": "19:30",
-   "sala": "Sala Berti",
-   "vo": false,
-   "tags": [],
-   "price": 8.0,
-   "url": null
-  },
-  {
-   "film": "22259",
-   "cinema": 5817,
-   "date": "2026-12-24",
-   "time": "19:30",
-   "sala": "Sala 1",
-   "vo": false,
-   "tags": [],
-   "price": 6.0,
-   "url": null
-  },
-  {
-   "film": "22699",
-   "cinema": 171,
-   "date": "2026-12-24",
-   "time": "20:00",
-   "sala": "Sala 3",
-   "vo": false,
-   "tags": [],
-   "price": 10.9,
-   "url": null
-  },
-  {
-   "film": "22389",
-   "cinema": 5075,
-   "date": "2026-12-24",
-   "time": "20:00",
-   "sala": "Scorsese",
-   "vo": false,
-   "tags": [],
-   "price": 7.5,
-   "url": null
-  },
-  {
-   "film": "22534",
-   "cinema": 171,
-   "date": "2026-12-24",
-   "time": "20:30",
-   "sala": "Sala 4",
-   "vo": false,
-   "tags": [],
-   "price": 10.9,
-   "url": null
-  },
-  {
-   "film": "22440",
-   "cinema": 171,
-   "date": "2026-12-24",
-   "time": "20:50",
-   "sala": "Sala 9",
-   "vo": false,
-   "tags": [],
-   "price": 10.9,
-   "url": null
-  },
-  {
-   "film": "22440",
-   "cinema": 167,
-   "date": "2026-12-24",
-   "time": "21:00",
-   "sala": "Sala 1",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
-   "price": 8.5,
-   "url": null
-  },
-  {
-   "film": "22699",
-   "cinema": 171,
-   "date": "2026-12-24",
-   "time": "21:00",
-   "sala": "Sala 2",
-   "vo": false,
-   "tags": [],
-   "price": 10.9,
-   "url": null
-  },
-  {
-   "film": "23000",
-   "cinema": 174,
-   "date": "2026-12-24",
-   "time": "21:00",
-   "sala": "Sala D",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
-   "price": 10.0,
-   "url": null
-  },
-  {
-   "film": "22287",
-   "cinema": 178,
-   "date": "2026-12-24",
-   "time": "21:00",
-   "sala": "Sala 2",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
-   "price": 10.0,
-   "url": null
-  },
-  {
-   "film": "23100",
-   "cinema": 179,
-   "date": "2026-12-24",
-   "time": "21:00",
-   "sala": "Sala 1",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
-   "price": 10.0,
-   "url": null
-  },
-  {
-   "film": "22534",
-   "cinema": 181,
-   "date": "2026-12-24",
-   "time": "21:00",
-   "sala": "Sala 1",
-   "vo": false,
-   "tags": [],
-   "price": 9.0,
-   "url": null
-  },
-  {
-   "film": "21162",
-   "cinema": 4587,
-   "date": "2026-12-24",
-   "time": "21:00",
-   "sala": "Sala 1",
-   "vo": false,
-   "tags": [],
-   "price": 10.0,
-   "url": null
-  },
-  {
-   "film": "22699",
-   "cinema": 170,
-   "date": "2026-12-24",
-   "time": "21:15",
-   "sala": "Medica",
-   "vo": false,
-   "tags": [],
-   "price": null,
-   "url": "http://medica.popupcinema.18tickets.it/film/avengers-doomsday_2026-54bbefe5-34d7-4917-8e22-5b7a54532a4a/884315#sala"
-  },
-  {
-   "film": "22440",
-   "cinema": 174,
-   "date": "2026-12-24",
-   "time": "21:15",
-   "sala": "Odeon B",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
-   "price": 10.0,
-   "url": "http://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-c1868e3e-44b6-4cef-9dd5-6e387c85302e/885324#sala"
-  },
-  {
-   "film": "22534",
-   "cinema": 178,
-   "date": "2026-12-24",
-   "time": "21:15",
-   "sala": "Rialto 1",
-   "vo": false,
-   "tags": [],
-   "price": 10.0,
-   "url": "http://rialto.ccb.18tickets.it/film/nella-gioia-e-nel-dolore_2026/885208#sala"
-  },
-  {
-   "film": "22534",
-   "cinema": 181,
-   "date": "2026-12-24",
-   "time": "21:15",
-   "sala": "SALA CHAPLIN",
-   "vo": false,
-   "tags": [],
-   "price": null,
-   "url": "https://secure.webtic.it/angwt/webtic.aspx?lid=5373&kid=51&tpl=blue#/shoppingmode/it/25/5373/1855/37927"
-  },
-  {
-   "film": "22879",
-   "cinema": 5074,
-   "date": "2026-12-24",
-   "time": "21:15",
-   "sala": "Bristol",
-   "vo": false,
-   "tags": [],
-   "price": 8.0,
-   "url": "http://bristol.popupcinema.18tickets.it/film/la-ballata-del-re-delle-api_2025-7d62e575-9c75-47c0-8e9c-eb5d3882531c/886061#sala"
-  },
-  {
-   "film": "22585",
-   "cinema": 174,
-   "date": "2026-12-24",
-   "time": "21:25",
-   "sala": "Odeon C",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
-   "price": 10.0,
-   "url": "http://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026-1af83ff8-675e-418e-a090-06b1ba1965fa/885376#sala"
-  },
-  {
-   "film": "22699",
-   "cinema": 171,
-   "date": "2026-12-24",
-   "time": "21:30",
-   "sala": "Sala 7",
-   "vo": false,
-   "tags": [],
-   "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61729?SC_CMP=TSC_comingsoon"
-  },
-  {
-   "film": "22389",
-   "cinema": 174,
-   "date": "2026-12-24",
-   "time": "21:30",
-   "sala": "Odeon A",
-   "vo": false,
-   "tags": [],
-   "price": 10.0,
-   "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885257#sala"
-  },
-  {
-   "film": "22778",
-   "cinema": 5480,
-   "date": "2026-12-24",
-   "time": "21:30",
-   "sala": "Cervi",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
-   "price": 7.5,
-   "url": "http://cervi.cinetecabologna.18tickets.it/film/fiord_2026/796798#sala"
-  },
-  {
-   "film": "22877",
-   "cinema": 152,
-   "date": "2026-12-24",
-   "time": "21:45",
-   "sala": "ARLECCHINO",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
-   "price": 8.0,
-   "url": "http://arlecchino.popupcinema.18tickets.it/film/club-kid_2026-29bf1bac-7921-4550-808a-017c190d301e/886127#sala"
-  },
-  {
-   "film": "22699",
-   "cinema": 171,
-   "date": "2026-12-24",
-   "time": "21:45",
-   "sala": "EPIC",
-   "vo": false,
-   "tags": [],
-   "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61127?SC_CMP=TSC_comingsoon"
-  },
-  {
-   "film": "22440",
-   "cinema": 5075,
-   "date": "2026-12-24",
-   "time": "21:45",
-   "sala": "Mastroianni",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
-   "price": 10.0,
-   "url": "http://lumiere.cinetecabologna.18tickets.it/film/dune-parte-tre-v-o-_2026-6fe3a8be-1168-43f8-8b69-6b7ad629970c/796735#sala"
-  },
-  {
-   "film": "8892",
-   "cinema": 5817,
-   "date": "2026-12-24",
-   "time": "21:45",
-   "sala": "Modernissimo",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
-   "price": 6.0,
-   "url": "http://modernissimo.cinetecabologna.18tickets.it/film/the-blues-brothers-ried-_1980/779763#sala"
-  },
-  {
-   "film": "22440",
-   "cinema": 171,
-   "date": "2026-12-24",
-   "time": "22:00",
-   "sala": "Sala 5",
-   "vo": false,
-   "tags": [],
-   "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003598/61298?SC_CMP=TSC_comingsoon"
-  },
-  {
-   "film": "22389",
-   "cinema": 5075,
-   "date": "2026-12-24",
-   "time": "22:00",
-   "sala": "Scorsese",
-   "vo": false,
-   "tags": [],
-   "price": 7.5,
-   "url": "http://lumiere.cinetecabologna.18tickets.it/film/succedera-questa-notte_2026-51ae0e8e-a07f-46a0-98e9-0bd4787c90bf/796767#sala"
-  },
-  {
-   "film": "22699",
-   "cinema": 171,
-   "date": "2026-12-24",
-   "time": "22:15",
-   "sala": "Sala 6",
-   "vo": false,
-   "tags": [],
-   "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61730?SC_CMP=TSC_comingsoon"
-  },
-  {
-   "film": "22699",
-   "cinema": 171,
-   "date": "2026-12-24",
-   "time": "22:40",
-   "sala": "Sala 8",
-   "vo": false,
-   "tags": [],
-   "price": 10.9,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61731?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "22983",
@@ -1872,19 +809,19 @@
    "sala": "Sala 6",
    "vo": false,
    "tags": [],
-   "price": null,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003604/61813?SC_CMP=TSC_comingsoon"
+   "price": 10.9,
+   "url": null
   },
   {
    "film": "22699",
    "cinema": 171,
    "date": "2026-12-25",
    "time": "11:20",
-   "sala": "EPIC",
+   "sala": "Sala 1",
    "vo": false,
    "tags": [],
-   "price": null,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61765?SC_CMP=TSC_comingsoon"
+   "price": 10.9,
+   "url": null
   },
   {
    "film": "22875",
@@ -1894,8 +831,8 @@
    "sala": "Sala 7",
    "vo": false,
    "tags": [],
-   "price": null,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003845/61820?SC_CMP=TSC_comingsoon"
+   "price": 10.9,
+   "url": null
   },
   {
    "film": "22440",
@@ -1905,8 +842,8 @@
    "sala": "Sala 5",
    "vo": false,
    "tags": [],
-   "price": null,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003598/61806?SC_CMP=TSC_comingsoon"
+   "price": 10.9,
+   "url": null
   },
   {
    "film": "23075",
@@ -1916,8 +853,8 @@
    "sala": "Sala 2",
    "vo": false,
    "tags": [],
-   "price": null,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003799/61786?SC_CMP=TSC_comingsoon"
+   "price": 10.9,
+   "url": null
   },
   {
    "film": "22699",
@@ -1927,8 +864,19 @@
    "sala": "Sala 9",
    "vo": false,
    "tags": [],
-   "price": null,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61836?SC_CMP=TSC_comingsoon"
+   "price": 10.9,
+   "url": null
+  },
+  {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2026-12-25",
+   "time": "12:30",
+   "sala": "Sala 4",
+   "vo": false,
+   "tags": [],
+   "price": 10.9,
+   "url": null
   },
   {
    "film": "22534",
@@ -1938,8 +886,19 @@
    "sala": "Sala 3",
    "vo": false,
    "tags": [],
-   "price": null,
-   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003592/61795?SC_CMP=TSC_comingsoon"
+   "price": 10.9,
+   "url": null
+  },
+  {
+   "film": "23139",
+   "cinema": 171,
+   "date": "2026-12-25",
+   "time": "13:40",
+   "sala": "Sala 8",
+   "vo": false,
+   "tags": [],
+   "price": 10.9,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003800/61827?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "22699",
@@ -1949,7 +908,7 @@
    "sala": "Sala 6",
    "vo": false,
    "tags": [],
-   "price": null,
+   "price": 10.9,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61814?SC_CMP=TSC_comingsoon"
   },
   {
@@ -1960,8 +919,19 @@
    "sala": "Sala 7",
    "vo": false,
    "tags": [],
-   "price": null,
+   "price": 10.9,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003598/61821?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23140",
+   "cinema": 152,
+   "date": "2026-12-25",
+   "time": "14:30",
+   "sala": "ARLECCHINO",
+   "vo": false,
+   "tags": [],
+   "price": 8.0,
+   "url": "http://arlecchino.popupcinema.18tickets.it/film/jumanji-open-world_2026-24bbd96c-73c2-4cb5-b504-c07003c2461a/886129#sala"
   },
   {
    "film": "23075",
@@ -1971,7 +941,7 @@
    "sala": "Sala 2",
    "vo": false,
    "tags": [],
-   "price": null,
+   "price": 10.9,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003799/61787?SC_CMP=TSC_comingsoon"
   },
   {
@@ -1980,10 +950,8 @@
    "date": "2026-12-25",
    "time": "14:45",
    "sala": "Medica",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
+   "vo": false,
+   "tags": [],
    "price": null,
    "url": "http://medica.popupcinema.18tickets.it/film/avengers-doomsday_2026-54bbefe5-34d7-4917-8e22-5b7a54532a4a/884316#sala"
   },
@@ -1995,7 +963,7 @@
    "sala": "EPIC",
    "vo": false,
    "tags": [],
-   "price": null,
+   "price": 10.9,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61758?SC_CMP=TSC_comingsoon"
   },
   {
@@ -2004,11 +972,9 @@
    "date": "2026-12-25",
    "time": "15:00",
    "sala": "Jolly",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
-   "price": null,
+   "vo": false,
+   "tags": [],
+   "price": 8.5,
    "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-40542f79-6e2c-43ea-866e-a1b1d1b11af7/883520#sala"
   },
   {
@@ -2023,6 +989,17 @@
    "url": "http://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/885356#sala"
   },
   {
+   "film": "23100",
+   "cinema": 174,
+   "date": "2026-12-25",
+   "time": "15:10",
+   "sala": "Odeon D",
+   "vo": false,
+   "tags": [],
+   "price": 10.0,
+   "url": "http://odeon.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/885384#sala"
+  },
+  {
    "film": "22389",
    "cinema": 174,
    "date": "2026-12-25",
@@ -2030,7 +1007,7 @@
    "sala": "Odeon A",
    "vo": false,
    "tags": [],
-   "price": null,
+   "price": 10.0,
    "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885258#sala"
   },
   {
@@ -2041,8 +1018,63 @@
    "sala": "Odeon B",
    "vo": false,
    "tags": [],
-   "price": null,
+   "price": 10.0,
    "url": "http://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/885319#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 178,
+   "date": "2026-12-25",
+   "time": "15:15",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": 10.0,
+   "url": "http://rialto.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885330#sala"
+  },
+  {
+   "film": "22876",
+   "cinema": 153,
+   "date": "2026-12-25",
+   "time": "15:30",
+   "sala": "Sala 1",
+   "vo": false,
+   "tags": [],
+   "price": 8.0,
+   "url": "https://ticket.cinebot.it/bellinzona/evento/2283"
+  },
+  {
+   "film": "23075",
+   "cinema": 161,
+   "date": "2026-12-25",
+   "time": "15:30",
+   "sala": "Sala 3",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://fossolo.ccroma.18tickets.it/film/bentornati-al-sud_2026-1fed3241-8b4b-46f1-afdd-0f78c827492e/1044592#sala"
+  },
+  {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2026-12-25",
+   "time": "15:30",
+   "sala": "Sala 4",
+   "vo": false,
+   "tags": [],
+   "price": 10.9,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61691?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23139",
+   "cinema": 4587,
+   "date": "2026-12-25",
+   "time": "15:30",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": 10.0,
+   "url": "http://europa.ccb.18tickets.it/film/salute_2026/885468#sala"
   },
   {
    "film": "22585",
@@ -2054,7 +1086,7 @@
    "tags": [
     "V.O."
    ],
-   "price": null,
+   "price": 7.5,
    "url": "http://lumiere.cinetecabologna.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-v-o-_2026-acd2d48c-ddd8-4e25-863c-0986d4fa5579/796787#sala"
   },
   {
@@ -2065,7 +1097,7 @@
    "sala": "Rialto 1",
    "vo": false,
    "tags": [],
-   "price": null,
+   "price": 10.0,
    "url": "http://rialto.ccb.18tickets.it/film/nella-gioia-e-nel-dolore_2026/885209#sala"
   },
   {
@@ -2078,8 +1110,19 @@
    "tags": [
     "V.O."
    ],
-   "price": null,
+   "price": 10.0,
    "url": "http://lumiere.cinetecabologna.18tickets.it/film/dune-parte-tre-v-o-_2026-6fe3a8be-1168-43f8-8b69-6b7ad629970c/796736#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 5085,
+   "date": "2026-12-25",
+   "time": "15:45",
+   "sala": "Sala Scalo",
+   "vo": false,
+   "tags": [],
+   "price": 8.0,
+   "url": "http://cinema.nosadella.18tickets.it/film/salute-_2026/793518#sala"
   },
   {
    "film": "23075",
@@ -2089,7 +1132,7 @@
    "sala": "Sala 5",
    "vo": false,
    "tags": [],
-   "price": null,
+   "price": 10.9,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003799/61926?SC_CMP=TSC_comingsoon"
   },
   {
@@ -2100,8 +1143,19 @@
    "sala": "Sala 9",
    "vo": false,
    "tags": [],
-   "price": null,
+   "price": 10.9,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61837?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23000",
+   "cinema": 179,
+   "date": "2026-12-25",
+   "time": "16:00",
+   "sala": "Roma D'Essai",
+   "vo": false,
+   "tags": [],
+   "price": 10.0,
+   "url": "http://roma.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/885287#sala"
   },
   {
    "film": "22534",
@@ -2111,7 +1165,7 @@
    "sala": "SALA CHAPLIN",
    "vo": false,
    "tags": [],
-   "price": null,
+   "price": 9.0,
    "url": "https://secure.webtic.it/angwt/webtic.aspx?lid=5373&kid=51&tpl=blue#/shoppingmode/it/25/5373/1855/37928"
   },
   {
@@ -2122,7 +1176,7 @@
    "sala": "Sala Berti",
    "vo": false,
    "tags": [],
-   "price": null,
+   "price": 8.0,
    "url": "http://cinema.nosadella.18tickets.it/film/nella-gioia-e-nel-dolore_2026/795861#sala"
   },
   {
@@ -2135,8 +1189,19 @@
    "tags": [
     "V.O."
    ],
-   "price": null,
+   "price": 7.5,
    "url": "http://cervi.cinetecabologna.18tickets.it/film/fiord_2026/796799#sala"
+  },
+  {
+   "film": "9768",
+   "cinema": 5817,
+   "date": "2026-12-25",
+   "time": "16:00",
+   "sala": "Modernissimo",
+   "vo": false,
+   "tags": [],
+   "price": 6.0,
+   "url": "http://modernissimo.cinetecabologna.18tickets.it/film/frozen-il-regno-di-ghiaccio-frozen-_2013/779764#sala"
   },
   {
    "film": "23075",
@@ -2146,7 +1211,7 @@
    "sala": "Sala 3",
    "vo": false,
    "tags": [],
-   "price": null,
+   "price": 10.9,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003799/61302?SC_CMP=TSC_comingsoon"
   },
   {
@@ -2157,7 +1222,7 @@
    "sala": "Sala1",
    "vo": false,
    "tags": [],
-   "price": null,
+   "price": 9.0,
    "url": "http://fossolo.ccroma.18tickets.it/film/nella-gioia-e-nel-dolore_2026-e1b00c78-ee03-461f-8438-1b78fe5200fc/1044549#sala"
   },
   {
@@ -2168,8 +1233,74 @@
    "sala": "Sala 8",
    "vo": false,
    "tags": [],
-   "price": null,
+   "price": 10.9,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61697?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22438",
+   "cinema": 176,
+   "date": "2026-12-25",
+   "time": "16:30",
+   "sala": "CINEMA ORIONE",
+   "vo": false,
+   "tags": [],
+   "price": 7.0,
+   "url": "https://secure.webtic.it/angwt/webtic.aspx?lid=5669&kid=51&tpl=blue#/shoppingmode/it/25/5669/1562/25145"
+  },
+  {
+   "film": "23140",
+   "cinema": 152,
+   "date": "2026-12-25",
+   "time": "17:00",
+   "sala": "ARLECCHINO",
+   "vo": false,
+   "tags": [],
+   "price": 8.0,
+   "url": "http://arlecchino.popupcinema.18tickets.it/film/jumanji-open-world_2026-24bbd96c-73c2-4cb5-b504-c07003c2461a/886130#sala"
+  },
+  {
+   "film": "23010",
+   "cinema": 163,
+   "date": "2026-12-25",
+   "time": "17:00",
+   "sala": "Sala 1",
+   "vo": false,
+   "tags": [],
+   "price": 5.5,
+   "url": null
+  },
+  {
+   "film": "22883",
+   "cinema": 182,
+   "date": "2026-12-25",
+   "time": "17:00",
+   "sala": "Sala 1",
+   "vo": false,
+   "tags": [],
+   "price": 7.0,
+   "url": null
+  },
+  {
+   "film": "22983",
+   "cinema": 5074,
+   "date": "2026-12-25",
+   "time": "17:00",
+   "sala": "Bristol",
+   "vo": false,
+   "tags": [],
+   "price": 8.0,
+   "url": "http://bristol.popupcinema.18tickets.it/film/hexe-il-regno-delle-streghe_2026-ed22b454-f69c-465c-869b-eddd47430f49/886092#sala"
+  },
+  {
+   "film": "22287",
+   "cinema": 174,
+   "date": "2026-12-25",
+   "time": "17:10",
+   "sala": "Odeon D",
+   "vo": false,
+   "tags": [],
+   "price": 10.0,
+   "url": "http://odeon.ccb.18tickets.it/film/wild-horse-nine_2026/885396#sala"
   },
   {
    "film": "22585",
@@ -2190,7 +1321,7 @@
    "sala": "Sala 2",
    "vo": false,
    "tags": [],
-   "price": null,
+   "price": 10.9,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/59213?SC_CMP=TSC_comingsoon"
   },
   {
@@ -2201,8 +1332,52 @@
    "sala": "Odeon A",
    "vo": false,
    "tags": [],
-   "price": null,
+   "price": 10.0,
    "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885259#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 178,
+   "date": "2026-12-25",
+   "time": "17:20",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": 10.0,
+   "url": "http://rialto.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885331#sala"
+  },
+  {
+   "film": "23075",
+   "cinema": 161,
+   "date": "2026-12-25",
+   "time": "17:25",
+   "sala": "Sala 3",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://fossolo.ccroma.18tickets.it/film/bentornati-al-sud_2026-1fed3241-8b4b-46f1-afdd-0f78c827492e/1044593#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 171,
+   "date": "2026-12-25",
+   "time": "17:30",
+   "sala": "Sala 6",
+   "vo": false,
+   "tags": [],
+   "price": 10.9,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003800/61694?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23139",
+   "cinema": 4587,
+   "date": "2026-12-25",
+   "time": "17:30",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": 10.0,
+   "url": "http://europa.ccb.18tickets.it/film/salute_2026/885469#sala"
   },
   {
    "film": "22534",
@@ -2212,8 +1387,32 @@
    "sala": "Sala 7",
    "vo": false,
    "tags": [],
-   "price": null,
+   "price": 10.9,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003592/61695?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23139",
+   "cinema": 5085,
+   "date": "2026-12-25",
+   "time": "17:40",
+   "sala": "Sala Scalo",
+   "vo": false,
+   "tags": [],
+   "price": 8.0,
+   "url": "http://cinema.nosadella.18tickets.it/film/salute-_2026/793519#sala"
+  },
+  {
+   "film": "22440",
+   "cinema": 167,
+   "date": "2026-12-25",
+   "time": "18:00",
+   "sala": "Sala 1",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": 8.5,
+   "url": null
   },
   {
    "film": "22699",
@@ -2236,8 +1435,21 @@
    "sala": "Scorsese",
    "vo": false,
    "tags": [],
-   "price": null,
+   "price": 7.5,
    "url": "http://lumiere.cinetecabologna.18tickets.it/film/succedera-questa-notte_2026-51ae0e8e-a07f-46a0-98e9-0bd4787c90bf/796770#sala"
+  },
+  {
+   "film": "15826",
+   "cinema": 5817,
+   "date": "2026-12-25",
+   "time": "18:00",
+   "sala": "Modernissimo",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": 6.0,
+   "url": "http://modernissimo.cinetecabologna.18tickets.it/film/viale-del-tramonto-sunset-boulevard-_1950/779765#sala"
   },
   {
    "film": "22440",
@@ -2251,6 +1463,17 @@
    "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-3df174cc-43e0-4b18-a040-f75001f48b2a/887709#sala"
   },
   {
+   "film": "22876",
+   "cinema": 153,
+   "date": "2026-12-25",
+   "time": "18:15",
+   "sala": "Sala 1",
+   "vo": false,
+   "tags": [],
+   "price": 8.0,
+   "url": "https://ticket.cinebot.it/bellinzona/evento/2284"
+  },
+  {
    "film": "22699",
    "cinema": 171,
    "date": "2026-12-25",
@@ -2258,7 +1481,7 @@
    "sala": "EPIC",
    "vo": false,
    "tags": [],
-   "price": null,
+   "price": 10.9,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61690?SC_CMP=TSC_comingsoon"
   },
   {
@@ -2269,8 +1492,30 @@
    "sala": "Odeon B",
    "vo": false,
    "tags": [],
-   "price": null,
+   "price": 10.0,
    "url": "http://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/885320#sala"
+  },
+  {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2026-12-25",
+   "time": "18:30",
+   "sala": "Sala 4",
+   "vo": false,
+   "tags": [],
+   "price": 10.9,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61445?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22281",
+   "cinema": 176,
+   "date": "2026-12-25",
+   "time": "18:30",
+   "sala": "CINEMA ORIONE",
+   "vo": false,
+   "tags": [],
+   "price": 7.0,
+   "url": "https://secure.webtic.it/angwt/webtic.aspx?lid=5669&kid=51&tpl=blue#/shoppingmode/it/25/5669/1508/25146"
   },
   {
    "film": "22534",
@@ -2280,8 +1525,19 @@
    "sala": "Rialto 1",
    "vo": false,
    "tags": [],
-   "price": null,
+   "price": 10.0,
    "url": "http://rialto.ccb.18tickets.it/film/nella-gioia-e-nel-dolore_2026/885210#sala"
+  },
+  {
+   "film": "23000",
+   "cinema": 179,
+   "date": "2026-12-25",
+   "time": "18:30",
+   "sala": "Roma D'Essai",
+   "vo": false,
+   "tags": [],
+   "price": 10.0,
+   "url": "http://roma.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/885288#sala"
   },
   {
    "film": "22534",
@@ -2291,7 +1547,7 @@
    "sala": "Sala Berti",
    "vo": false,
    "tags": [],
-   "price": null,
+   "price": 8.0,
    "url": "http://cinema.nosadella.18tickets.it/film/nella-gioia-e-nel-dolore_2026/795862#sala"
   },
   {
@@ -2302,7 +1558,7 @@
    "sala": "Sala 5",
    "vo": false,
    "tags": [],
-   "price": null,
+   "price": 10.9,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003598/61693?SC_CMP=TSC_comingsoon"
   },
   {
@@ -2313,7 +1569,7 @@
    "sala": "Sala1",
    "vo": false,
    "tags": [],
-   "price": null,
+   "price": 9.0,
    "url": "http://fossolo.ccroma.18tickets.it/film/nella-gioia-e-nel-dolore_2026-e1b00c78-ee03-461f-8438-1b78fe5200fc/1044550#sala"
   },
   {
@@ -2324,7 +1580,7 @@
    "sala": "SALA CHAPLIN",
    "vo": false,
    "tags": [],
-   "price": null,
+   "price": 9.0,
    "url": "https://secure.webtic.it/angwt/webtic.aspx?lid=5373&kid=51&tpl=blue#/shoppingmode/it/25/5373/1855/37929"
   },
   {
@@ -2337,7 +1593,7 @@
    "tags": [
     "V.O."
    ],
-   "price": null,
+   "price": 10.0,
    "url": "http://lumiere.cinetecabologna.18tickets.it/film/dune-parte-tre-v-o-_2026-6fe3a8be-1168-43f8-8b69-6b7ad629970c/796737#sala"
   },
   {
@@ -2350,7 +1606,7 @@
    "tags": [
     "V.O."
    ],
-   "price": null,
+   "price": 7.5,
    "url": "http://cervi.cinetecabologna.18tickets.it/film/fiord_2026/796800#sala"
   },
   {
@@ -2361,8 +1617,52 @@
    "sala": "Sala 3",
    "vo": false,
    "tags": [],
-   "price": null,
+   "price": 10.9,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003799/61303?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22287",
+   "cinema": 163,
+   "date": "2026-12-25",
+   "time": "19:00",
+   "sala": "Sala 1",
+   "vo": false,
+   "tags": [],
+   "price": 5.5,
+   "url": null
+  },
+  {
+   "film": "22883",
+   "cinema": 182,
+   "date": "2026-12-25",
+   "time": "19:10",
+   "sala": "Sala 1",
+   "vo": false,
+   "tags": [],
+   "price": 7.0,
+   "url": null
+  },
+  {
+   "film": "23139",
+   "cinema": 5074,
+   "date": "2026-12-25",
+   "time": "19:15",
+   "sala": "Bristol",
+   "vo": false,
+   "tags": [],
+   "price": 8.0,
+   "url": "http://bristol.popupcinema.18tickets.it/film/salute-_2026-454a0aee-cbf5-4ae0-af30-250aefa22e8b/886098#sala"
+  },
+  {
+   "film": "23075",
+   "cinema": 161,
+   "date": "2026-12-25",
+   "time": "19:20",
+   "sala": "Sala 3",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://fossolo.ccroma.18tickets.it/film/bentornati-al-sud_2026-1fed3241-8b4b-46f1-afdd-0f78c827492e/1044594#sala"
   },
   {
    "film": "22585",
@@ -2383,8 +1683,19 @@
    "sala": "Odeon A",
    "vo": false,
    "tags": [],
-   "price": null,
+   "price": 10.0,
    "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885260#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 178,
+   "date": "2026-12-25",
+   "time": "19:25",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": 10.0,
+   "url": "http://rialto.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885332#sala"
   },
   {
    "film": "22877",
@@ -2396,8 +1707,52 @@
    "tags": [
     "V.O."
    ],
-   "price": null,
+   "price": 8.0,
    "url": "http://arlecchino.popupcinema.18tickets.it/film/club-kid_2026-29bf1bac-7921-4550-808a-017c190d301e/886131#sala"
+  },
+  {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2026-12-25",
+   "time": "19:30",
+   "sala": "Sala 9",
+   "vo": false,
+   "tags": [],
+   "price": 10.9,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61838?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23100",
+   "cinema": 174,
+   "date": "2026-12-25",
+   "time": "19:30",
+   "sala": "Odeon D",
+   "vo": false,
+   "tags": [],
+   "price": 10.0,
+   "url": "http://odeon.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/885385#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 4587,
+   "date": "2026-12-25",
+   "time": "19:30",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": 10.0,
+   "url": "http://europa.ccb.18tickets.it/film/salute_2026/885470#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 5085,
+   "date": "2026-12-25",
+   "time": "19:35",
+   "sala": "Sala Scalo",
+   "vo": false,
+   "tags": [],
+   "price": 8.0,
+   "url": "http://cinema.nosadella.18tickets.it/film/salute-_2026/793520#sala"
   },
   {
    "film": "23075",
@@ -2407,8 +1762,19 @@
    "sala": "Sala 8",
    "vo": false,
    "tags": [],
-   "price": null,
+   "price": 10.9,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003799/61761?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23139",
+   "cinema": 171,
+   "date": "2026-12-25",
+   "time": "20:00",
+   "sala": "Sala 6",
+   "vo": false,
+   "tags": [],
+   "price": 10.9,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003800/61552?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "22585",
@@ -2420,8 +1786,19 @@
    "tags": [
     "V.O."
    ],
-   "price": null,
+   "price": 7.5,
    "url": "http://lumiere.cinetecabologna.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-v-o-_2026-acd2d48c-ddd8-4e25-863c-0986d4fa5579/796788#sala"
+  },
+  {
+   "film": "8354",
+   "cinema": 5817,
+   "date": "2026-12-25",
+   "time": "20:00",
+   "sala": "Modernissimo",
+   "vo": false,
+   "tags": [],
+   "price": 6.0,
+   "url": "http://modernissimo.cinetecabologna.18tickets.it/film/habemus-papam_2011/779766#sala"
   },
   {
    "film": "22534",
@@ -2431,7 +1808,7 @@
    "sala": "Sala 7",
    "vo": false,
    "tags": [],
-   "price": null,
+   "price": 10.9,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003592/61696?SC_CMP=TSC_comingsoon"
   },
   {
@@ -2442,8 +1819,19 @@
    "sala": "Sala 2",
    "vo": false,
    "tags": [],
-   "price": null,
+   "price": 10.9,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61788?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22876",
+   "cinema": 153,
+   "date": "2026-12-25",
+   "time": "21:00",
+   "sala": "Sala 1",
+   "vo": false,
+   "tags": [],
+   "price": 8.0,
+   "url": "https://ticket.cinebot.it/bellinzona/evento/2285"
   },
   {
    "film": "22440",
@@ -2455,8 +1843,52 @@
    "tags": [
     "V.O."
    ],
-   "price": null,
+   "price": 8.5,
    "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-3df174cc-43e0-4b18-a040-f75001f48b2a/883534#sala"
+  },
+  {
+   "film": "22780",
+   "cinema": 176,
+   "date": "2026-12-25",
+   "time": "21:00",
+   "sala": "CINEMA ORIONE",
+   "vo": false,
+   "tags": [],
+   "price": 7.0,
+   "url": "https://secure.webtic.it/angwt/webtic.aspx?lid=5669&kid=51&tpl=blue#/shoppingmode/it/25/5669/1563/25147"
+  },
+  {
+   "film": "23000",
+   "cinema": 179,
+   "date": "2026-12-25",
+   "time": "21:00",
+   "sala": "Roma D'Essai",
+   "vo": false,
+   "tags": [],
+   "price": 10.0,
+   "url": "http://roma.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/885289#sala"
+  },
+  {
+   "film": "22534",
+   "cinema": 181,
+   "date": "2026-12-25",
+   "time": "21:00",
+   "sala": "Sala 1",
+   "vo": false,
+   "tags": [],
+   "price": 9.0,
+   "url": null
+  },
+  {
+   "film": "22883",
+   "cinema": 182,
+   "date": "2026-12-25",
+   "time": "21:00",
+   "sala": "Sala 1",
+   "vo": false,
+   "tags": [],
+   "price": 7.0,
+   "url": null
   },
   {
    "film": "22534",
@@ -2466,7 +1898,7 @@
    "sala": "Sala Berti",
    "vo": false,
    "tags": [],
-   "price": null,
+   "price": 8.0,
    "url": "http://cinema.nosadella.18tickets.it/film/nella-gioia-e-nel-dolore_2026/795863#sala"
   },
   {
@@ -2486,8 +1918,10 @@
    "date": "2026-12-25",
    "time": "21:15",
    "sala": "Medica",
-   "vo": false,
-   "tags": [],
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
    "price": null,
    "url": "http://medica.popupcinema.18tickets.it/film/avengers-doomsday_2026-fb8c6550-42dc-4592-8c4d-f8639a486d7e/884326#sala"
   },
@@ -2497,10 +1931,8 @@
    "date": "2026-12-25",
    "time": "21:15",
    "sala": "Odeon B",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
+   "vo": false,
+   "tags": [],
    "price": null,
    "url": "http://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/885318#sala"
   },
@@ -2532,12 +1964,32 @@
    "date": "2026-12-25",
    "time": "21:25",
    "sala": "Odeon C",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
+   "vo": false,
+   "tags": [],
    "price": null,
    "url": "http://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/885374#sala"
+  },
+  {
+   "film": "23075",
+   "cinema": 161,
+   "date": "2026-12-25",
+   "time": "21:30",
+   "sala": "Sala1",
+   "vo": false,
+   "tags": [],
+   "price": 9.0,
+   "url": "http://fossolo.ccroma.18tickets.it/film/bentornati-al-sud_2026-1fed3241-8b4b-46f1-afdd-0f78c827492e/1044583#sala"
+  },
+  {
+   "film": "14702",
+   "cinema": 163,
+   "date": "2026-12-25",
+   "time": "21:30",
+   "sala": "Sala 1",
+   "vo": false,
+   "tags": [],
+   "price": 5.5,
+   "url": null
   },
   {
    "film": "23075",
@@ -2547,8 +1999,19 @@
    "sala": "Sala 3",
    "vo": false,
    "tags": [],
-   "price": null,
+   "price": 10.9,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003799/61304?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22287",
+   "cinema": 174,
+   "date": "2026-12-25",
+   "time": "21:30",
+   "sala": "Odeon D",
+   "vo": false,
+   "tags": [],
+   "price": 10.0,
+   "url": "http://odeon.ccb.18tickets.it/film/wild-horse-nine_2026/885402#sala"
   },
   {
    "film": "22389",
@@ -2562,6 +2025,50 @@
    "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885261#sala"
   },
   {
+   "film": "22389",
+   "cinema": 178,
+   "date": "2026-12-25",
+   "time": "21:30",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": 10.0,
+   "url": "http://rialto.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885329#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 4587,
+   "date": "2026-12-25",
+   "time": "21:30",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": 10.0,
+   "url": "http://europa.ccb.18tickets.it/film/salute_2026/885471#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 5074,
+   "date": "2026-12-25",
+   "time": "21:30",
+   "sala": "Bristol",
+   "vo": false,
+   "tags": [],
+   "price": 8.0,
+   "url": "http://bristol.popupcinema.18tickets.it/film/salute-_2026-454a0aee-cbf5-4ae0-af30-250aefa22e8b/886099#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 5085,
+   "date": "2026-12-25",
+   "time": "21:30",
+   "sala": "Sala Scalo",
+   "vo": false,
+   "tags": [],
+   "price": 8.0,
+   "url": "http://cinema.nosadella.18tickets.it/film/salute-_2026/793521#sala"
+  },
+  {
    "film": "22778",
    "cinema": 5480,
    "date": "2026-12-25",
@@ -2571,8 +2078,19 @@
    "tags": [
     "V.O."
    ],
-   "price": null,
+   "price": 7.5,
    "url": "http://cervi.cinetecabologna.18tickets.it/film/fiord_2026/796801#sala"
+  },
+  {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2026-12-25",
+   "time": "21:40",
+   "sala": "Sala 4",
+   "vo": false,
+   "tags": [],
+   "price": 10.9,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61692?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "22699",
@@ -2582,7 +2100,7 @@
    "sala": "EPIC",
    "vo": false,
    "tags": [],
-   "price": null,
+   "price": 10.9,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61128?SC_CMP=TSC_comingsoon"
   },
   {
@@ -2595,8 +2113,21 @@
    "tags": [
     "V.O."
    ],
-   "price": null,
+   "price": 10.0,
    "url": "http://lumiere.cinetecabologna.18tickets.it/film/dune-parte-tre-v-o-_2026-6fe3a8be-1168-43f8-8b69-6b7ad629970c/796738#sala"
+  },
+  {
+   "film": "20920",
+   "cinema": 152,
+   "date": "2026-12-25",
+   "time": "22:00",
+   "sala": "ARLECCHINO",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": 8.0,
+   "url": "http://arlecchino.popupcinema.18tickets.it/film/marty-supreme_2025-cb38fd54-e048-4bcb-8205-4ae4d6589872/884475#sala"
   },
   {
    "film": "22440",
@@ -2606,7 +2137,7 @@
    "sala": "Sala 5",
    "vo": false,
    "tags": [],
-   "price": null,
+   "price": 10.9,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003598/61306?SC_CMP=TSC_comingsoon"
   },
   {
@@ -2617,8 +2148,21 @@
    "sala": "Scorsese",
    "vo": false,
    "tags": [],
-   "price": null,
+   "price": 7.5,
    "url": "http://lumiere.cinetecabologna.18tickets.it/film/succedera-questa-notte_2026-51ae0e8e-a07f-46a0-98e9-0bd4787c90bf/796771#sala"
+  },
+  {
+   "film": "16543",
+   "cinema": 5817,
+   "date": "2026-12-25",
+   "time": "22:00",
+   "sala": "Modernissimo",
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
+   "price": 6.0,
+   "url": "http://modernissimo.cinetecabologna.18tickets.it/film/il-grande-lebowski-the-big-lebowski-ried-_1997-fe7e86d3-05e1-4117-9f42-a75440feb59a/779767#sala"
   },
   {
    "film": "23075",
@@ -2628,8 +2172,19 @@
    "sala": "Sala 9",
    "vo": false,
    "tags": [],
-   "price": null,
+   "price": 10.9,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003799/61839?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23139",
+   "cinema": 171,
+   "date": "2026-12-25",
+   "time": "22:30",
+   "sala": "Sala 6",
+   "vo": false,
+   "tags": [],
+   "price": 10.9,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003800/61815?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "22699",
@@ -2639,8 +2194,41 @@
    "sala": "Sala 8",
    "vo": false,
    "tags": [],
-   "price": null,
+   "price": 10.9,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61828?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2026-12-26",
+   "time": "00:10",
+   "sala": "Sala 3",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61794?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23139",
+   "cinema": 171,
+   "date": "2026-12-26",
+   "time": "00:20",
+   "sala": "Sala 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003800/61785?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23139",
+   "cinema": 171,
+   "date": "2026-12-26",
+   "time": "10:00",
+   "sala": "Sala 4",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003800/61799?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "23075",
@@ -2731,6 +2319,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61832?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2026-12-26",
+   "time": "12:30",
+   "sala": "Sala 4",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61800?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "22534",
    "cinema": 171,
    "date": "2026-12-26",
@@ -2740,6 +2339,17 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003592/61793?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23139",
+   "cinema": 171,
+   "date": "2026-12-26",
+   "time": "13:40",
+   "sala": "Sala 8",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003800/61824?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "22699",
@@ -2764,6 +2374,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003598/61819?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "23140",
+   "cinema": 152,
+   "date": "2026-12-26",
+   "time": "14:30",
+   "sala": "ARLECCHINO",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://arlecchino.popupcinema.18tickets.it/film/jumanji-open-world_2026-a4c5b872-ee7c-4379-ae29-458742e358a6/886132#sala"
+  },
+  {
    "film": "23075",
    "cinema": 171,
    "date": "2026-12-26",
@@ -2780,12 +2401,21 @@
    "date": "2026-12-26",
    "time": "14:45",
    "sala": "Medica",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
+   "vo": false,
+   "tags": [],
    "price": null,
    "url": "http://medica.popupcinema.18tickets.it/film/avengers-doomsday_2026-fb8c6550-42dc-4592-8c4d-f8639a486d7e/884327#sala"
+  },
+  {
+   "film": "22983",
+   "cinema": 5074,
+   "date": "2026-12-26",
+   "time": "14:45",
+   "sala": "Bristol",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://bristol.popupcinema.18tickets.it/film/hexe-il-regno-delle-streghe_2026-ed22b454-f69c-465c-869b-eddd47430f49/886093#sala"
   },
   {
    "film": "22699",
@@ -2821,6 +2451,17 @@
    "url": "http://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/885359#sala"
   },
   {
+   "film": "23100",
+   "cinema": 174,
+   "date": "2026-12-26",
+   "time": "15:10",
+   "sala": "Odeon D",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/885386#sala"
+  },
+  {
    "film": "22389",
    "cinema": 174,
    "date": "2026-12-26",
@@ -2841,6 +2482,72 @@
    "tags": [],
    "price": null,
    "url": "http://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/885322#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 178,
+   "date": "2026-12-26",
+   "time": "15:15",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885333#sala"
+  },
+  {
+   "film": "22876",
+   "cinema": 153,
+   "date": "2026-12-26",
+   "time": "15:30",
+   "sala": "Sala 1",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://ticket.cinebot.it/bellinzona/evento/2286"
+  },
+  {
+   "film": "23075",
+   "cinema": 161,
+   "date": "2026-12-26",
+   "time": "15:30",
+   "sala": "Sala 3",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://fossolo.ccroma.18tickets.it/film/bentornati-al-sud_2026-1fed3241-8b4b-46f1-afdd-0f78c827492e/1044595#sala"
+  },
+  {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2026-12-26",
+   "time": "15:30",
+   "sala": "Sala 4",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61734?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22438",
+   "cinema": 176,
+   "date": "2026-12-26",
+   "time": "15:30",
+   "sala": "CINEMA ORIONE",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://secure.webtic.it/angwt/webtic.aspx?lid=5669&kid=51&tpl=blue#/shoppingmode/it/25/5669/1562/25148"
+  },
+  {
+   "film": "23139",
+   "cinema": 4587,
+   "date": "2026-12-26",
+   "time": "15:30",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/salute_2026/885472#sala"
   },
   {
    "film": "22389",
@@ -2878,6 +2585,17 @@
    "url": "http://lumiere.cinetecabologna.18tickets.it/film/dune-parte-tre-v-o-_2026-6fe3a8be-1168-43f8-8b69-6b7ad629970c/796741#sala"
   },
   {
+   "film": "23139",
+   "cinema": 5085,
+   "date": "2026-12-26",
+   "time": "15:45",
+   "sala": "Sala Scalo",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://cinema.nosadella.18tickets.it/film/salute-_2026/793522#sala"
+  },
+  {
    "film": "23075",
    "cinema": 171,
    "date": "2026-12-26",
@@ -2898,6 +2616,17 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61833?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23000",
+   "cinema": 179,
+   "date": "2026-12-26",
+   "time": "16:00",
+   "sala": "Roma D'Essai",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://roma.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/885290#sala"
   },
   {
    "film": "22534",
@@ -2968,6 +2697,39 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61739?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "23140",
+   "cinema": 152,
+   "date": "2026-12-26",
+   "time": "17:00",
+   "sala": "ARLECCHINO",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://arlecchino.popupcinema.18tickets.it/film/jumanji-open-world_2026-24bbd96c-73c2-4cb5-b504-c07003c2461a/886133#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 5074,
+   "date": "2026-12-26",
+   "time": "17:00",
+   "sala": "Bristol",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://bristol.popupcinema.18tickets.it/film/salute-_2026-454a0aee-cbf5-4ae0-af30-250aefa22e8b/886100#sala"
+  },
+  {
+   "film": "22287",
+   "cinema": 174,
+   "date": "2026-12-26",
+   "time": "17:10",
+   "sala": "Odeon D",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/wild-horse-nine_2026/885397#sala"
+  },
+  {
    "film": "22585",
    "cinema": 174,
    "date": "2026-12-26",
@@ -3001,6 +2763,72 @@
    "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885263#sala"
   },
   {
+   "film": "22389",
+   "cinema": 178,
+   "date": "2026-12-26",
+   "time": "17:20",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885334#sala"
+  },
+  {
+   "film": "23075",
+   "cinema": 161,
+   "date": "2026-12-26",
+   "time": "17:25",
+   "sala": "Sala 3",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://fossolo.ccroma.18tickets.it/film/bentornati-al-sud_2026-1fed3241-8b4b-46f1-afdd-0f78c827492e/1044596#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 171,
+   "date": "2026-12-26",
+   "time": "17:30",
+   "sala": "Sala 6",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003800/61735?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22281",
+   "cinema": 176,
+   "date": "2026-12-26",
+   "time": "17:30",
+   "sala": "CINEMA ORIONE",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://secure.webtic.it/angwt/webtic.aspx?lid=5669&kid=51&tpl=blue#/shoppingmode/it/25/5669/1508/25149"
+  },
+  {
+   "film": "23139",
+   "cinema": 4587,
+   "date": "2026-12-26",
+   "time": "17:30",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/salute_2026/885473#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 5085,
+   "date": "2026-12-26",
+   "time": "17:40",
+   "sala": "Sala Scalo",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://cinema.nosadella.18tickets.it/film/salute-_2026/793523#sala"
+  },
+  {
    "film": "22534",
    "cinema": 171,
    "date": "2026-12-26",
@@ -3017,8 +2845,10 @@
    "date": "2026-12-26",
    "time": "18:00",
    "sala": "Jolly",
-   "vo": false,
-   "tags": [],
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
    "price": null,
    "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-3df174cc-43e0-4b18-a040-f75001f48b2a/883535#sala"
   },
@@ -3049,6 +2879,17 @@
    "url": "http://lumiere.cinetecabologna.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-v-o-_2026-acd2d48c-ddd8-4e25-863c-0986d4fa5579/796789#sala"
   },
   {
+   "film": "22876",
+   "cinema": 153,
+   "date": "2026-12-26",
+   "time": "18:15",
+   "sala": "Sala 1",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://ticket.cinebot.it/bellinzona/evento/2287"
+  },
+  {
    "film": "22440",
    "cinema": 174,
    "date": "2026-12-26",
@@ -3071,6 +2912,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61737?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2026-12-26",
+   "time": "18:30",
+   "sala": "Sala 4",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61446?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "22534",
    "cinema": 178,
    "date": "2026-12-26",
@@ -3080,6 +2932,17 @@
    "tags": [],
    "price": null,
    "url": "http://rialto.ccb.18tickets.it/film/nella-gioia-e-nel-dolore_2026/885213#sala"
+  },
+  {
+   "film": "23000",
+   "cinema": 179,
+   "date": "2026-12-26",
+   "time": "18:30",
+   "sala": "Roma D'Essai",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://roma.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/885291#sala"
   },
   {
    "film": "22534",
@@ -3163,6 +3026,28 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003799/61300?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "23139",
+   "cinema": 5074,
+   "date": "2026-12-26",
+   "time": "19:15",
+   "sala": "Bristol",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://bristol.popupcinema.18tickets.it/film/salute-_2026-454a0aee-cbf5-4ae0-af30-250aefa22e8b/886101#sala"
+  },
+  {
+   "film": "23075",
+   "cinema": 161,
+   "date": "2026-12-26",
+   "time": "19:20",
+   "sala": "Sala 3",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://fossolo.ccroma.18tickets.it/film/bentornati-al-sud_2026-1fed3241-8b4b-46f1-afdd-0f78c827492e/1044597#sala"
+  },
+  {
    "film": "22585",
    "cinema": 174,
    "date": "2026-12-26",
@@ -3185,6 +3070,17 @@
    "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885264#sala"
   },
   {
+   "film": "22389",
+   "cinema": 178,
+   "date": "2026-12-26",
+   "time": "19:25",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885335#sala"
+  },
+  {
    "film": "22877",
    "cinema": 152,
    "date": "2026-12-26",
@@ -3198,6 +3094,61 @@
    "url": "http://arlecchino.popupcinema.18tickets.it/film/club-kid_2026-29bf1bac-7921-4550-808a-017c190d301e/886134#sala"
   },
   {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2026-12-26",
+   "time": "19:30",
+   "sala": "Sala 9",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61834?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23100",
+   "cinema": 174,
+   "date": "2026-12-26",
+   "time": "19:30",
+   "sala": "Odeon D",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/885387#sala"
+  },
+  {
+   "film": "22780",
+   "cinema": 176,
+   "date": "2026-12-26",
+   "time": "19:30",
+   "sala": "CINEMA ORIONE",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://secure.webtic.it/angwt/webtic.aspx?lid=5669&kid=51&tpl=blue#/shoppingmode/it/25/5669/1563/25150"
+  },
+  {
+   "film": "23139",
+   "cinema": 4587,
+   "date": "2026-12-26",
+   "time": "19:30",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/salute_2026/885474#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 5085,
+   "date": "2026-12-26",
+   "time": "19:35",
+   "sala": "Sala Scalo",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://cinema.nosadella.18tickets.it/film/salute-_2026/793524#sala"
+  },
+  {
    "film": "23075",
    "cinema": 171,
    "date": "2026-12-26",
@@ -3207,6 +3158,17 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003799/61762?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23139",
+   "cinema": 171,
+   "date": "2026-12-26",
+   "time": "20:00",
+   "sala": "Sala 6",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003800/61551?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "22389",
@@ -3242,6 +3204,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61784?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "22876",
+   "cinema": 153,
+   "date": "2026-12-26",
+   "time": "21:00",
+   "sala": "Sala 1",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://ticket.cinebot.it/bellinzona/evento/2288"
+  },
+  {
    "film": "22440",
    "cinema": 167,
    "date": "2026-12-26",
@@ -3253,6 +3226,17 @@
    ],
    "price": null,
    "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-40542f79-6e2c-43ea-866e-a1b1d1b11af7/883523#sala"
+  },
+  {
+   "film": "23000",
+   "cinema": 179,
+   "date": "2026-12-26",
+   "time": "21:00",
+   "sala": "Roma D'Essai",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://roma.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/885292#sala"
   },
   {
    "film": "22534",
@@ -3282,8 +3266,10 @@
    "date": "2026-12-26",
    "time": "21:15",
    "sala": "Medica",
-   "vo": false,
-   "tags": [],
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
    "price": null,
    "url": "http://medica.popupcinema.18tickets.it/film/avengers-doomsday_2026-fb8c6550-42dc-4592-8c4d-f8639a486d7e/884328#sala"
   },
@@ -3293,10 +3279,8 @@
    "date": "2026-12-26",
    "time": "21:15",
    "sala": "Odeon B",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
+   "vo": false,
+   "tags": [],
    "price": null,
    "url": "http://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/885323#sala"
   },
@@ -3328,12 +3312,21 @@
    "date": "2026-12-26",
    "time": "21:25",
    "sala": "Odeon C",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
+   "vo": false,
+   "tags": [],
    "price": null,
    "url": "http://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/885375#sala"
+  },
+  {
+   "film": "23075",
+   "cinema": 161,
+   "date": "2026-12-26",
+   "time": "21:30",
+   "sala": "Sala1",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://fossolo.ccroma.18tickets.it/film/bentornati-al-sud_2026-1fed3241-8b4b-46f1-afdd-0f78c827492e/1044584#sala"
   },
   {
    "film": "23075",
@@ -3347,6 +3340,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003799/61301?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "22287",
+   "cinema": 174,
+   "date": "2026-12-26",
+   "time": "21:30",
+   "sala": "Odeon D",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/wild-horse-nine_2026/885403#sala"
+  },
+  {
    "film": "22389",
    "cinema": 174,
    "date": "2026-12-26",
@@ -3356,6 +3360,50 @@
    "tags": [],
    "price": null,
    "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885265#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 178,
+   "date": "2026-12-26",
+   "time": "21:30",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885336#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 4587,
+   "date": "2026-12-26",
+   "time": "21:30",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/salute_2026/885475#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 5074,
+   "date": "2026-12-26",
+   "time": "21:30",
+   "sala": "Bristol",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://bristol.popupcinema.18tickets.it/film/salute-_2026-454a0aee-cbf5-4ae0-af30-250aefa22e8b/886102#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 5085,
+   "date": "2026-12-26",
+   "time": "21:30",
+   "sala": "Sala Scalo",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://cinema.nosadella.18tickets.it/film/salute-_2026/793525#sala"
   },
   {
    "film": "22778",
@@ -3369,6 +3417,17 @@
    ],
    "price": null,
    "url": "http://cervi.cinetecabologna.18tickets.it/film/fiord_2026/796804#sala"
+  },
+  {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2026-12-26",
+   "time": "21:40",
+   "sala": "Sala 4",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61741?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "22699",
@@ -3441,6 +3500,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61825?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "23139",
+   "cinema": 171,
+   "date": "2026-12-26",
+   "time": "22:40",
+   "sala": "Sala 6",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003800/61812?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "22440",
    "cinema": 167,
    "date": "2026-12-27",
@@ -3463,6 +3533,17 @@
    "url": "http://medica.popupcinema.18tickets.it/film/avengers-doomsday_2026-fb8c6550-42dc-4592-8c4d-f8639a486d7e/887743#sala"
   },
   {
+   "film": "23139",
+   "cinema": 171,
+   "date": "2026-12-27",
+   "time": "10:00",
+   "sala": "Sala 4",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003800/61797?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "22875",
    "cinema": 171,
    "date": "2026-12-27",
@@ -3472,19 +3553,6 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003845/61790?SC_CMP=TSC_comingsoon"
-  },
-  {
-   "film": "22145",
-   "cinema": 152,
-   "date": "2026-12-27",
-   "time": "10:30",
-   "sala": "ARLECCHINO",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
-   "price": null,
-   "url": "http://arlecchino.popupcinema.18tickets.it/film/original-version-the-invite-il-piacere-e-tutto-nostro_2026/886160#sala"
   },
   {
    "film": "22699",
@@ -3577,6 +3645,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61829?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2026-12-27",
+   "time": "12:30",
+   "sala": "Sala 4",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61798?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "22534",
    "cinema": 171,
    "date": "2026-12-27",
@@ -3586,6 +3665,17 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003592/61791?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23139",
+   "cinema": 171,
+   "date": "2026-12-27",
+   "time": "13:40",
+   "sala": "Sala 8",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003800/61822?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "22699",
@@ -3610,6 +3700,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003598/61817?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "23140",
+   "cinema": 152,
+   "date": "2026-12-27",
+   "time": "14:30",
+   "sala": "ARLECCHINO",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://arlecchino.popupcinema.18tickets.it/film/jumanji-open-world_2026-24bbd96c-73c2-4cb5-b504-c07003c2461a/886136#sala"
+  },
+  {
    "film": "23075",
    "cinema": 171,
    "date": "2026-12-27",
@@ -3626,12 +3727,21 @@
    "date": "2026-12-27",
    "time": "14:45",
    "sala": "Medica",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
+   "vo": false,
+   "tags": [],
    "price": null,
    "url": "http://medica.popupcinema.18tickets.it/film/avengers-doomsday_2026-54bbefe5-34d7-4917-8e22-5b7a54532a4a/884319#sala"
+  },
+  {
+   "film": "22983",
+   "cinema": 5074,
+   "date": "2026-12-27",
+   "time": "14:45",
+   "sala": "Bristol",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://bristol.popupcinema.18tickets.it/film/hexe-il-regno-delle-streghe_2026-ed22b454-f69c-465c-869b-eddd47430f49/886094#sala"
   },
   {
    "film": "22699",
@@ -3650,10 +3760,8 @@
    "date": "2026-12-27",
    "time": "15:00",
    "sala": "Jolly",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
+   "vo": false,
+   "tags": [],
    "price": null,
    "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-40542f79-6e2c-43ea-866e-a1b1d1b11af7/883524#sala"
   },
@@ -3667,6 +3775,17 @@
    "tags": [],
    "price": null,
    "url": "http://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/885362#sala"
+  },
+  {
+   "film": "23100",
+   "cinema": 174,
+   "date": "2026-12-27",
+   "time": "15:10",
+   "sala": "Odeon D",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/885388#sala"
   },
   {
    "film": "22389",
@@ -3689,6 +3808,50 @@
    "tags": [],
    "price": null,
    "url": "http://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/885294#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 178,
+   "date": "2026-12-27",
+   "time": "15:15",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885337#sala"
+  },
+  {
+   "film": "23075",
+   "cinema": 161,
+   "date": "2026-12-27",
+   "time": "15:30",
+   "sala": "Sala 3",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://fossolo.ccroma.18tickets.it/film/bentornati-al-sud_2026-1fed3241-8b4b-46f1-afdd-0f78c827492e/1044598#sala"
+  },
+  {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2026-12-27",
+   "time": "15:30",
+   "sala": "Sala 4",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61742?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23139",
+   "cinema": 4587,
+   "date": "2026-12-27",
+   "time": "15:30",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/salute_2026/885476#sala"
   },
   {
    "film": "22585",
@@ -3728,6 +3891,17 @@
    "url": "http://lumiere.cinetecabologna.18tickets.it/film/dune-parte-tre-v-o-_2026-6fe3a8be-1168-43f8-8b69-6b7ad629970c/796744#sala"
   },
   {
+   "film": "23139",
+   "cinema": 5085,
+   "date": "2026-12-27",
+   "time": "15:45",
+   "sala": "Sala Berti",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://cinema.nosadella.18tickets.it/film/salute-_2026/793526#sala"
+  },
+  {
    "film": "23075",
    "cinema": 171,
    "date": "2026-12-27",
@@ -3737,6 +3911,17 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003799/61928?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23000",
+   "cinema": 179,
+   "date": "2026-12-27",
+   "time": "16:00",
+   "sala": "Roma D'Essai",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://roma.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/885306#sala"
   },
   {
    "film": "22534",
@@ -3807,6 +3992,39 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61763?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "23140",
+   "cinema": 152,
+   "date": "2026-12-27",
+   "time": "17:00",
+   "sala": "ARLECCHINO",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://arlecchino.popupcinema.18tickets.it/film/jumanji-open-world_2026-24bbd96c-73c2-4cb5-b504-c07003c2461a/886137#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 5074,
+   "date": "2026-12-27",
+   "time": "17:00",
+   "sala": "Bristol",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://bristol.popupcinema.18tickets.it/film/salute-_2026-454a0aee-cbf5-4ae0-af30-250aefa22e8b/886103#sala"
+  },
+  {
+   "film": "22287",
+   "cinema": 174,
+   "date": "2026-12-27",
+   "time": "17:10",
+   "sala": "Odeon D",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/wild-horse-nine_2026/885398#sala"
+  },
+  {
    "film": "22585",
    "cinema": 174,
    "date": "2026-12-27",
@@ -3840,6 +4058,61 @@
    "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885267#sala"
   },
   {
+   "film": "22389",
+   "cinema": 178,
+   "date": "2026-12-27",
+   "time": "17:20",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885338#sala"
+  },
+  {
+   "film": "23075",
+   "cinema": 161,
+   "date": "2026-12-27",
+   "time": "17:25",
+   "sala": "Sala 3",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://fossolo.ccroma.18tickets.it/film/bentornati-al-sud_2026-1fed3241-8b4b-46f1-afdd-0f78c827492e/1044599#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 171,
+   "date": "2026-12-27",
+   "time": "17:30",
+   "sala": "Sala 6",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003800/61743?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23139",
+   "cinema": 4587,
+   "date": "2026-12-27",
+   "time": "17:30",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/salute_2026/885477#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 5085,
+   "date": "2026-12-27",
+   "time": "17:40",
+   "sala": "Sala Berti",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://cinema.nosadella.18tickets.it/film/salute-_2026/793527#sala"
+  },
+  {
    "film": "22534",
    "cinema": 171,
    "date": "2026-12-27",
@@ -3856,8 +4129,10 @@
    "date": "2026-12-27",
    "time": "18:00",
    "sala": "Jolly",
-   "vo": false,
-   "tags": [],
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
    "price": null,
    "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-3df174cc-43e0-4b18-a040-f75001f48b2a/886356#sala"
   },
@@ -3886,6 +4161,17 @@
    "url": "http://lumiere.cinetecabologna.18tickets.it/film/succedera-questa-notte_2026-51ae0e8e-a07f-46a0-98e9-0bd4787c90bf/796774#sala"
   },
   {
+   "film": "22876",
+   "cinema": 153,
+   "date": "2026-12-27",
+   "time": "18:15",
+   "sala": "Sala 1",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://ticket.cinebot.it/bellinzona/evento/2290"
+  },
+  {
    "film": "22440",
    "cinema": 174,
    "date": "2026-12-27",
@@ -3908,6 +4194,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61745?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2026-12-27",
+   "time": "18:30",
+   "sala": "Sala 4",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61447?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "22534",
    "cinema": 178,
    "date": "2026-12-27",
@@ -3917,6 +4214,17 @@
    "tags": [],
    "price": null,
    "url": "http://rialto.ccb.18tickets.it/film/nella-gioia-e-nel-dolore_2026/885216#sala"
+  },
+  {
+   "film": "23000",
+   "cinema": 179,
+   "date": "2026-12-27",
+   "time": "18:30",
+   "sala": "Roma D'Essai",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://roma.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/885307#sala"
   },
   {
    "film": "22534",
@@ -4000,6 +4308,39 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003799/61317?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "22281",
+   "cinema": 176,
+   "date": "2026-12-27",
+   "time": "19:00",
+   "sala": "CINEMA ORIONE",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://secure.webtic.it/angwt/webtic.aspx?lid=5669&kid=51&tpl=blue#/shoppingmode/it/25/5669/1508/25154"
+  },
+  {
+   "film": "23139",
+   "cinema": 5074,
+   "date": "2026-12-27",
+   "time": "19:15",
+   "sala": "Bristol",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://bristol.popupcinema.18tickets.it/film/salute-_2026-454a0aee-cbf5-4ae0-af30-250aefa22e8b/886104#sala"
+  },
+  {
+   "film": "23075",
+   "cinema": 161,
+   "date": "2026-12-27",
+   "time": "19:20",
+   "sala": "Sala 3",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://fossolo.ccroma.18tickets.it/film/bentornati-al-sud_2026-1fed3241-8b4b-46f1-afdd-0f78c827492e/1044600#sala"
+  },
+  {
    "film": "22585",
    "cinema": 174,
    "date": "2026-12-27",
@@ -4020,6 +4361,61 @@
    "tags": [],
    "price": null,
    "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885268#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 178,
+   "date": "2026-12-27",
+   "time": "19:25",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885339#sala"
+  },
+  {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2026-12-27",
+   "time": "19:30",
+   "sala": "Sala 9",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61831?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23100",
+   "cinema": 174,
+   "date": "2026-12-27",
+   "time": "19:30",
+   "sala": "Odeon D",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/885389#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 4587,
+   "date": "2026-12-27",
+   "time": "19:30",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/salute_2026/885478#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 5085,
+   "date": "2026-12-27",
+   "time": "19:35",
+   "sala": "Sala Berti",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://cinema.nosadella.18tickets.it/film/salute-_2026/793528#sala"
   },
   {
    "film": "23075",
@@ -4046,6 +4442,17 @@
    "url": "http://lumiere.cinetecabologna.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-v-o-_2026-acd2d48c-ddd8-4e25-863c-0986d4fa5579/796792#sala"
   },
   {
+   "film": "23139",
+   "cinema": 171,
+   "date": "2026-12-27",
+   "time": "20:15",
+   "sala": "Sala 6",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003800/61550?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "22699",
    "cinema": 171,
    "date": "2026-12-27",
@@ -4055,6 +4462,17 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61781?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22876",
+   "cinema": 153,
+   "date": "2026-12-27",
+   "time": "21:00",
+   "sala": "Sala 1",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://ticket.cinebot.it/bellinzona/evento/2291"
   },
   {
    "film": "22440",
@@ -4079,6 +4497,28 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003592/61748?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22780",
+   "cinema": 176,
+   "date": "2026-12-27",
+   "time": "21:00",
+   "sala": "CINEMA ORIONE",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://secure.webtic.it/angwt/webtic.aspx?lid=5669&kid=51&tpl=blue#/shoppingmode/it/25/5669/1563/25155"
+  },
+  {
+   "film": "23000",
+   "cinema": 179,
+   "date": "2026-12-27",
+   "time": "21:00",
+   "sala": "Roma D'Essai",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://roma.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-259cd92f-2a0f-4de0-b529-65a865cae510/885314#sala"
   },
   {
    "film": "22534",
@@ -4108,8 +4548,10 @@
    "date": "2026-12-27",
    "time": "21:15",
    "sala": "Medica",
-   "vo": false,
-   "tags": [],
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
    "price": null,
    "url": "http://medica.popupcinema.18tickets.it/film/avengers-doomsday_2026-fb8c6550-42dc-4592-8c4d-f8639a486d7e/884330#sala"
   },
@@ -4119,10 +4561,8 @@
    "date": "2026-12-27",
    "time": "21:15",
    "sala": "Odeon B",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
+   "vo": false,
+   "tags": [],
    "price": null,
    "url": "http://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-c1868e3e-44b6-4cef-9dd5-6e387c85302e/885325#sala"
   },
@@ -4154,12 +4594,21 @@
    "date": "2026-12-27",
    "time": "21:25",
    "sala": "Odeon C",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
+   "vo": false,
+   "tags": [],
    "price": null,
    "url": "http://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026-1af83ff8-675e-418e-a090-06b1ba1965fa/885377#sala"
+  },
+  {
+   "film": "23075",
+   "cinema": 161,
+   "date": "2026-12-27",
+   "time": "21:30",
+   "sala": "Sala1",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://fossolo.ccroma.18tickets.it/film/bentornati-al-sud_2026-1fed3241-8b4b-46f1-afdd-0f78c827492e/1044585#sala"
   },
   {
    "film": "23075",
@@ -4173,6 +4622,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003799/61318?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "22287",
+   "cinema": 174,
+   "date": "2026-12-27",
+   "time": "21:30",
+   "sala": "Odeon D",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/wild-horse-nine_2026-e31f5ef5-fb22-4912-8834-4f256667200a/885404#sala"
+  },
+  {
    "film": "22389",
    "cinema": 174,
    "date": "2026-12-27",
@@ -4182,6 +4642,50 @@
    "tags": [],
    "price": null,
    "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885269#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 178,
+   "date": "2026-12-27",
+   "time": "21:30",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885340#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 4587,
+   "date": "2026-12-27",
+   "time": "21:30",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/salute_2026/885479#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 5074,
+   "date": "2026-12-27",
+   "time": "21:30",
+   "sala": "Bristol",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://bristol.popupcinema.18tickets.it/film/salute-_2026-454a0aee-cbf5-4ae0-af30-250aefa22e8b/886105#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 5085,
+   "date": "2026-12-27",
+   "time": "21:30",
+   "sala": "Sala Berti",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://cinema.nosadella.18tickets.it/film/salute-_2026/793529#sala"
   },
   {
    "film": "22778",
@@ -4195,6 +4699,17 @@
    ],
    "price": null,
    "url": "http://cervi.cinetecabologna.18tickets.it/film/fiord_2026/796807#sala"
+  },
+  {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2026-12-27",
+   "time": "21:40",
+   "sala": "Sala 4",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61749?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "22699",
@@ -4300,6 +4815,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61933?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "23139",
+   "cinema": 171,
+   "date": "2026-12-28",
+   "time": "11:30",
+   "sala": "Sala 6",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003800/61883?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "23075",
    "cinema": 171,
    "date": "2026-12-28",
@@ -4322,6 +4848,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61922?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2026-12-28",
+   "time": "12:30",
+   "sala": "Sala 4",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61863?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "22534",
    "cinema": 171,
    "date": "2026-12-28",
@@ -4333,6 +4870,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003592/61856?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "23139",
+   "cinema": 171,
+   "date": "2026-12-28",
+   "time": "13:40",
+   "sala": "Sala 8",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003800/61910?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "22699",
    "cinema": 171,
    "date": "2026-12-28",
@@ -4342,6 +4890,17 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61884?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23140",
+   "cinema": 152,
+   "date": "2026-12-28",
+   "time": "14:30",
+   "sala": "ARLECCHINO",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://arlecchino.popupcinema.18tickets.it/film/jumanji-open-world_2026-a4c5b872-ee7c-4379-ae29-458742e358a6/886138#sala"
   },
   {
    "film": "23075",
@@ -4360,10 +4919,8 @@
    "date": "2026-12-28",
    "time": "14:45",
    "sala": "Medica",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
+   "vo": false,
+   "tags": [],
    "price": null,
    "url": "http://medica.popupcinema.18tickets.it/film/avengers-doomsday_2026-fb8c6550-42dc-4592-8c4d-f8639a486d7e/884331#sala"
   },
@@ -4379,15 +4936,24 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003598/61935?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "22983",
+   "cinema": 5074,
+   "date": "2026-12-28",
+   "time": "14:45",
+   "sala": "Bristol",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://bristol.popupcinema.18tickets.it/film/hexe-il-regno-delle-streghe_2026-ed22b454-f69c-465c-869b-eddd47430f49/886095#sala"
+  },
+  {
    "film": "22440",
    "cinema": 167,
    "date": "2026-12-28",
    "time": "15:00",
    "sala": "Jolly",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
+   "vo": false,
+   "tags": [],
    "price": null,
    "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-40542f79-6e2c-43ea-866e-a1b1d1b11af7/883526#sala"
   },
@@ -4425,6 +4991,17 @@
    "url": "http://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/885365#sala"
   },
   {
+   "film": "23100",
+   "cinema": 174,
+   "date": "2026-12-28",
+   "time": "15:10",
+   "sala": "Odeon D",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/885390#sala"
+  },
+  {
    "film": "22389",
    "cinema": 174,
    "date": "2026-12-28",
@@ -4447,15 +5024,48 @@
    "url": "http://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/885297#sala"
   },
   {
-   "film": "15738",
-   "cinema": 5817,
+   "film": "22389",
+   "cinema": 178,
    "date": "2026-12-28",
-   "time": "15:30",
-   "sala": "Modernissimo",
+   "time": "15:15",
+   "sala": "Rialto 2",
    "vo": false,
    "tags": [],
    "price": null,
-   "url": "http://modernissimo.cinetecabologna.18tickets.it/film/bellissima_1951/779774#sala"
+   "url": "http://rialto.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885341#sala"
+  },
+  {
+   "film": "23075",
+   "cinema": 161,
+   "date": "2026-12-28",
+   "time": "15:30",
+   "sala": "Sala 3",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://fossolo.ccroma.18tickets.it/film/bentornati-al-sud_2026-1fed3241-8b4b-46f1-afdd-0f78c827492e/1044601#sala"
+  },
+  {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2026-12-28",
+   "time": "15:30",
+   "sala": "Sala 4",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61864?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23139",
+   "cinema": 4587,
+   "date": "2026-12-28",
+   "time": "15:30",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/salute_2026/885480#sala"
   },
   {
    "film": "22534",
@@ -4482,6 +5092,17 @@
    "url": "http://lumiere.cinetecabologna.18tickets.it/film/dune-parte-tre-v-o-_2026-6fe3a8be-1168-43f8-8b69-6b7ad629970c/796747#sala"
   },
   {
+   "film": "23139",
+   "cinema": 5085,
+   "date": "2026-12-28",
+   "time": "15:45",
+   "sala": "Sala Berti",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://cinema.nosadella.18tickets.it/film/salute-_2026/798216#sala"
+  },
+  {
    "film": "22699",
    "cinema": 171,
    "date": "2026-12-28",
@@ -4491,6 +5112,17 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61923?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23000",
+   "cinema": 179,
+   "date": "2026-12-28",
+   "time": "16:00",
+   "sala": "Roma D'Essai",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://roma.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/885308#sala"
   },
   {
    "film": "22534",
@@ -4561,6 +5193,50 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61911?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "22281",
+   "cinema": 176,
+   "date": "2026-12-28",
+   "time": "16:30",
+   "sala": "CINEMA ORIONE",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://secure.webtic.it/angwt/webtic.aspx?lid=5669&kid=51&tpl=blue#/shoppingmode/it/25/5669/1508/25156"
+  },
+  {
+   "film": "23140",
+   "cinema": 152,
+   "date": "2026-12-28",
+   "time": "17:00",
+   "sala": "ARLECCHINO",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://arlecchino.popupcinema.18tickets.it/film/jumanji-open-world_2026-24bbd96c-73c2-4cb5-b504-c07003c2461a/886139#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 5074,
+   "date": "2026-12-28",
+   "time": "17:00",
+   "sala": "Bristol",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://bristol.popupcinema.18tickets.it/film/salute-_2026-454a0aee-cbf5-4ae0-af30-250aefa22e8b/886106#sala"
+  },
+  {
+   "film": "22287",
+   "cinema": 174,
+   "date": "2026-12-28",
+   "time": "17:10",
+   "sala": "Odeon D",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/wild-horse-nine_2026/885399#sala"
+  },
+  {
    "film": "22585",
    "cinema": 174,
    "date": "2026-12-28",
@@ -4594,6 +5270,61 @@
    "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885271#sala"
   },
   {
+   "film": "22389",
+   "cinema": 178,
+   "date": "2026-12-28",
+   "time": "17:20",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885342#sala"
+  },
+  {
+   "film": "23075",
+   "cinema": 161,
+   "date": "2026-12-28",
+   "time": "17:25",
+   "sala": "Sala 3",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://fossolo.ccroma.18tickets.it/film/bentornati-al-sud_2026-1fed3241-8b4b-46f1-afdd-0f78c827492e/1044602#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 171,
+   "date": "2026-12-28",
+   "time": "17:30",
+   "sala": "Sala 6",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003800/61885?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23139",
+   "cinema": 4587,
+   "date": "2026-12-28",
+   "time": "17:30",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/salute_2026/885481#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 5085,
+   "date": "2026-12-28",
+   "time": "17:40",
+   "sala": "Sala Berti",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://cinema.nosadella.18tickets.it/film/salute-_2026/798217#sala"
+  },
+  {
    "film": "22534",
    "cinema": 171,
    "date": "2026-12-28",
@@ -4610,8 +5341,10 @@
    "date": "2026-12-28",
    "time": "18:00",
    "sala": "Jolly",
-   "vo": false,
-   "tags": [],
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
    "price": null,
    "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-3df174cc-43e0-4b18-a040-f75001f48b2a/883537#sala"
   },
@@ -4662,6 +5395,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61768?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2026-12-28",
+   "time": "18:30",
+   "sala": "Sala 4",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61448?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "22534",
    "cinema": 178,
    "date": "2026-12-28",
@@ -4671,6 +5415,17 @@
    "tags": [],
    "price": null,
    "url": "http://rialto.ccb.18tickets.it/film/nella-gioia-e-nel-dolore_2026/885219#sala"
+  },
+  {
+   "film": "23000",
+   "cinema": 179,
+   "date": "2026-12-28",
+   "time": "18:30",
+   "sala": "Roma D'Essai",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://roma.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/885309#sala"
   },
   {
    "film": "22534",
@@ -4754,6 +5509,28 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003799/61314?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "23139",
+   "cinema": 5074,
+   "date": "2026-12-28",
+   "time": "19:15",
+   "sala": "Bristol",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://bristol.popupcinema.18tickets.it/film/salute-_2026-454a0aee-cbf5-4ae0-af30-250aefa22e8b/886107#sala"
+  },
+  {
+   "film": "23075",
+   "cinema": 161,
+   "date": "2026-12-28",
+   "time": "19:20",
+   "sala": "Sala 3",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://fossolo.ccroma.18tickets.it/film/bentornati-al-sud_2026-1fed3241-8b4b-46f1-afdd-0f78c827492e/1044603#sala"
+  },
+  {
    "film": "22585",
    "cinema": 174,
    "date": "2026-12-28",
@@ -4776,15 +5553,59 @@
    "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885272#sala"
   },
   {
-   "film": "22879",
-   "cinema": 152,
+   "film": "22389",
+   "cinema": 178,
    "date": "2026-12-28",
-   "time": "19:30",
-   "sala": "ARLECCHINO",
+   "time": "19:25",
+   "sala": "Rialto 2",
    "vo": false,
    "tags": [],
    "price": null,
-   "url": "http://arlecchino.popupcinema.18tickets.it/film/la-ballata-del-re-delle-api-original-version_2025-fb2bd85a-d884-4dbb-95ac-6def0dd2fd60/886140#sala"
+   "url": "http://rialto.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885343#sala"
+  },
+  {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2026-12-28",
+   "time": "19:30",
+   "sala": "Sala 9",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61924?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23100",
+   "cinema": 174,
+   "date": "2026-12-28",
+   "time": "19:30",
+   "sala": "Odeon D",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/885391#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 4587,
+   "date": "2026-12-28",
+   "time": "19:30",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/salute_2026/885482#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 5085,
+   "date": "2026-12-28",
+   "time": "19:35",
+   "sala": "Sala Berti",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://cinema.nosadella.18tickets.it/film/salute-_2026/798218#sala"
   },
   {
    "film": "23075",
@@ -4796,6 +5617,17 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003799/61912?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23139",
+   "cinema": 171,
+   "date": "2026-12-28",
+   "time": "20:00",
+   "sala": "Sala 6",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003800/61549?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "22389",
@@ -4820,6 +5652,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61853?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "22876",
+   "cinema": 153,
+   "date": "2026-12-28",
+   "time": "21:00",
+   "sala": "Sala 1",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://ticket.cinebot.it/bellinzona/evento/2293"
+  },
+  {
    "film": "22440",
    "cinema": 167,
    "date": "2026-12-28",
@@ -4842,6 +5685,28 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003592/61898?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22780",
+   "cinema": 176,
+   "date": "2026-12-28",
+   "time": "21:00",
+   "sala": "CINEMA ORIONE",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://secure.webtic.it/angwt/webtic.aspx?lid=5669&kid=51&tpl=blue#/shoppingmode/it/25/5669/1564/25158"
+  },
+  {
+   "film": "23000",
+   "cinema": 179,
+   "date": "2026-12-28",
+   "time": "21:00",
+   "sala": "Roma D'Essai",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://roma.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-259cd92f-2a0f-4de0-b529-65a865cae510/885315#sala"
   },
   {
    "film": "22534",
@@ -4871,8 +5736,10 @@
    "date": "2026-12-28",
    "time": "21:15",
    "sala": "Medica",
-   "vo": false,
-   "tags": [],
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
    "price": null,
    "url": "http://medica.popupcinema.18tickets.it/film/avengers-doomsday_2026-fb8c6550-42dc-4592-8c4d-f8639a486d7e/884332#sala"
   },
@@ -4882,10 +5749,8 @@
    "date": "2026-12-28",
    "time": "21:15",
    "sala": "Odeon B",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
+   "vo": false,
+   "tags": [],
    "price": null,
    "url": "http://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-c1868e3e-44b6-4cef-9dd5-6e387c85302e/885326#sala"
   },
@@ -4917,12 +5782,21 @@
    "date": "2026-12-28",
    "time": "21:25",
    "sala": "Odeon C",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
+   "vo": false,
+   "tags": [],
    "price": null,
    "url": "http://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026-1af83ff8-675e-418e-a090-06b1ba1965fa/885378#sala"
+  },
+  {
+   "film": "23075",
+   "cinema": 161,
+   "date": "2026-12-28",
+   "time": "21:30",
+   "sala": "Sala1",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://fossolo.ccroma.18tickets.it/film/bentornati-al-sud_2026-1fed3241-8b4b-46f1-afdd-0f78c827492e/1044586#sala"
   },
   {
    "film": "23075",
@@ -4936,6 +5810,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003799/61315?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "22287",
+   "cinema": 174,
+   "date": "2026-12-28",
+   "time": "21:30",
+   "sala": "Odeon D",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/wild-horse-nine_2026-e31f5ef5-fb22-4912-8834-4f256667200a/885405#sala"
+  },
+  {
    "film": "22389",
    "cinema": 174,
    "date": "2026-12-28",
@@ -4945,6 +5830,50 @@
    "tags": [],
    "price": null,
    "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885273#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 178,
+   "date": "2026-12-28",
+   "time": "21:30",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885344#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 4587,
+   "date": "2026-12-28",
+   "time": "21:30",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/salute_2026/885483#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 5074,
+   "date": "2026-12-28",
+   "time": "21:30",
+   "sala": "Bristol",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://bristol.popupcinema.18tickets.it/film/salute-_2026-d94ce070-a875-4698-b919-920d9af34fcc/886113#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 5085,
+   "date": "2026-12-28",
+   "time": "21:30",
+   "sala": "Sala Berti",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://cinema.nosadella.18tickets.it/film/salute-_2026/798219#sala"
   },
   {
    "film": "22778",
@@ -4982,6 +5911,17 @@
    ],
    "price": null,
    "url": "http://lumiere.cinetecabologna.18tickets.it/film/dune-parte-tre-v-o-_2026-6fe3a8be-1168-43f8-8b69-6b7ad629970c/796749#sala"
+  },
+  {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2026-12-28",
+   "time": "21:50",
+   "sala": "Sala 4",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61865?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "22440",
@@ -5043,15 +5983,26 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61886?SC_CMP=TSC_comingsoon"
   },
   {
-   "film": "22879",
-   "cinema": 152,
-   "date": "2026-12-29",
-   "time": "10:30",
-   "sala": "ARLECCHINO",
+   "film": "23139",
+   "cinema": 171,
+   "date": "2026-12-28",
+   "time": "22:45",
+   "sala": "Sala 8",
    "vo": false,
    "tags": [],
    "price": null,
-   "url": "http://arlecchino.popupcinema.18tickets.it/film/la-ballata-del-re-delle-api-original-version_2025-fb2bd85a-d884-4dbb-95ac-6def0dd2fd60/886158#sala"
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003800/61913?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23139",
+   "cinema": 171,
+   "date": "2026-12-29",
+   "time": "11:00",
+   "sala": "Sala 8",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003800/61904?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "22440",
@@ -5098,6 +6049,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003604/61891?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2026-12-29",
+   "time": "12:30",
+   "sala": "Sala 4",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61860?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "22534",
    "cinema": 171,
    "date": "2026-12-29",
@@ -5142,6 +6104,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61880?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "23140",
+   "cinema": 152,
+   "date": "2026-12-29",
+   "time": "14:30",
+   "sala": "ARLECCHINO",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://arlecchino.popupcinema.18tickets.it/film/jumanji-open-world_2026-24bbd96c-73c2-4cb5-b504-c07003c2461a/886142#sala"
+  },
+  {
    "film": "23075",
    "cinema": 171,
    "date": "2026-12-29",
@@ -5158,10 +6131,8 @@
    "date": "2026-12-29",
    "time": "14:45",
    "sala": "Medica",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
+   "vo": false,
+   "tags": [],
    "price": null,
    "url": "http://medica.popupcinema.18tickets.it/film/avengers-doomsday_2026-fb8c6550-42dc-4592-8c4d-f8639a486d7e/884333#sala"
   },
@@ -5177,15 +6148,24 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003598/61937?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "22983",
+   "cinema": 5074,
+   "date": "2026-12-29",
+   "time": "14:45",
+   "sala": "Bristol",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://bristol.popupcinema.18tickets.it/film/hexe-il-regno-delle-streghe_2026-ed22b454-f69c-465c-869b-eddd47430f49/886096#sala"
+  },
+  {
    "film": "22440",
    "cinema": 167,
    "date": "2026-12-29",
    "time": "15:00",
    "sala": "Jolly",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
+   "vo": false,
+   "tags": [],
    "price": null,
    "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-3df174cc-43e0-4b18-a040-f75001f48b2a/883538#sala"
   },
@@ -5199,6 +6179,17 @@
    "tags": [],
    "price": null,
    "url": "http://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/885368#sala"
+  },
+  {
+   "film": "23100",
+   "cinema": 174,
+   "date": "2026-12-29",
+   "time": "15:10",
+   "sala": "Odeon D",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/885392#sala"
   },
   {
    "film": "22389",
@@ -5221,6 +6212,39 @@
    "tags": [],
    "price": null,
    "url": "http://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/885300#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 178,
+   "date": "2026-12-29",
+   "time": "15:15",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885345#sala"
+  },
+  {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2026-12-29",
+   "time": "15:30",
+   "sala": "Sala 4",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61861?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23139",
+   "cinema": 4587,
+   "date": "2026-12-29",
+   "time": "15:30",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/salute_2026/885484#sala"
   },
   {
    "film": "23075",
@@ -5256,6 +6280,28 @@
    ],
    "price": null,
    "url": "http://lumiere.cinetecabologna.18tickets.it/film/dune-parte-tre-v-o-_2026-6fe3a8be-1168-43f8-8b69-6b7ad629970c/796750#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 5085,
+   "date": "2026-12-29",
+   "time": "15:45",
+   "sala": "Sala Berti",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://cinema.nosadella.18tickets.it/film/salute-_2026/798220#sala"
+  },
+  {
+   "film": "23000",
+   "cinema": 179,
+   "date": "2026-12-29",
+   "time": "16:00",
+   "sala": "Roma D'Essai",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://roma.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/885310#sala"
   },
   {
    "film": "22534",
@@ -5315,6 +6361,50 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61919?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "23140",
+   "cinema": 152,
+   "date": "2026-12-29",
+   "time": "17:00",
+   "sala": "ARLECCHINO",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://arlecchino.popupcinema.18tickets.it/film/jumanji-open-world_2026-24bbd96c-73c2-4cb5-b504-c07003c2461a/886143#sala"
+  },
+  {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2026-12-29",
+   "time": "17:00",
+   "sala": "Sala 8",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61906?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23139",
+   "cinema": 5074,
+   "date": "2026-12-29",
+   "time": "17:00",
+   "sala": "Bristol",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://bristol.popupcinema.18tickets.it/film/salute-_2026-454a0aee-cbf5-4ae0-af30-250aefa22e8b/886108#sala"
+  },
+  {
+   "film": "22287",
+   "cinema": 174,
+   "date": "2026-12-29",
+   "time": "17:10",
+   "sala": "Odeon D",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/wild-horse-nine_2026/885400#sala"
+  },
+  {
    "film": "22585",
    "cinema": 174,
    "date": "2026-12-29",
@@ -5348,6 +6438,50 @@
    "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885275#sala"
   },
   {
+   "film": "22389",
+   "cinema": 178,
+   "date": "2026-12-29",
+   "time": "17:20",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885346#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 171,
+   "date": "2026-12-29",
+   "time": "17:30",
+   "sala": "Sala 6",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003800/61881?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23139",
+   "cinema": 4587,
+   "date": "2026-12-29",
+   "time": "17:30",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/salute_2026/885485#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 5085,
+   "date": "2026-12-29",
+   "time": "17:40",
+   "sala": "Sala Berti",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://cinema.nosadella.18tickets.it/film/salute-_2026/798221#sala"
+  },
+  {
    "film": "22534",
    "cinema": 171,
    "date": "2026-12-29",
@@ -5359,24 +6493,15 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003592/61893?SC_CMP=TSC_comingsoon"
   },
   {
-   "film": "15738",
-   "cinema": 5817,
-   "date": "2026-12-29",
-   "time": "17:45",
-   "sala": "Modernissimo",
-   "vo": false,
-   "tags": [],
-   "price": null,
-   "url": "http://modernissimo.cinetecabologna.18tickets.it/film/bellissima_1951/779775#sala"
-  },
-  {
    "film": "22440",
    "cinema": 167,
    "date": "2026-12-29",
    "time": "18:00",
    "sala": "Jolly",
-   "vo": false,
-   "tags": [],
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
    "price": null,
    "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-40542f79-6e2c-43ea-866e-a1b1d1b11af7/883529#sala"
   },
@@ -5427,6 +6552,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61769?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2026-12-29",
+   "time": "18:30",
+   "sala": "Sala 4",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61449?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "22534",
    "cinema": 178,
    "date": "2026-12-29",
@@ -5436,6 +6572,17 @@
    "tags": [],
    "price": null,
    "url": "http://rialto.ccb.18tickets.it/film/nella-gioia-e-nel-dolore_2026/885222#sala"
+  },
+  {
+   "film": "23000",
+   "cinema": 179,
+   "date": "2026-12-29",
+   "time": "18:30",
+   "sala": "Roma D'Essai",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://roma.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/885311#sala"
   },
   {
    "film": "22534",
@@ -5508,6 +6655,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003799/61311?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "23139",
+   "cinema": 5074,
+   "date": "2026-12-29",
+   "time": "19:15",
+   "sala": "Bristol",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://bristol.popupcinema.18tickets.it/film/salute-_2026-454a0aee-cbf5-4ae0-af30-250aefa22e8b/886109#sala"
+  },
+  {
    "film": "22585",
    "cinema": 174,
    "date": "2026-12-29",
@@ -5530,6 +6688,50 @@
    "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885276#sala"
   },
   {
+   "film": "22389",
+   "cinema": 178,
+   "date": "2026-12-29",
+   "time": "19:25",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885347#sala"
+  },
+  {
+   "film": "23100",
+   "cinema": 174,
+   "date": "2026-12-29",
+   "time": "19:30",
+   "sala": "Odeon D",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/885393#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 4587,
+   "date": "2026-12-29",
+   "time": "19:30",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/salute_2026/885486#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 5085,
+   "date": "2026-12-29",
+   "time": "19:35",
+   "sala": "Sala Berti",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://cinema.nosadella.18tickets.it/film/salute-_2026/798222#sala"
+  },
+  {
    "film": "23075",
    "cinema": 171,
    "date": "2026-12-29",
@@ -5539,6 +6741,17 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003799/61920?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23139",
+   "cinema": 171,
+   "date": "2026-12-29",
+   "time": "20:00",
+   "sala": "Sala 6",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003800/61548?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "22585",
@@ -5565,6 +6778,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61850?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "22876",
+   "cinema": 153,
+   "date": "2026-12-29",
+   "time": "21:00",
+   "sala": "Sala 1",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://ticket.cinebot.it/bellinzona/evento/2295"
+  },
+  {
    "film": "22440",
    "cinema": 167,
    "date": "2026-12-29",
@@ -5589,6 +6813,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003592/61894?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "23000",
+   "cinema": 179,
+   "date": "2026-12-29",
+   "time": "21:00",
+   "sala": "Roma D'Essai",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://roma.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-259cd92f-2a0f-4de0-b529-65a865cae510/885316#sala"
+  },
+  {
    "film": "22534",
    "cinema": 5085,
    "date": "2026-12-29",
@@ -5605,8 +6840,10 @@
    "date": "2026-12-29",
    "time": "21:15",
    "sala": "Medica",
-   "vo": false,
-   "tags": [],
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
    "price": null,
    "url": "http://medica.popupcinema.18tickets.it/film/avengers-doomsday_2026-54bbefe5-34d7-4917-8e22-5b7a54532a4a/884321#sala"
   },
@@ -5616,10 +6853,8 @@
    "date": "2026-12-29",
    "time": "21:15",
    "sala": "Odeon B",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
+   "vo": false,
+   "tags": [],
    "price": null,
    "url": "http://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-c1868e3e-44b6-4cef-9dd5-6e387c85302e/885327#sala"
   },
@@ -5651,10 +6886,8 @@
    "date": "2026-12-29",
    "time": "21:25",
    "sala": "Odeon C",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
+   "vo": false,
+   "tags": [],
    "price": null,
    "url": "http://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026-1af83ff8-675e-418e-a090-06b1ba1965fa/885379#sala"
   },
@@ -5670,6 +6903,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003799/61312?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "22287",
+   "cinema": 174,
+   "date": "2026-12-29",
+   "time": "21:30",
+   "sala": "Odeon D",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/wild-horse-nine_2026-e31f5ef5-fb22-4912-8834-4f256667200a/885406#sala"
+  },
+  {
    "film": "22389",
    "cinema": 174,
    "date": "2026-12-29",
@@ -5679,6 +6923,39 @@
    "tags": [],
    "price": null,
    "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885277#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 178,
+   "date": "2026-12-29",
+   "time": "21:30",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885348#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 4587,
+   "date": "2026-12-29",
+   "time": "21:30",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/salute_2026/885487#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 5085,
+   "date": "2026-12-29",
+   "time": "21:30",
+   "sala": "Sala Berti",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://cinema.nosadella.18tickets.it/film/salute-_2026/798223#sala"
   },
   {
    "film": "22778",
@@ -5692,6 +6969,17 @@
    ],
    "price": null,
    "url": "http://cervi.cinetecabologna.18tickets.it/film/fiord_2026/796813#sala"
+  },
+  {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2026-12-29",
+   "time": "21:40",
+   "sala": "Sala 4",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61862?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "22699",
@@ -5762,6 +7050,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003799/61921?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "23139",
+   "cinema": 171,
+   "date": "2026-12-29",
+   "time": "22:50",
+   "sala": "Sala 8",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003800/61908?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "22875",
    "cinema": 171,
    "date": "2026-12-30",
@@ -5771,6 +7070,17 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003845/61899?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23139",
+   "cinema": 171,
+   "date": "2026-12-30",
+   "time": "11:00",
+   "sala": "Sala 6",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003800/61875?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "22440",
@@ -5839,6 +7149,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61914?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2026-12-30",
+   "time": "13:10",
+   "sala": "Sala 3",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61854?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "22699",
    "cinema": 171,
    "date": "2026-12-30",
@@ -5850,6 +7171,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61876?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "23139",
+   "cinema": 171,
+   "date": "2026-12-30",
+   "time": "14:00",
+   "sala": "Sala 8",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003800/61900?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "22699",
    "cinema": 171,
    "date": "2026-12-30",
@@ -5859,6 +7191,17 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61939?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23140",
+   "cinema": 152,
+   "date": "2026-12-30",
+   "time": "14:30",
+   "sala": "ARLECCHINO",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://arlecchino.popupcinema.18tickets.it/film/jumanji-open-world_2026-a4c5b872-ee7c-4379-ae29-458742e358a6/886146#sala"
   },
   {
    "film": "23075",
@@ -5888,12 +7231,21 @@
    "date": "2026-12-30",
    "time": "14:45",
    "sala": "Medica",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
+   "vo": false,
+   "tags": [],
    "price": null,
    "url": "http://medica.popupcinema.18tickets.it/film/avengers-doomsday_2026-fb8c6550-42dc-4592-8c4d-f8639a486d7e/884335#sala"
+  },
+  {
+   "film": "22983",
+   "cinema": 5074,
+   "date": "2026-12-30",
+   "time": "14:45",
+   "sala": "Bristol",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://bristol.popupcinema.18tickets.it/film/hexe-il-regno-delle-streghe_2026-ed22b454-f69c-465c-869b-eddd47430f49/886097#sala"
   },
   {
    "film": "22440",
@@ -5901,10 +7253,8 @@
    "date": "2026-12-30",
    "time": "15:00",
    "sala": "Jolly",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
+   "vo": false,
+   "tags": [],
    "price": null,
    "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-3df174cc-43e0-4b18-a040-f75001f48b2a/886422#sala"
   },
@@ -5918,6 +7268,17 @@
    "tags": [],
    "price": null,
    "url": "http://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/885371#sala"
+  },
+  {
+   "film": "23100",
+   "cinema": 174,
+   "date": "2026-12-30",
+   "time": "15:10",
+   "sala": "Odeon D",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/885394#sala"
   },
   {
    "film": "22389",
@@ -5940,6 +7301,39 @@
    "tags": [],
    "price": null,
    "url": "http://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/885303#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 178,
+   "date": "2026-12-30",
+   "time": "15:15",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885349#sala"
+  },
+  {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2026-12-30",
+   "time": "15:30",
+   "sala": "Sala 4",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61858?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23139",
+   "cinema": 4587,
+   "date": "2026-12-30",
+   "time": "15:30",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/salute_2026/885488#sala"
   },
   {
    "film": "22534",
@@ -5966,6 +7360,17 @@
    "url": "http://lumiere.cinetecabologna.18tickets.it/film/dune-parte-tre-v-o-_2026-6fe3a8be-1168-43f8-8b69-6b7ad629970c/796754#sala"
   },
   {
+   "film": "23139",
+   "cinema": 5085,
+   "date": "2026-12-30",
+   "time": "15:45",
+   "sala": "Sala Berti",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://cinema.nosadella.18tickets.it/film/salute-_2026/798224#sala"
+  },
+  {
    "film": "23075",
    "cinema": 171,
    "date": "2026-12-30",
@@ -5986,6 +7391,17 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61915?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23000",
+   "cinema": 179,
+   "date": "2026-12-30",
+   "time": "16:00",
+   "sala": "Roma D'Essai",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://roma.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/885312#sala"
   },
   {
    "film": "22534",
@@ -6045,6 +7461,50 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61901?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "23140",
+   "cinema": 152,
+   "date": "2026-12-30",
+   "time": "17:00",
+   "sala": "ARLECCHINO",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://arlecchino.popupcinema.18tickets.it/film/jumanji-open-world_2026-24bbd96c-73c2-4cb5-b504-c07003c2461a/886145#sala"
+  },
+  {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2026-12-30",
+   "time": "17:00",
+   "sala": "Sala 6",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61877?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23139",
+   "cinema": 5074,
+   "date": "2026-12-30",
+   "time": "17:00",
+   "sala": "Bristol",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://bristol.popupcinema.18tickets.it/film/salute-_2026-454a0aee-cbf5-4ae0-af30-250aefa22e8b/886110#sala"
+  },
+  {
+   "film": "22287",
+   "cinema": 174,
+   "date": "2026-12-30",
+   "time": "17:10",
+   "sala": "Odeon D",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/wild-horse-nine_2026/885401#sala"
+  },
+  {
    "film": "22585",
    "cinema": 174,
    "date": "2026-12-30",
@@ -6078,6 +7538,39 @@
    "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885279#sala"
   },
   {
+   "film": "22389",
+   "cinema": 178,
+   "date": "2026-12-30",
+   "time": "17:20",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885350#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 4587,
+   "date": "2026-12-30",
+   "time": "17:30",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/salute_2026/885489#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 5085,
+   "date": "2026-12-30",
+   "time": "17:40",
+   "sala": "Sala Berti",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://cinema.nosadella.18tickets.it/film/salute-_2026/798225#sala"
+  },
+  {
    "film": "22534",
    "cinema": 171,
    "date": "2026-12-30",
@@ -6094,8 +7587,10 @@
    "date": "2026-12-30",
    "time": "18:00",
    "sala": "Jolly",
-   "vo": false,
-   "tags": [],
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
    "price": null,
    "url": "http://jolly.popupcinema.18tickets.it/film/dune-parte-tre_2026-40542f79-6e2c-43ea-866e-a1b1d1b11af7/883532#sala"
   },
@@ -6148,6 +7643,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61770?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2026-12-30",
+   "time": "18:30",
+   "sala": "Sala 4",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61450?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "22534",
    "cinema": 178,
    "date": "2026-12-30",
@@ -6157,6 +7663,17 @@
    "tags": [],
    "price": null,
    "url": "http://rialto.ccb.18tickets.it/film/nella-gioia-e-nel-dolore_2026/885225#sala"
+  },
+  {
+   "film": "23000",
+   "cinema": 179,
+   "date": "2026-12-30",
+   "time": "18:30",
+   "sala": "Roma D'Essai",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://roma.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/885313#sala"
   },
   {
    "film": "22534",
@@ -6229,6 +7746,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003799/61308?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "23139",
+   "cinema": 5074,
+   "date": "2026-12-30",
+   "time": "19:15",
+   "sala": "Bristol",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://bristol.popupcinema.18tickets.it/film/salute-_2026-454a0aee-cbf5-4ae0-af30-250aefa22e8b/886111#sala"
+  },
+  {
    "film": "22585",
    "cinema": 174,
    "date": "2026-12-30",
@@ -6251,6 +7779,17 @@
    "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885280#sala"
   },
   {
+   "film": "22389",
+   "cinema": 178,
+   "date": "2026-12-30",
+   "time": "19:25",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885351#sala"
+  },
+  {
    "film": "22877",
    "cinema": 152,
    "date": "2026-12-30",
@@ -6264,6 +7803,39 @@
    "url": "http://arlecchino.popupcinema.18tickets.it/film/club-kid_2026-29bf1bac-7921-4550-808a-017c190d301e/886144#sala"
   },
   {
+   "film": "23100",
+   "cinema": 174,
+   "date": "2026-12-30",
+   "time": "19:30",
+   "sala": "Odeon D",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/885395#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 4587,
+   "date": "2026-12-30",
+   "time": "19:30",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/salute_2026/885490#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 5085,
+   "date": "2026-12-30",
+   "time": "19:35",
+   "sala": "Sala Berti",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://cinema.nosadella.18tickets.it/film/salute-_2026/798226#sala"
+  },
+  {
    "film": "23075",
    "cinema": 171,
    "date": "2026-12-30",
@@ -6273,6 +7845,17 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003799/61916?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23139",
+   "cinema": 171,
+   "date": "2026-12-30",
+   "time": "20:00",
+   "sala": "Sala 6",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003800/61547?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "22389",
@@ -6295,6 +7878,17 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61848?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22876",
+   "cinema": 153,
+   "date": "2026-12-30",
+   "time": "21:00",
+   "sala": "Sala 1",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://ticket.cinebot.it/bellinzona/evento/2297"
   },
   {
    "film": "22440",
@@ -6321,6 +7915,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003592/61890?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "23000",
+   "cinema": 179,
+   "date": "2026-12-30",
+   "time": "21:00",
+   "sala": "Roma D'Essai",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://roma.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-259cd92f-2a0f-4de0-b529-65a865cae510/885317#sala"
+  },
+  {
    "film": "22534",
    "cinema": 5085,
    "date": "2026-12-30",
@@ -6337,8 +7942,10 @@
    "date": "2026-12-30",
    "time": "21:15",
    "sala": "Medica",
-   "vo": false,
-   "tags": [],
+   "vo": true,
+   "tags": [
+    "V.O."
+   ],
    "price": null,
    "url": "http://medica.popupcinema.18tickets.it/film/avengers-doomsday_2026-fb8c6550-42dc-4592-8c4d-f8639a486d7e/884336#sala"
   },
@@ -6348,10 +7955,8 @@
    "date": "2026-12-30",
    "time": "21:15",
    "sala": "Odeon B",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
+   "vo": false,
+   "tags": [],
    "price": null,
    "url": "http://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-c1868e3e-44b6-4cef-9dd5-6e387c85302e/885328#sala"
   },
@@ -6383,10 +7988,8 @@
    "date": "2026-12-30",
    "time": "21:25",
    "sala": "Odeon C",
-   "vo": true,
-   "tags": [
-    "V.O."
-   ],
+   "vo": false,
+   "tags": [],
    "price": null,
    "url": "http://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026-1af83ff8-675e-418e-a090-06b1ba1965fa/885380#sala"
   },
@@ -6402,6 +8005,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003799/61309?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "22287",
+   "cinema": 174,
+   "date": "2026-12-30",
+   "time": "21:30",
+   "sala": "Odeon D",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://odeon.ccb.18tickets.it/film/wild-horse-nine_2026-e31f5ef5-fb22-4912-8834-4f256667200a/885407#sala"
+  },
+  {
    "film": "22389",
    "cinema": 174,
    "date": "2026-12-30",
@@ -6411,6 +8025,50 @@
    "tags": [],
    "price": null,
    "url": "http://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885281#sala"
+  },
+  {
+   "film": "22389",
+   "cinema": 178,
+   "date": "2026-12-30",
+   "time": "21:30",
+   "sala": "Rialto 2",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://rialto.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885352#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 4587,
+   "date": "2026-12-30",
+   "time": "21:30",
+   "sala": "Europa Cinema",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://europa.ccb.18tickets.it/film/salute_2026/885491#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 5074,
+   "date": "2026-12-30",
+   "time": "21:30",
+   "sala": "Bristol",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://bristol.popupcinema.18tickets.it/film/salute-_2026-454a0aee-cbf5-4ae0-af30-250aefa22e8b/886112#sala"
+  },
+  {
+   "film": "23139",
+   "cinema": 5085,
+   "date": "2026-12-30",
+   "time": "21:30",
+   "sala": "Sala Berti",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "http://cinema.nosadella.18tickets.it/film/salute-_2026/798227#sala"
   },
   {
    "film": "22778",
@@ -6424,6 +8082,17 @@
    ],
    "price": null,
    "url": "http://cervi.cinetecabologna.18tickets.it/film/fiord_2026/796816#sala"
+  },
+  {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2026-12-30",
+   "time": "21:40",
+   "sala": "Sala 4",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61859?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "22699",
@@ -6494,6 +8163,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61878?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "23139",
+   "cinema": 171,
+   "date": "2026-12-30",
+   "time": "22:50",
+   "sala": "Sala 8",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003800/61903?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "22534",
    "cinema": 181,
    "date": "2026-12-31",
@@ -6516,6 +8196,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003799/61982?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2026-12-31",
+   "time": "17:45",
+   "sala": "Sala 3",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61955?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "22699",
    "cinema": 171,
    "date": "2026-12-31",
@@ -6525,6 +8216,17 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61944?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22876",
+   "cinema": 153,
+   "date": "2026-12-31",
+   "time": "18:15",
+   "sala": "Sala 1",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://ticket.cinebot.it/bellinzona/evento/2299"
   },
   {
    "film": "22534",
@@ -6558,6 +8260,39 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003592/61967?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23139",
+   "cinema": 171,
+   "date": "2026-12-31",
+   "time": "19:20",
+   "sala": "Sala 6",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003800/61974?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2026-12-31",
+   "time": "20:40",
+   "sala": "Sala 3",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61956?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "22876",
+   "cinema": 153,
+   "date": "2026-12-31",
+   "time": "21:00",
+   "sala": "Sala 1",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://ticket.cinebot.it/bellinzona/evento/2300"
   },
   {
    "film": "22534",
@@ -6615,6 +8350,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003799/61997?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2027-01-01",
+   "time": "17:45",
+   "sala": "Sala 3",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61965?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "22699",
    "cinema": 171,
    "date": "2027-01-01",
@@ -6646,6 +8392,28 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003592/62008?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23139",
+   "cinema": 171,
+   "date": "2027-01-01",
+   "time": "20:00",
+   "sala": "Sala 5",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003800/61973?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2027-01-01",
+   "time": "20:40",
+   "sala": "Sala 3",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61966?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "23075",
@@ -6692,6 +8460,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003799/61994?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2027-01-02",
+   "time": "17:45",
+   "sala": "Sala 3",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61963?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "22699",
    "cinema": 171,
    "date": "2027-01-02",
@@ -6723,6 +8502,28 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003592/62006?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23139",
+   "cinema": 171,
+   "date": "2027-01-02",
+   "time": "20:00",
+   "sala": "Sala 5",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003800/61972?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2027-01-02",
+   "time": "20:40",
+   "sala": "Sala 3",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61964?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "23075",
@@ -6769,6 +8570,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003799/61991?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2027-01-03",
+   "time": "17:45",
+   "sala": "Sala 3",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61961?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "22699",
    "cinema": 171,
    "date": "2027-01-03",
@@ -6800,6 +8612,28 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003592/62004?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23139",
+   "cinema": 171,
+   "date": "2027-01-03",
+   "time": "20:00",
+   "sala": "Sala 5",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003800/61971?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2027-01-03",
+   "time": "20:40",
+   "sala": "Sala 3",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61962?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "23075",
@@ -6846,6 +8680,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003799/61988?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2027-01-04",
+   "time": "17:45",
+   "sala": "Sala 3",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61959?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "22699",
    "cinema": 171,
    "date": "2027-01-04",
@@ -6877,6 +8722,28 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003592/62002?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23139",
+   "cinema": 171,
+   "date": "2027-01-04",
+   "time": "20:00",
+   "sala": "Sala 5",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003800/61970?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2027-01-04",
+   "time": "20:40",
+   "sala": "Sala 3",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61960?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "23075",
@@ -6923,6 +8790,17 @@
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003799/61985?SC_CMP=TSC_comingsoon"
   },
   {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2027-01-05",
+   "time": "17:45",
+   "sala": "Sala 3",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61957?SC_CMP=TSC_comingsoon"
+  },
+  {
    "film": "22699",
    "cinema": 171,
    "date": "2027-01-05",
@@ -6954,6 +8832,28 @@
    "tags": [],
    "price": null,
    "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003592/62000?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23139",
+   "cinema": 171,
+   "date": "2027-01-05",
+   "time": "20:00",
+   "sala": "Sala 5",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003800/61969?SC_CMP=TSC_comingsoon"
+  },
+  {
+   "film": "23140",
+   "cinema": 171,
+   "date": "2027-01-05",
+   "time": "20:40",
+   "sala": "Sala 3",
+   "vo": false,
+   "tags": [],
+   "price": null,
+   "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003605/61958?SC_CMP=TSC_comingsoon"
   },
   {
    "film": "23075",
